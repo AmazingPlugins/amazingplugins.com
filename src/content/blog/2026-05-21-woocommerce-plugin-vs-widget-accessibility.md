@@ -1,5 +1,5 @@
 ---
-title: "WooCommerce Accessibility Plugin vs Widget: How They Work"
+title: "WooCommerce Accessibility Widget vs Plugin: How They Work"
 description: >-
   A straight comparison of WooCommerce accessibility plugins versus widget
   overlays, with the tradeoffs, failure modes, and when each approach makes
