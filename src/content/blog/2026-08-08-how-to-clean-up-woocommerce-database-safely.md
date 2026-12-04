@@ -149,7 +149,7 @@ That preview step matters more than most people realize. The difference between 
 
 ### How Stale Order Cleaner Helps
 
-Orders are usually the trickiest part of cleanup to do manually. You need to be careful about which statuses are actually safe to remove. That is exactly what [Stale Order Cleaner for WooCommerce](https://github.com/AmazingPlugins/stale-order-cleaner-for-woocommerce) handles.
+Orders are usually the trickiest part of cleanup to do manually. You need to be careful about which statuses are actually safe to remove. That is exactly what [Stale Order Cleaner for WooCommerce](https://github.com/AmazingPlugins/stale-order-cleaner-for-woocommerce) handles. The [plugin page](/plugins/stale-order-cleaner-for-woocommerce/) lists the statuses, ages, and requirements.
 
 It scans your orders by status (pending, failed, cancelled, draft, and trashed), lets you filter by age (7, 14, 30, 90, or 365 days), and shows you a dry-run preview before anything gets deleted. Once you confirm, it does a one-click bulk delete. It works with both classic order storage and HPOS, and it is completely free.
 

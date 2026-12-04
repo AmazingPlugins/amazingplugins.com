@@ -3,6 +3,7 @@ import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import matter from 'gray-matter';
 import { shippingTester } from '../../src/data/shipping-rules-tester.ts';
+import { staleOrderCleaner } from '../../src/data/stale-order-cleaner.ts';
 import {
   ALL_AGENTS,
   CONTENT_SIGNAL,
@@ -63,7 +64,10 @@ function extractTitle(source: string, filePath: string): string {
 function extractDescription(source: string, filePath: string): string {
   const literal = source.match(/<BaseLayout[\s\S]*?\bdescription="([^"]+)"/);
   if (literal) return literal[1];
-  if (source.includes('shipping-rules-tester') && source.includes('description={plugin.description}')) {
+  if (source.includes('data/stale-order-cleaner') && source.includes('description={plugin.description}')) {
+    return staleOrderCleaner.description;
+  }
+  if (source.includes('data/shipping-rules-tester') && source.includes('description={plugin.description}')) {
     return shippingTester.description;
   }
   throw new Error(`Missing description in ${filePath}`);
@@ -178,7 +182,7 @@ export function renderLlms(pages: PublicPage[], articles: ArticleLink[]): string
     link(shipping),
     `- [Shipping Rules Tester on WordPress.org](${shippingTester.directory}): Install version ${shippingTester.version}.`,
     `- [Shipping Rules Tester source](${shippingTester.source}): Source code.`,
-    `- [Stale Order Cleaner](${SITE_ORIGIN}/plugins/#stale-order-cleaner): Find old pending, failed, cancelled, draft, or trashed orders. Preview before deletion. Deletion is permanent.`,
+    `- [Stale Order Cleaner for WooCommerce](${SITE_ORIGIN}${staleOrderCleaner.path}): Find old pending, failed, cancelled, draft, or trashed orders by status and age. A dry scan shows how many match before deletion. Deletion is permanent.`,
     `- [Stale Order Cleaner source](https://github.com/AmazingPlugins/stale-order-cleaner-for-woocommerce): Source on GitHub.`,
     link(security),
     link(database),
@@ -231,7 +235,7 @@ export function renderLlmsFull(pages: PublicPage[], articles: ArticleLink[]): st
     `Source: ${shippingTester.source}`,
     '',
     'Stale Order Cleaner finds old pending, failed, cancelled, draft, or trashed orders and can delete them after a dry run. Deletion is permanent.',
-    `Page: ${SITE_ORIGIN}/plugins/#stale-order-cleaner`,
+    `Page: ${SITE_ORIGIN}${staleOrderCleaner.path}`,
     'Source: https://github.com/AmazingPlugins/stale-order-cleaner-for-woocommerce',
     '',
     '## Pages',

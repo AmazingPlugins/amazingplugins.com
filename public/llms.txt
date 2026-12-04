@@ -12,7 +12,7 @@
 - [Shipping Rules Tester for WooCommerce](https://amazingplugins.com/plugins/shipping-rules-tester-for-woocommerce/): Check WooCommerce shipping zones and local rates with sample destinations and packages. Compare scenarios without changing your store settings.
 - [Shipping Rules Tester on WordPress.org](https://wordpress.org/plugins/ap-shipping-rules-tester-for-woocommerce/): Install version 1.2.8.
 - [Shipping Rules Tester source](https://github.com/AmazingPlugins/shipping-rules-tester-for-woocommerce): Source code.
-- [Stale Order Cleaner](https://amazingplugins.com/plugins/#stale-order-cleaner): Find old pending, failed, cancelled, draft, or trashed orders. Preview before deletion. Deletion is permanent.
+- [Stale Order Cleaner for WooCommerce](https://amazingplugins.com/plugins/stale-order-cleaner-for-woocommerce/): Find old pending, failed, cancelled, draft, or trashed orders by status and age. A dry scan shows how many match before deletion. Deletion is permanent.
 - [Stale Order Cleaner source](https://github.com/AmazingPlugins/stale-order-cleaner-for-woocommerce): Source on GitHub.
 - [Ironlatch Security Scanner for WordPress](https://amazingplugins.com/plugins/ironlatch-security-scanner/): Ironlatch Security Scanner is a free WordPress security plugin: hardening checks, a malware scan, file integrity, login protection and traffic controls. Every finding shows its evidence.
 - [Tablewright Database Manager for WordPress](https://amazingplugins.com/plugins/tablewright-database-manager/): Tablewright Database Manager is a free WordPress plugin that shows what makes your database big, who owns it, and what is safe to clean, with a trash you can restore from.
