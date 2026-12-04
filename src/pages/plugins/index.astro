@@ -2,6 +2,7 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import BreadcrumbSchema from '../../components/BreadcrumbSchema.astro';
 import { shippingTester } from '../../data/shipping-rules-tester';
+import { staleOrderCleaner } from '../../data/stale-order-cleaner';
 import { ironlatchSecurityScanner } from '../../data/ironlatch-security-scanner';
 import { tablewrightDatabaseManager } from '../../data/tablewright-database-manager';
 
@@ -17,7 +18,7 @@ const catalogSchema = {
   itemListElement: [
     { name: 'WooCommerce Accessibility Fixer', url: '/plugins/woocommerce-accessibility-fixer/' },
     { name: shippingTester.name, url: shippingTester.path },
-    { name: 'Stale Order Cleaner for WooCommerce', url: '/plugins/#stale-order-cleaner' },
+    { name: 'Stale Order Cleaner for WooCommerce', url: staleOrderCleaner.path },
     { name: ironlatchSecurityScanner.fullName, url: ironlatchSecurityScanner.path },
     { name: tablewrightDatabaseManager.fullName, url: tablewrightDatabaseManager.path },
   ].map((item, index) => ({ '@type': 'ListItem', position: index + 1, name: item.name, url: new URL(item.url, Astro.site).href })),
@@ -147,7 +148,7 @@ const catalogSchema = {
               <span class="badge badge-free">Free</span>
             </div>
             <h2>Stale Order Cleaner for WooCommerce</h2>
-            <p class="plugin-desc">Find and delete stale WooCommerce orders - pending, failed, cancelled, draft, and trashed - in one click. Declutter your orders table.</p>
+            <p class="plugin-desc">Find stale WooCommerce orders (pending, failed, cancelled, draft, trashed) by status and age, check the count with a dry scan, then delete them in one bulk action.</p>
           </div>
         </div>
 
@@ -158,15 +159,15 @@ const catalogSchema = {
           </div>
           <div class="fixer-item">
             <span class="fixer-check">✓</span>
-            <span>Filter by minimum age (7, 14, 30, 90, 365 days)</span>
+            <span>Filter by minimum age (any age, 7, 14, 30, 60, 90, 180, or 365 days)</span>
           </div>
           <div class="fixer-item">
             <span class="fixer-check">✓</span>
-            <span>Dry-run preview before deleting</span>
+            <span>Dry scan shows how many orders match before deleting</span>
           </div>
           <div class="fixer-item">
             <span class="fixer-check">✓</span>
-            <span>One-click bulk delete with confirmation</span>
+            <span>Bulk delete after a confirmation prompt</span>
           </div>
           <div class="fixer-item">
             <span class="fixer-check">✓</span>
@@ -180,7 +181,8 @@ const catalogSchema = {
 
         <p class="availability-note">Run a dry scan before cleanup. Deletion is permanent and cannot be undone.</p>
         <div class="plugin-actions">
-          <a href="https://github.com/AmazingPlugins/stale-order-cleaner-for-woocommerce" class="btn btn-primary" target="_blank" rel="noopener">View on GitHub →</a>
+          <a href={staleOrderCleaner.path} class="btn btn-primary">See the plugin</a>
+          <a href="https://github.com/AmazingPlugins/stale-order-cleaner-for-woocommerce" class="btn btn-ghost" target="_blank" rel="noopener">View on GitHub →</a>
         </div>
       </article>
 

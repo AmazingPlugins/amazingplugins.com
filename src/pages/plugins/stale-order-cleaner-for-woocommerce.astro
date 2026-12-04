@@ -1,0 +1,187 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import BreadcrumbSchema from '../../components/BreadcrumbSchema.astro';
+import FAQSection from '../../components/FAQSection.astro';
+import { staleOrderCleaner as plugin, staleOrderFAQs } from '../../data/stale-order-cleaner';
+
+const facts = [
+  { label: 'Price', value: 'Free. No Pro version.' },
+  { label: 'License', value: 'GPLv2 or later' },
+  { label: 'Version', value: plugin.version },
+  { label: 'Requires', value: 'WordPress 6.0+, PHP 7.4+, WooCommerce' },
+  { label: 'Order statuses', value: 'Pending Payment, Failed, Cancelled, Draft, Trashed' },
+  { label: 'Never touched', value: 'Completed, Processing, On Hold' },
+  { label: 'Minimum age', value: 'Any age, 7, 14, 30, 60, 90, 180, 365 days' },
+  { label: 'Dry scan', value: 'Shows how many orders match. Deletes nothing.' },
+  { label: 'Deletion', value: 'Permanent. Orders are force-deleted, not trashed.' },
+  { label: 'Permission needed', value: 'manage_woocommerce' },
+  { label: 'Where to find it', value: 'WooCommerce > Order Cleaner' },
+  { label: 'Install from', value: 'GitHub (not on WordPress.org yet)' },
+];
+
+const softwareSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'SoftwareApplication',
+  name: plugin.name,
+  description: plugin.description,
+  applicationCategory: 'BusinessApplication',
+  operatingSystem: 'WordPress with WooCommerce',
+  softwareVersion: plugin.version,
+  url: new URL(plugin.path, Astro.site).href,
+  sameAs: [plugin.source],
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  publisher: { '@type': 'Organization', name: 'AmazingPlugins', url: 'https://amazingplugins.com' },
+};
+---
+
+<script type="application/ld+json" set:html={JSON.stringify(softwareSchema)} />
+
+<BaseLayout title="Stale Order Cleaner for WooCommerce" description={plugin.description}>
+  <BreadcrumbSchema items={[
+    { name: 'Home', url: '/' },
+    { name: 'Plugins', url: '/plugins/' },
+    { name: plugin.shortName, url: plugin.path },
+  ]} />
+
+  <section class="product-hero">
+    <div class="wrap">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <a href="/">Home</a><span aria-hidden="true">/</span>
+        <a href="/plugins/">Plugins</a><span aria-hidden="true">/</span>
+        <span aria-current="page">Stale Order Cleaner</span>
+      </nav>
+      <div class="status-row"><span class="status">{plugin.status}</span><span class="eyebrow">Free · WooCommerce</span></div>
+      <h1 class="display">Stale Order Cleaner <em>for WooCommerce.</em></h1>
+      <p class="lede">Stale Order Cleaner finds WooCommerce orders in Pending Payment, Failed, Cancelled, Draft, or Trashed status that are older than an age you choose, and deletes them in one bulk action. Deletion is permanent, so you run a dry scan first to see how many orders match.</p>
+      <div class="actions">
+        <a href={plugin.source} class="btn btn-primary" target="_blank" rel="noopener">Get it on GitHub</a>
+        <a href="#how-it-works" class="btn btn-ghost">See how it works</a>
+      </div>
+      <p class="updated">Last updated <time datetime={plugin.updated}>December 4, 2026</time>. Describes version {plugin.version}.</p>
+    </div>
+  </section>
+
+  <section class="section tinted" id="how-it-works">
+    <div class="wrap">
+      <div class="eyebrow">Scan, check, delete</div>
+      <h2 class="display section-heading">Four steps, <em>one screen.</em></h2>
+      <ol class="steps">
+        <li><span class="step-number" aria-hidden="true">01</span><h3>Open the screen</h3><p>Go to <strong>WooCommerce &gt; Order Cleaner</strong>. Summary cards show how many stale orders you have in each status.</p></li>
+        <li><span class="step-number" aria-hidden="true">02</span><h3>Pick statuses and age</h3><p>Choose one or more of the five statuses and a minimum age. The default is 30 days.</p></li>
+        <li><span class="step-number" aria-hidden="true">03</span><h3>Run the dry scan</h3><p>The scan reports how many orders match, such as "12 orders found". Nothing is deleted. The delete button stays off until a scan finds orders.</p></li>
+        <li><span class="step-number" aria-hidden="true">04</span><h3>Confirm and delete</h3><p>Choose delete and confirm the browser prompt. Matching orders are removed permanently.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="facts">
+    <div class="wrap">
+      <div class="eyebrow">At a glance</div>
+      <h2 class="display section-heading">What it does, <em>and what it doesn't.</em></h2>
+      <table class="facts">
+        <caption class="visually-hidden">Stale Order Cleaner facts</caption>
+        <tbody>
+          {facts.map(fact => <tr><th scope="row">{fact.label}</th><td>{fact.value}</td></tr>)}
+        </tbody>
+      </table>
+      <p class="source-note">Source: the plugin's <a class="text-link" href={`${plugin.source}/blob/main/readme.txt`} target="_blank" rel="noopener">readme</a> and <a class="text-link" href={`${plugin.source}/blob/main/includes/class-cleaner.php`} target="_blank" rel="noopener">cleaner code</a>, version {plugin.version}.</p>
+      <!-- TODO (person): confirm HPOS support on a real store before adding it here. The plugin does not declare HPOS compatibility with WooCommerce's FeaturesUtil, and the dry scan only returns a count. -->
+    </div>
+  </section>
+
+  <section class="section tinted">
+    <div class="wrap results-grid">
+      <div>
+        <div class="eyebrow">Who it fits</div>
+        <h2 class="display section-heading">A narrow tool <em>for one job.</em></h2>
+        <ul class="example-list">
+          <li><strong>Store owners</strong> whose orders list is full of old unpaid, failed, or cancelled orders.</li>
+          <li><strong>Developers and agencies</strong> who take over a store and want a clean orders table without writing SQL.</li>
+          <li><strong>Not a store manager.</strong> It does not edit orders, products, or prices. If you need to bulk-edit orders or products, use a plugin built for that.</li>
+        </ul>
+      </div>
+      <div>
+        <p class="scope-note"><strong>Back up first.</strong> Deletion is permanent and cannot be undone from WooCommerce. Take a database backup, run the dry scan, and start with a conservative age such as 90 days. The plugin deletes every matching order in one request, so on a store with a very large backlog, work in smaller batches by narrowing the status or age.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="installation">
+    <div class="wrap install-grid">
+      <div>
+        <div class="eyebrow">Install it</div>
+        <h2 class="display section-heading">Setup and <em>requirements.</em></h2>
+        <p class="lede">You need WordPress 6.0+, PHP 7.4+, and an active WooCommerce installation. Stale Order Cleaner isn't on WordPress.org yet, so you install it from GitHub.</p>
+        <a href={plugin.source} class="text-link" target="_blank" rel="noopener">Open the GitHub repository</a>
+      </div>
+      <ol class="install-steps">
+        <li>Download the plugin from GitHub.</li>
+        <li>Upload the <code>stale-order-cleaner-for-woocommerce</code> folder to <code>/wp-content/plugins/</code>.</li>
+        <li>Activate it from the Plugins screen.</li>
+        <li>Open <strong>WooCommerce &gt; Order Cleaner</strong> and run a dry scan.</li>
+      </ol>
+    </div>
+  </section>
+
+  <FAQSection questions={staleOrderFAQs} heading="Stale Order Cleaner questions" />
+
+  <section class="section tinted">
+    <div class="wrap closing">
+      <div>
+        <h2 class="display section-heading">Clearing out <em>an old orders table?</em></h2>
+        <p class="lede">Run the dry scan first and read the count. If a result looks wrong, tell us the statuses and age you chose.</p>
+      </div>
+      <div class="actions">
+        <a href={plugin.source} class="btn btn-primary" target="_blank" rel="noopener">Get it on GitHub</a>
+        <a href="/contact/#support" class="btn btn-ghost">Ask a question</a>
+      </div>
+      <p class="related">Related guides: <a class="text-link" href="/blog/delete-old-woocommerce-orders-bulk/">delete old WooCommerce orders in bulk</a>, <a class="text-link" href="/blog/how-to-clean-up-woocommerce-database-safely/">clean up your WooCommerce database safely</a>, and <a class="text-link" href="/blog/woocommerce-pending-payment-orders/">pending payment orders</a>.</p>
+      <p class="related">Checking the rest of your store? Explore <a class="text-link" href="/plugins/shipping-rules-tester-for-woocommerce/">Shipping Rules Tester</a> or <a class="text-link" href="/plugins/">all WooCommerce plugins</a>.</p>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .product-hero { padding: 32px 0 80px; }
+  .breadcrumbs { display: flex; flex-wrap: wrap; gap: 10px; font-size: 13px; color: var(--ink-3); margin-bottom: 48px; }
+  .breadcrumbs a:hover, .text-link { text-decoration: underline; text-underline-offset: 4px; }
+  .results-grid, .install-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 5vw, 64px); align-items: center; }
+  .results-grid > *, .install-grid > * { min-width: 0; }
+  .status-row { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-bottom: 24px; }
+  .status { background: var(--cream-3); color: var(--ink-2); border: 1px solid var(--line); border-radius: 999px; font-size: 12px; padding: 6px 12px; font-weight: 600; }
+  h1 { font-size: clamp(42px, 5.3vw, 76px); margin-bottom: 28px; max-width: 18ch; }
+  h1 em { display: block; font-size: 0.78em; line-height: 1.1; margin-top: 12px; }
+  .product-hero .lede { max-width: 62ch; }
+  .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+  .btn { white-space: normal; text-align: center; justify-content: center; }
+  .updated, .source-note { font-size: 13px; line-height: 1.6; color: var(--ink-3); margin-top: 20px; }
+  .tinted { background: var(--cream-2); }
+  .section-heading { font-size: clamp(32px, 4vw, 52px); max-width: 22ch; margin: 16px 0 32px; }
+  .steps { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; }
+  .step-number { font-family: var(--font-mono); color: var(--ink-3); display: block; margin-bottom: 20px; }
+  h3 { font-size: 20px; margin-bottom: 12px; }
+  .steps p, .example-list, .install-steps { color: var(--ink-2); line-height: 1.7; }
+  .facts { width: 100%; border-collapse: collapse; max-width: 860px; }
+  .facts th, .facts td { text-align: left; padding: 14px 16px; border-bottom: 1px solid var(--line); vertical-align: top; line-height: 1.5; }
+  .facts th { width: 11rem; font-weight: 600; color: var(--ink); }
+  .facts td { color: var(--ink-2); }
+  .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .example-list { padding-left: 20px; margin-top: 12px; }
+  .example-list li, .install-steps li { margin-bottom: 20px; padding-left: 4px; }
+  .scope-note { border-left: 3px solid var(--coral); padding: 16px 20px; background: var(--cream); color: var(--ink-2); line-height: 1.7; }
+  .install-steps { padding: 32px 32px 12px 52px; background: var(--cream-2); border-radius: 16px; }
+  code { overflow-wrap: anywhere; font-size: 14px; }
+  .install-grid .text-link { display: inline-block; margin-top: 20px; }
+  .closing { max-width: 960px; }
+  .related { margin-top: 32px; color: var(--ink-2); }
+  #how-it-works, #installation, #facts { scroll-margin-top: 90px; }
+  @media (max-width: 1000px) {
+    .steps { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 700px) {
+    .results-grid, .install-grid, .steps { grid-template-columns: 1fr; }
+    .product-hero { padding-bottom: 56px; }
+    .breadcrumbs { margin-bottom: 32px; }
+    .facts th { width: 8rem; }
+  }
+</style>
