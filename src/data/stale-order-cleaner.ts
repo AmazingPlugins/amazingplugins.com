@@ -47,7 +47,7 @@ export const staleOrderFAQs = [
   },
   {
     question: 'Is it on WordPress.org?',
-    answer: 'Not yet. Install it from the GitHub repository by uploading the plugin folder to wp-content/plugins.',
+    answer: 'No. It is available from the GitHub repository. Install it by uploading the plugin folder to wp-content/plugins.',
   },
   {
     question: 'How do I find it after installing?',

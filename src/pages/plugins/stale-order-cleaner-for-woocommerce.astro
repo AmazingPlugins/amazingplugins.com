@@ -4,6 +4,8 @@ import BreadcrumbSchema from '../../components/BreadcrumbSchema.astro';
 import FAQSection from '../../components/FAQSection.astro';
 import { staleOrderCleaner as plugin, staleOrderFAQs } from '../../data/stale-order-cleaner';
 
+// TODO (person): confirm HPOS support on a real store before adding it to the facts below.
+// The plugin does not declare HPOS compatibility with WooCommerce's FeaturesUtil.
 const facts = [
   { label: 'Price', value: 'Free. No Pro version.' },
   { label: 'License', value: 'GPLv2 or later' },
@@ -16,7 +18,7 @@ const facts = [
   { label: 'Deletion', value: 'Permanent. Orders are force-deleted, not trashed.' },
   { label: 'Permission needed', value: 'manage_woocommerce' },
   { label: 'Where to find it', value: 'WooCommerce > Order Cleaner' },
-  { label: 'Install from', value: 'GitHub (not on WordPress.org yet)' },
+  { label: 'Install from', value: 'GitHub (not on WordPress.org)' },
 ];
 
 const softwareSchema = {
@@ -85,7 +87,6 @@ const softwareSchema = {
         </tbody>
       </table>
       <p class="source-note">Source: the plugin's <a class="text-link" href={`${plugin.source}/blob/main/readme.txt`} target="_blank" rel="noopener">readme</a> and <a class="text-link" href={`${plugin.source}/blob/main/includes/class-cleaner.php`} target="_blank" rel="noopener">cleaner code</a>, version {plugin.version}.</p>
-      <!-- TODO (person): confirm HPOS support on a real store before adding it here. The plugin does not declare HPOS compatibility with WooCommerce's FeaturesUtil, and the dry scan only returns a count. -->
     </div>
   </section>
 
@@ -111,7 +112,7 @@ const softwareSchema = {
       <div>
         <div class="eyebrow">Install it</div>
         <h2 class="display section-heading">Setup and <em>requirements.</em></h2>
-        <p class="lede">You need WordPress 6.0+, PHP 7.4+, and an active WooCommerce installation. Stale Order Cleaner isn't on WordPress.org yet, so you install it from GitHub.</p>
+        <p class="lede">You need WordPress 6.0+, PHP 7.4+, and an active WooCommerce installation. Stale Order Cleaner is not on WordPress.org, so you install it from GitHub.</p>
         <a href={plugin.source} class="text-link" target="_blank" rel="noopener">Open the GitHub repository</a>
       </div>
       <ol class="install-steps">
