@@ -371,11 +371,15 @@
 /blog/woocommerce-bulk-edit-not-working-here-s-why-and-how-to-fix- /blog/woocommerce-bulk-edit-not-working-here-s-why/ 301
 /blog/woocommerce-bulk-edit-not-working-here-s-why-and-how-to-fix-/ /blog/woocommerce-bulk-edit-not-working-here-s-why/ 301
 
+# Old Stale Order Cleaner URLs now go to its product page. The page itself lives at
+# /plugins/stale-order-cleaner-for-woocommerce/, which a wildcard here would shadow.
+/plugins/stale-order-cleaner /plugins/stale-order-cleaner-for-woocommerce/ 301
+/plugins/stale-order-cleaner/ /plugins/stale-order-cleaner-for-woocommerce/ 301
+
 # Wildcard rules. Keep them last: Cloudflare Pages counts every rule after the first
 # wildcard as dynamic and skips everything past 100 dynamic rules.
 /plugin/* /plugins/:splat 301
 /pricing* /plugins/ 301
-/plugins/stale-order-cleaner* /plugins/ 301
 /shopify* /plugins/ 301
 /products/shopify-* /plugins/ 301
 /plugins/shopify-accessibility-fixer* /plugins/ 301
