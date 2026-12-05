@@ -114,9 +114,9 @@ wp post delete $(wp post list --post_type=shop_order --post_status=wc-pending \
 
 ## Method 4: Free Plugin (Easiest for Most Store Owners)
 
-The preview and the delete are described on the [Stale Order Cleaner page](/plugins/stale-order-cleaner-for-woocommerce/).
+The dry scan and the delete are described on the [Stale Order Cleaner page](/plugins/stale-order-cleaner-for-woocommerce/).
 
-The <a href="https://github.com/AmazingPlugins/stale-order-cleaner-for-woocommerce">Stale Order Cleaner for WooCommerce</a> plugin gives you a visual interface under WooCommerce > Order Cleaner. It shows exactly how many stale orders you have, lets you filter by status and minimum age, previews which orders will be deleted, and removes them in one click.
+The <a href="https://github.com/AmazingPlugins/stale-order-cleaner-for-woocommerce">Stale Order Cleaner for WooCommerce</a> plugin gives you a visual interface under WooCommerce > Order Cleaner. It shows exactly how many stale orders you have, lets you filter by status and minimum age, runs a dry scan that reports how many orders match, and deletes them in one bulk action after you confirm.
 
 **What it includes:**
 - Summary cards showing pending, failed, cancelled, draft, and trashed order counts
@@ -147,7 +147,7 @@ This is a good thing - your reports become a more accurate reflection of actual 
 
 ## The Safe Way
 
-The safest workflow is always: scan first (dry run), verify what will be deleted, then delete. This is exactly how the <a href="https://github.com/AmazingPlugins/stale-order-cleaner-for-woocommerce">Stale Order Cleaner for WooCommerce</a> works. Scan, preview, confirm, done. No SQL, no WP-CLI, no risk of deleting the wrong orders.
+The safest workflow is always: back up, scan first (dry run), check how many orders match, then delete. This is exactly how the <a href="https://github.com/AmazingPlugins/stale-order-cleaner-for-woocommerce">Stale Order Cleaner for WooCommerce</a> works. Scan, check the count, confirm, done. No SQL and no WP-CLI. It deletes every order that matches your filters, so keep a backup and start with a conservative age.
 
 ---
 

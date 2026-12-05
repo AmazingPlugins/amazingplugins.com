@@ -100,7 +100,7 @@ If your store uses WooCommerce's High-Performance Order Storage (HPOS), orders l
 
 Manually deciding which pending orders are safe requires checking status and age for every single order, which is exactly the kind of repetitive task a plugin should handle instead of a person clicking through pages of the orders screen.
 
-The [Stale Order Cleaner for WooCommerce](https://github.com/AmazingPlugins/stale-order-cleaner-for-woocommerce) plugin adds a screen under WooCommerce > Order Cleaner that shows a live count of pending, failed, cancelled, draft, and trashed orders, lets you filter by status and a minimum age (7 to 365 days), and previews exactly which orders will be affected before you confirm anything. Nothing gets deleted until you've seen the list and clicked confirm. See the [Stale Order Cleaner page](/plugins/stale-order-cleaner-for-woocommerce/) for requirements and limits.
+The [Stale Order Cleaner for WooCommerce](https://github.com/AmazingPlugins/stale-order-cleaner-for-woocommerce) plugin adds a screen under WooCommerce > Order Cleaner that shows a live count of pending, failed, cancelled, draft, and trashed orders, lets you filter by status and a minimum age (any age, or 7 to 365 days), and runs a dry scan that tells you how many orders match before you confirm anything. The scan shows a count, not a list of orders. Nothing gets deleted until you've run the scan and confirmed the prompt. See the [Stale Order Cleaner page](/plugins/stale-order-cleaner-for-woocommerce/) for requirements and limits.
 
 It's free, works with both legacy post-based storage and HPOS, and doesn't touch orders in Processing, On Hold, or Completed regardless of age, so there's no risk of it catching a real sale by mistake.
 
