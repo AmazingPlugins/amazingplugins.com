@@ -153,7 +153,7 @@ Orders are usually the trickiest part of cleanup to do manually. You need to be 
 
 It scans your orders by status (pending, failed, cancelled, draft, and trashed), lets you filter by age (any age, 7, 14, 30, 60, 90, 180, or 365 days), and runs a dry scan that shows how many orders match before anything gets deleted. Once you confirm, it deletes them in one bulk action. It works with both classic order storage and HPOS, and it is completely free.
 
-The workflow is simple: scan, review, confirm, done. No SQL, and no risk of deleting an order you needed.
+The workflow is simple: scan, check the count, confirm, done. No SQL needed. Deleted orders cannot be restored from inside WooCommerce, so take a database backup first.
 
 ## Before and After: What Actually Changes
 
