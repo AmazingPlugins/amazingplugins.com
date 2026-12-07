@@ -2,10 +2,11 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import FAQSection from '../components/FAQSection.astro';
 import { shippingTester } from '../data/shipping-rules-tester';
+import { tablewrightDatabaseManager as tablewright } from '../data/tablewright-database-manager';
 
 const questions = [
-  { question: 'Which plugin should I start with?', answer: 'Use Accessibility Fixer for common accessibility issues in your WooCommerce storefront. Shipping Rules Tester helps investigate shipping zones and local rates. Stale Order Cleaner finds old pending, failed, cancelled, draft, or trashed orders for review before deletion.' },
-  { question: 'Where can I install the plugins?', answer: 'Accessibility Fixer and Shipping Rules Tester are on WordPress.org. Stale Order Cleaner is available through its GitHub repository. Each plugin listing links to its current install page.' },
+  { question: 'Which plugin should I start with?', answer: 'Use Tablewright Database Manager when your WordPress database has grown and you want to know why. Use Accessibility Fixer for common accessibility issues in your WooCommerce storefront. Shipping Rules Tester helps investigate shipping zones and local rates. Stale Order Cleaner finds old pending, failed, cancelled, draft, or trashed orders for review before deletion.' },
+  { question: 'Where can I install the plugins?', answer: 'Tablewright Database Manager, Accessibility Fixer and Shipping Rules Tester are on WordPress.org. Stale Order Cleaner is available through its GitHub repository. Each plugin listing links to its current install page.' },
   { question: 'Do I need all the plugins?', answer: 'No. Each plugin has a separate job. Choose the one that matches your store’s problem and check its requirements before installing.' },
 ];
 
@@ -15,7 +16,7 @@ const organizationSchema = {
   "@type": "Organization",
   "name": "AmazingPlugins",
   "url": "https://amazingplugins.com",
-  "description": "Free WooCommerce plugins for accessibility fixes, shipping rule checks, and order cleanup.",
+  "description": "Free WordPress and WooCommerce plugins for database cleanup, accessibility fixes, shipping rule checks, and order cleanup.",
   "sameAs": ["https://github.com/AmazingPlugins"],
   "contactPoint": {
     "@type": "ContactPoint",
@@ -25,7 +26,7 @@ const organizationSchema = {
 };
 ---
 
-<BaseLayout title="Free WooCommerce Plugins for Your Store" description="Fix accessibility issues, check shipping zones and local rates, or clean up stale orders. Explore free WooCommerce plugins with clear setup guides.">
+<BaseLayout title="Free WooCommerce Plugins for Your Store" description="Clean up your WordPress database, fix accessibility issues, check shipping zones and rates, or clear stale orders. Free plugins with clear setup guides.">
   <!-- Organization Schema -->
   <script type="application/ld+json" set:html={JSON.stringify(organizationSchema)} />
 
@@ -55,14 +56,14 @@ const organizationSchema = {
         A <em>house</em> of plugins for WooCommerce.
       </h1>
       <p class="lede hero-lede">
-        Fix common accessibility issues, investigate shipping rules, and clear out stale orders. Pick the tool for the job, right inside WooCommerce.
+        See what fills your database, fix common accessibility issues, investigate shipping rules, and clear out stale orders. Pick the tool for the job.
       </p>
       <div class="hero-btns">
         <a href="/plugins/" class="btn btn-primary" style="padding:16px 28px;font-size:16px;">
           Browse plugins
           <svg viewBox="0 0 16 16" fill="none" width="14" height="14"><path d="M3 8h10m-4-4 4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
         </a>
-        <a href={shippingTester.path} class="btn btn-ghost">Explore Shipping Rules Tester</a>
+        <a href={tablewright.path} class="btn btn-ghost">New: Tablewright Database Manager</a>
       </div>
     </div>
   </section>
@@ -83,6 +84,16 @@ const organizationSchema = {
         </a>
       </div>
       <div class="tiles-grid">
+        <a href={tablewright.path} class="tile tile-grad-1 product-tile">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start;">
+            <span class="review-badge">New · {tablewright.status}</span>
+          </div>
+          <div>
+            <h3 class="display" style="font-size:32px;letter-spacing:-0.02em;line-height:1.05;">Tablewright Database Manager</h3>
+            <p class="tile-description">See what makes your database big and which plugin left it. Cleanups go to a trash you can restore from.</p>
+            <span class="tile-action">View plugin details <span aria-hidden="true">↗</span></span>
+          </div>
+        </a>
         <a href="/plugins/woocommerce-accessibility-fixer/" class="tile tile-accessibility" style="padding:32px;min-height:240px;display:flex;flex-direction:column;justify-content:space-between;gap:28px;">
           <div style="display:flex;justify-content:space-between;align-items:flex-start;">
             <span style="font-family:var(--font-mono);font-size:11px;letter-spacing:0.14em;text-transform:uppercase;opacity:0.85;">01 · WooCommerce</span>
@@ -256,7 +267,7 @@ const organizationSchema = {
   }
   .tiles-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
     gap: 20px;
   }
 

@@ -4,19 +4,34 @@ import BreadcrumbSchema from '../../components/BreadcrumbSchema.astro';
 import { tablewrightDatabaseManager as product } from '../../data/tablewright-database-manager';
 // The page layout is shared with the other free WordPress plugin page, so the stylesheet is too.
 import '../../styles/ironlatch-security-scanner.css';
+
+const softwareSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'SoftwareApplication',
+  name: product.name,
+  description: product.description,
+  applicationCategory: 'UtilitiesApplication',
+  operatingSystem: 'WordPress',
+  softwareVersion: product.version,
+  url: new URL(product.path, Astro.site).href,
+  downloadUrl: product.directory,
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  publisher: { '@type': 'Organization', name: 'AmazingPlugins', url: 'https://amazingplugins.com' },
+};
 ---
 
-<BaseLayout noindex title="Tablewright Database Manager for WordPress" description="Tablewright Database Manager is a free WordPress plugin that shows what makes your database big, who owns it, and what is safe to clean, with a trash you can restore from.">
+<BaseLayout title="Tablewright Database Manager for WordPress" description="Tablewright Database Manager is a free WordPress plugin that shows what makes your database big, who owns it, and what is safe to clean, with a trash you can restore from.">
   <BreadcrumbSchema items={[{ name: 'Home', url: '/' }, { name: 'Plugins', url: '/plugins/' }, { name: product.name, url: product.path }]} />
+  <script type="application/ld+json" set:html={JSON.stringify(softwareSchema)} />
   <section class="as-shell">
     <div class="wrap">
       <nav class="as-crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/plugins/">Plugins</a><span>/</span><span aria-current="page">Tablewright Database Manager</span></nav>
       <div class="as-hero">
         <div>
-          <p class="as-kicker">{product.status} · Free WordPress plugin</p>
+          <p class="as-kicker">Version {product.version} · Free on WordPress.org</p>
           <h1 class="display as-title">Tablewright Database Manager.</h1>
           <p class="as-lede">See what is making your database big, who owns it, and what is safe to do about it. Anything it removes goes to a trash for 30 days first, so you can put it back.</p>
-          <div class="as-actions"><a href="#features" class="btn btn-primary">See what it does</a><a href="/contact/#general" class="btn btn-ghost">Ask a question</a></div>
+          <div class="as-actions"><a href={product.directory} class="btn btn-primary" target="_blank" rel="noopener">Install free on WordPress.org</a><a href="#features" class="btn btn-ghost">See what it does</a></div>
           <p class="as-small">{product.availability} {product.requirements}</p>
         </div>
         <figure class="as-receipt">
@@ -95,6 +110,17 @@ import '../../styles/ironlatch-security-scanner.css';
       <p>It does nothing until you press Scan, then works in short steps and shows its progress. A site with 100,000 options and a million meta rows scanned in about 2 seconds in our tests.</p>
       <h3>Does it work on multisite?</h3>
       <p>Yes, per site. A site admin sees only that site's tables, and shared user tables aren't cleaned from a subsite.</p>
+      <h3>Where do I get it?</h3>
+      <p>From the <a href={product.directory} target="_blank" rel="noopener">WordPress.org plugin directory</a>. Download the ZIP there and upload it under Plugins, Add New. It's free and has no paid version.</p>
+    </div>
+  </div></section>
+
+  <section class="as-shell" id="install"><div class="wrap as-split">
+    <div><h2 class="as-heading">Try it on your site.</h2></div>
+    <div class="as-prose">
+      <p>Install it, open Tablewright in the admin menu, and press Scan. The scan only reads. Nothing moves until you choose a cleanup and confirm the count.</p>
+      <div class="as-actions"><a href={product.directory} class="btn btn-primary" target="_blank" rel="noopener">Install free on WordPress.org</a><a href="/contact/#support" class="btn btn-ghost">Ask a question</a></div>
+      <p class="as-small">Version {product.version} is on <a href={product.directory} target="_blank" rel="noopener">WordPress.org</a>. Read the <a href={product.announcement}>announcement</a>. {product.requirements}</p>
     </div>
   </div></section>
 
