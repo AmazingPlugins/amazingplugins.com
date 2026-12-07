@@ -1,6 +1,6 @@
 # AmazingPlugins
 
-> Free WooCommerce plugins for storefront accessibility fixes, shipping checks, and stale order cleanup. Product pages are the source of truth. AP Accessibility Fixer has nine free fixers and no Pro version. It does not make a store fully accessible. Shipping Rules Tester only reads shipping settings. Stale Order Cleaner can delete old orders after a dry run. Deletion is permanent.
+> Free WordPress and WooCommerce plugins for database cleanup, storefront accessibility fixes, shipping checks, and stale order cleanup. Product pages are the source of truth. AP Accessibility Fixer has nine free fixers and no Pro version. It does not make a store fully accessible. Shipping Rules Tester only reads shipping settings. Stale Order Cleaner can delete old orders after a dry run. Deletion is permanent. Tablewright Database Manager shows what makes a WordPress database big and which plugin owns it. Most cleanups go to a 30-day trash first.
 
 ## What crawlers may do
 
@@ -37,14 +37,14 @@ Source: https://github.com/AmazingPlugins/stale-order-cleaner-for-woocommerce
 
 ## Pages
 
-- [Free WooCommerce Plugins for Your Store](https://amazingplugins.com/): Fix accessibility issues, check shipping zones and local rates, or clean up stale orders. Explore free WooCommerce plugins with clear setup guides.
+- [Free WooCommerce Plugins for Your Store](https://amazingplugins.com/): Clean up your WordPress database, fix accessibility issues, check shipping zones and rates, or clear stale orders. Free plugins with clear setup guides.
 - [About](https://amazingplugins.com/about/): AmazingPlugins makes free WooCommerce tools for accessibility fixes, shipping checks, and order cleanup.
 - [Blog](https://amazingplugins.com/blog/): Guides, tutorials, and checklists on WooCommerce accessibility, bulk editing, ADA and EAA requirements, and keeping an online store running smoothly.
 - [Ironlatch Security Scanner vs Custonis: Public File Checks](https://amazingplugins.com/compare/ironlatch-security-scanner-vs-custonis/): Custonis scans for publicly exposed WordPress files over HTTP. Ironlatch Security Scanner 0.1.0 lists suspect filenames locally and adds a broader security toolkit.
 - [Ironlatch Security Scanner vs Wordfence Free: Feature Comparison](https://amazingplugins.com/compare/ironlatch-security-scanner-vs-wordfence/): A dated comparison of Wordfence Free's firewall, scanner and login tools with Ironlatch Security Scanner 0.1.0. Based on documentation, not a detection test.
 - [Contact](https://amazingplugins.com/contact/): Contact AmazingPlugins for plugin support, general questions, privacy requests, or accessibility feedback. Tell us your WooCommerce version and what you saw.
-- [WooCommerce Plugin FAQs](https://amazingplugins.com/faq/): Answers about Shipping Rules Tester, Accessibility Fixer, and Stale Order Cleaner: installation, compatibility, read-only checks, and order cleanup.
-- [WordPress and WooCommerce Plugin Catalog](https://amazingplugins.com/plugins/): Explore AmazingPlugins tools for WordPress security, WooCommerce accessibility, shipping checks, and order cleanup. See current availability for each plugin.
+- [WooCommerce Plugin FAQs](https://amazingplugins.com/faq/): Answers about Tablewright, Shipping Rules Tester, Accessibility Fixer, and Stale Order Cleaner: installation, compatibility, read-only checks, and order cleanup.
+- [WordPress and WooCommerce Plugin Catalog](https://amazingplugins.com/plugins/): Explore AmazingPlugins tools for WordPress database cleanup, security, WooCommerce accessibility, shipping checks, and order cleanup. See current availability for each plugin.
 - [Ironlatch Security Scanner for WordPress](https://amazingplugins.com/plugins/ironlatch-security-scanner/): Ironlatch Security Scanner is a free WordPress security plugin: hardening checks, a malware scan, file integrity, login protection and traffic controls. Every finding shows its evidence.
 - [Shipping Rules Tester for WooCommerce](https://amazingplugins.com/plugins/shipping-rules-tester-for-woocommerce/): Check WooCommerce shipping zones and local rates with sample destinations and packages. Compare scenarios without changing your store settings.
 - [Stale Order Cleaner for WooCommerce](https://amazingplugins.com/plugins/stale-order-cleaner-for-woocommerce/): Find old pending, failed, cancelled, draft, and trashed WooCommerce orders by status and age, check how many match with a dry scan, then permanently delete them.
@@ -55,8 +55,9 @@ Source: https://github.com/AmazingPlugins/stale-order-cleaner-for-woocommerce
 - [Terms of Service](https://amazingplugins.com/terms/): Terms of service for AmazingPlugins: how you may use this website and our free WooCommerce plugins, plus warranty, liability, and contact details.
 - [WordPress Security Checklist for Site Owners](https://amazingplugins.com/wordpress-security/): A practical WordPress security checklist: updates, logins, public backups and logs, file integrity, and how to confirm a fix after a scan.
 
-## Guides (49)
+## Guides (50)
 
+- [Tablewright Database Manager is on WordPress.org](https://amazingplugins.com/blog/tablewright-database-manager-is-on-wordpress-org/) (2026-12-07): Install Tablewright 0.16.5 to see what fills your WordPress database and which plugin left it. Most cleanups go to a trash you can restore from.
 - [10 Common E-commerce Accessibility Issues (With Fixes)](https://amazingplugins.com/blog/10-common-accessibility-issues-on-e-commerce-sites/) (2026-11-27): The 10 accessibility violations most common on e-commerce sites, from missing alt text to keyboard traps, with a practical fix for each one.
 - [How to Buy an Accessibility Checker for WooCommerce](https://amazingplugins.com/blog/accessibility-checker-tool-buying-guide/) (2026-11-27): What an accessibility checker can and cannot fix on a WooCommerce store, a WCAG 2.2 buyer checklist, and the questions to ask before you pay.
 - [Does the ADA Apply to Your WooCommerce Store?](https://amazingplugins.com/blog/does-the-ada-actually-apply-to-your-woocommerce-store/) (2026-11-27): Does the ADA apply to your WooCommerce store? Learn when ADA Title III, EN301549, and the EU Accessibility Act apply to you.

@@ -4,6 +4,7 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 import matter from 'gray-matter';
 import { shippingTester } from '../../src/data/shipping-rules-tester.ts';
 import { staleOrderCleaner } from '../../src/data/stale-order-cleaner.ts';
+import { tablewrightDatabaseManager } from '../../src/data/tablewright-database-manager.ts';
 import {
   ALL_AGENTS,
   CONTENT_SIGNAL,
@@ -184,8 +185,9 @@ export function renderLlms(pages: PublicPage[], articles: ArticleLink[]): string
     `- [Shipping Rules Tester source](${shippingTester.source}): Source code.`,
     `- [Stale Order Cleaner for WooCommerce](${SITE_ORIGIN}${staleOrderCleaner.path}): Find old pending, failed, cancelled, draft, or trashed orders by status and age. A dry scan shows how many match before deletion. Deletion is permanent.`,
     `- [Stale Order Cleaner source](https://github.com/AmazingPlugins/stale-order-cleaner-for-woocommerce): Source on GitHub.`,
-    link(security),
     link(database),
+    `- [Tablewright Database Manager on WordPress.org](${tablewrightDatabaseManager.directory}): Install version ${tablewrightDatabaseManager.version}.`,
+    link(security),
     '',
     '## Guides and support',
     '',

@@ -25,30 +25,56 @@ const catalogSchema = {
 };
 ---
 
-<BaseLayout title="WordPress and WooCommerce Plugin Catalog" description="Explore AmazingPlugins tools for WordPress security, WooCommerce accessibility, shipping checks, and order cleanup. See current availability for each plugin.">
+<BaseLayout title="WordPress and WooCommerce Plugin Catalog" description="Explore AmazingPlugins tools for WordPress database cleanup, security, WooCommerce accessibility, shipping checks, and order cleanup. See current availability for each plugin.">
   <BreadcrumbSchema items={[{ name: 'Home', url: '/' }, { name: 'Plugins', url: '/plugins/' }]} />
   <script type="application/ld+json" set:html={JSON.stringify(catalogSchema)} />
 
   <section class="section" style="padding-bottom: 2rem;">
     <div class="container">
       <h1>Plugins for WordPress and WooCommerce</h1>
-      <p class="page-intro">Check storefront accessibility, investigate shipping rates, or review stale orders. Ironlatch Security Scanner, our free WordPress security plugin, is coming to WordPress.org. Check each tool's job and availability below.</p>
+      <p class="page-intro">Clean up your WordPress database, check storefront accessibility, investigate shipping rates, or review stale orders. Ironlatch Security Scanner, our free WordPress security plugin, is coming to WordPress.org. Check each tool's job and availability below.</p>
     </div>
   </section>
 
   <section class="section section-alt" style="padding-top: 0;">
     <div class="container">
 
+      <article class="plugin-card" id="tablewright-database-manager">
+        <div class="plugin-header">
+          <div>
+            <div class="plugin-badges">
+              <span class="badge badge-free">Free</span>
+              <span class="badge badge-free">{tablewrightDatabaseManager.status}</span>
+            </div>
+            <h2>{tablewrightDatabaseManager.name}</h2>
+            <p class="plugin-desc">{tablewrightDatabaseManager.description}</p>
+          </div>
+        </div>
+        <div class="fixer-grid">
+          {[
+            'Options, tables and meta, biggest first',
+            'Names the plugin that left data behind',
+            'A 30-day trash with one-click restore',
+            'Cleanups that show a count first',
+            'Stale WooCommerce orders and sessions',
+            'WP-CLI commands for every cleanup',
+          ].map(text => <div class="fixer-item"><span class="fixer-check" aria-hidden="true">✓</span><span>{text}</span></div>)}
+        </div>
+        <p class="availability-note">Version {tablewrightDatabaseManager.version} is the release on WordPress.org. You'll need WordPress 6.6+ and PHP 8.1+. WooCommerce is optional.</p>
+        <p class="related">
+          <a href={tablewrightDatabaseManager.announcement}>Announcement</a>
+          <a href={`${tablewrightDatabaseManager.path}#compare`}>How it compares</a>
+        </p>
+        <div class="plugin-actions">
+          <a href={tablewrightDatabaseManager.path} class="btn btn-primary">View plugin details</a>
+          <a href={tablewrightDatabaseManager.directory} class="btn btn-outline" target="_blank" rel="noopener">Free on WordPress.org →</a>
+        </div>
+      </article>
+
       <article class="plugin-card" id="ironlatch-security-scanner">
         <div class="plugin-header"><div><div class="plugin-badges"><span class="badge badge-soon">Coming to WordPress.org</span></div><h2>Ironlatch Security Scanner</h2><p class="plugin-desc">A free WordPress security plugin: hardening checks, a malware scan, file integrity, login protection and traffic controls. Every finding shows its evidence, and nothing changes until you approve it.</p></div></div>
         <p class="availability-note">Version 0.1.0 is built but isn't on WordPress.org yet. The product page lists what it does and what it doesn't.</p>
         <div class="plugin-actions"><a href={ironlatchSecurityScanner.path} class="btn btn-primary">See the plugin</a></div>
-      </article>
-
-      <article class="plugin-card" id="tablewright-database-manager">
-        <div class="plugin-header"><div><div class="plugin-badges"><span class="badge badge-soon">Coming to WordPress.org</span></div><h2>Tablewright Database Manager</h2><p class="plugin-desc">A free WordPress plugin that shows what makes your database big, who owns it, and what is safe to clean. Anything it removes goes to a trash you can restore from for 30 days.</p></div></div>
-        <p class="availability-note">Version 0.11.0 is built and tested, but it isn't on WordPress.org yet. The product page lists what it does and what it doesn't.</p>
-        <div class="plugin-actions"><a href={tablewrightDatabaseManager.path} class="btn btn-primary">See the plugin</a></div>
       </article>
 
       <article class="plugin-card">

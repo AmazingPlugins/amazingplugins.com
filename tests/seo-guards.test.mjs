@@ -1,5 +1,5 @@
 // Guards the intentional SEO choices that were code-only: canonicals, sitemap contents, and the
-// pre-launch holds (Ironlatch, Tablewright). Reads dist/, so run `npm run build` first.
+// pre-launch holds (Ironlatch). Reads dist/, so run `npm run build` first.
 import assert from 'node:assert/strict';
 import { readdir, readFile } from 'node:fs/promises';
 import test from 'node:test';
@@ -7,7 +7,6 @@ import test from 'node:test';
 const dist = new URL('../dist/client/', import.meta.url);
 const held = [
   '/plugins/ironlatch-security-scanner/',
-  '/plugins/tablewright-database-manager/',
   '/compare/ironlatch-security-scanner-vs-wordfence/',
   '/compare/ironlatch-security-scanner-vs-custonis/',
 ];

@@ -147,6 +147,10 @@ If SQL makes you nervous, or you just do not want to spend your afternoon in php
 
 That preview step matters more than most people realize. The difference between a safe cleanup and a support ticket is usually whether you looked at what was about to be deleted before it happened.
 
+### How Tablewright Helps
+
+[Tablewright Database Manager](/plugins/tablewright-database-manager/) is our free cleaner for the rest of the database. It shows which options, tables and meta keys take the most space and which plugin each group belongs to, including plugins you already removed. Expired transients, orphan postmeta, old revisions and Action Scheduler history each show a count before anything runs. Most cleanups go to a trash for 30 days, so you can restore them. It's on [WordPress.org](https://wordpress.org/plugins/tablewright-database-manager/).
+
 ### How Stale Order Cleaner Helps
 
 Orders are usually the trickiest part of cleanup to do manually. You need to be careful about which statuses are actually safe to remove. That is exactly what [Stale Order Cleaner for WooCommerce](https://github.com/AmazingPlugins/stale-order-cleaner-for-woocommerce) handles. The [plugin page](/plugins/stale-order-cleaner-for-woocommerce/) lists the statuses, ages, and requirements.
