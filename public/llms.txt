@@ -19,7 +19,7 @@
 ## Guides and support
 
 - [Blog](https://amazingplugins.com/blog/): Guides, tutorials, and checklists on WooCommerce accessibility, bulk editing, ADA and EAA requirements, and keeping an online store running smoothly.
-- [How to Test WooCommerce Shipping Zones and Rates](https://amazingplugins.com/blog/how-to-test-woocommerce-shipping-zones-and-rates/): Check WooCommerce shipping zone order, missing rates, free-shipping thresholds, and product classes with sample packages and a final checkout test.
+- [Which Shipping Zone Is WooCommerce Matching? Debug a Missing Rate](https://amazingplugins.com/blog/how-to-test-woocommerce-shipping-zones-and-rates/): Find the shipping zone WooCommerce matches when a rate is missing at checkout: built-in debug mode, zone order, free shipping, and plugins that test a package.
 - [WooCommerce Plugin FAQs](https://amazingplugins.com/faq/): Answers about Tablewright, Shipping Rules Tester, and Accessibility Fixer: installation, compatibility, and read-only checks.
 - [Free WooCommerce Plugins for Your Store](https://amazingplugins.com/): Clean up your WordPress database, fix accessibility issues, or check shipping zones and rates. Free plugins with clear setup guides.
 - [About](https://amazingplugins.com/about/): AmazingPlugins makes free WooCommerce tools for accessibility fixes, shipping checks, and order cleanup.

@@ -19,6 +19,10 @@ export const shippingFAQs = [
     answer: 'No. The tester reads your current configuration and calculates a sample result. It does not change shipping settings, products, orders, or customers. Test inputs and results are not saved.',
   },
   {
+    question: 'Do I need a plugin to see which shipping zone matched?',
+    answer: 'No. WooCommerce has a built-in debug mode under WooCommerce > Settings > Shipping > Shipping settings that names the matched zone on the classic Cart page. It may not show on the block cart or checkout. This tester helps when you want to compare several destinations and sample packages without building a cart each time.',
+  },
+  {
     question: 'Which shipping methods can I test?',
     answer: 'The tester supports built-in flat rate, free shipping, and local pickup when they can be calculated from a sample package. Methods that need live cart data or an external provider are marked as skipped, with an explanation.',
   },
