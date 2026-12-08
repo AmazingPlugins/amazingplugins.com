@@ -20,9 +20,9 @@ const blogLastModified = new Map(
     }),
 );
 
-// Held pages: noindex in the layout and kept out of the sitemap. The two Ironlatch comparisons were written for version 0.1.0
-// (2026-10-20); they stay held until they are rechecked against the current release.
-const heldFromIndex = ['/compare/ironlatch-security-scanner-vs-wordfence/', '/compare/ironlatch-security-scanner-vs-custonis/'];
+// Held pages: noindex in the layout and kept out of the sitemap. Nothing is held right now. Add a path here when a page
+// must stay out of search until it is rechecked.
+const heldFromIndex = [];
 
 export default defineConfig({
   site: 'https://amazingplugins.com',
