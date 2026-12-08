@@ -4,9 +4,10 @@ import BreadcrumbSchema from '../../components/BreadcrumbSchema.astro';
 import FAQSection from '../../components/FAQSection.astro';
 import { staleOrderCleaner as plugin, staleOrderFAQs } from '../../data/stale-order-cleaner';
 
-// Versions 1.1.0 and 1.1.1 were tested as installed ZIPs on WordPress 7.1.5 and WooCommerce 11.3.1, with HPOS on and off,
-// on test stores: list, count, export, trash, restore and permanent delete. A 20,000-order run covered the scan,
-// list and export. Not tested on a real store, with subscriptions, refunds, or custom order statuses.
+// Versions 1.1.0, 1.1.1 and 1.2.0 were tested as installed ZIPs on WordPress 7.1.5 and WooCommerce 11.3.1, with HPOS on
+// and off, on test stores: list, count, export, trash, restore and permanent delete. Version 1.2.0 trash and delete run
+// in batches of 100: 21,000 orders trashed and 20,000 deleted at a 256 MB PHP limit, peak memory about 121 to 125 MB.
+// Not tested on a real store, with subscriptions, refunds, custom order statuses, or hosts with strict request limits.
 const facts = [
   { label: 'Price', value: 'Free. No Pro version.' },
   { label: 'License', value: 'GPLv2 or later' },
@@ -18,9 +19,9 @@ const facts = [
   { label: 'Minimum age', value: 'Any age, 7, 14, 30, 60, 90, 180, 365 days' },
   { label: 'Scan', value: 'Shows how many orders match and lists them, 25 per page, with a link to each order. Changes nothing.' },
   { label: 'CSV export', value: 'Order number, date, status, total, currency, payment method, customer name. No email, phone, or address.' },
-  { label: 'Deletion', value: 'Your choice each time: move to the WooCommerce trash (the default, restorable) or delete permanently. Orders already in the trash can only be deleted permanently.' },
+  { label: 'Deletion', value: 'Your choice each time: move to the WooCommerce trash (the default, restorable) or delete permanently. Orders already in the trash can only be deleted permanently. Both run in batches of 100 with progress and a Stop button.' },
   { label: 'Trash', value: 'Needs the WordPress trash to be on (EMPTY_TRASH_DAYS above 0, default 30). If it is 0, only permanent delete is offered.' },
-  { label: 'Tested on', value: 'WordPress 7.1.5 and WooCommerce 11.3.1 on test stores. Not tested on a real store, with subscriptions, refunds, or custom order statuses.' },
+  { label: 'Tested on', value: 'WordPress 7.1.5 and WooCommerce 11.3.1 on test stores, including runs of 20,000 orders at a 256 MB PHP limit. Not tested on a real store, with subscriptions, refunds, custom order statuses, or hosts with strict request limits.' },
   { label: 'Permission needed', value: 'manage_woocommerce' },
   { label: 'Where to find it', value: 'WooCommerce > Order Cleaner' },
   { label: 'Install from', value: 'GitHub (not on WordPress.org)' },
@@ -59,7 +60,7 @@ const softwareSchema = {
       </nav>
       <div class="status-row"><span class="status">{plugin.status}</span><span class="eyebrow">Free · WooCommerce</span></div>
       <h1 class="display">Stale Order Cleaner <em>for WooCommerce.</em></h1>
-      <p class="lede">Stale Order Cleaner finds WooCommerce orders in Pending Payment, Failed, Cancelled, Draft, or Trashed status that are older than an age you choose, and removes them in one bulk action. You scan first to see and export the matching orders. They go to the WooCommerce trash by default, where you can restore them. Permanent deletion cannot be undone.</p>
+      <p class="lede">Stale Order Cleaner finds WooCommerce orders in Pending Payment, Failed, Cancelled, Draft, or Trashed status that are older than an age you choose, and removes them in batches. You scan first to see and export the matching orders. They go to the WooCommerce trash by default, where you can restore them. Permanent deletion cannot be undone.</p>
       <div class="actions">
         <a href={plugin.source} class="btn btn-primary" target="_blank" rel="noopener">Get it on GitHub</a>
         <a href="#how-it-works" class="btn btn-ghost">See how it works</a>
@@ -76,7 +77,7 @@ const softwareSchema = {
         <li><span class="step-number" aria-hidden="true">01</span><h3>Open the screen</h3><p>Go to <strong>WooCommerce &gt; Order Cleaner</strong>. Summary cards show how many stale orders you have in each status.</p></li>
         <li><span class="step-number" aria-hidden="true">02</span><h3>Pick statuses and age</h3><p>Choose one or more of the five statuses and a minimum age. The default is 30 days.</p></li>
         <li><span class="step-number" aria-hidden="true">03</span><h3>Scan and review</h3><p>The scan reports how many orders match, such as "12 orders found", and lists them 25 per page. Export CSV saves the list. Nothing is changed. The delete button stays off until a scan finds orders.</p></li>
-        <li><span class="step-number" aria-hidden="true">04</span><h3>Trash or delete</h3><p>Pick "Move to the trash" (the default) or "Delete permanently", then confirm the browser prompt, which states how many orders it affects.</p></li>
+        <li><span class="step-number" aria-hidden="true">04</span><h3>Trash or delete</h3><p>Pick "Move to the trash" (the default) or "Delete permanently", then confirm the browser prompt, which states how many orders it affects. Orders are handled 100 at a time with progress shown, and Stop ends the run after the current batch.</p></li>
       </ol>
     </div>
   </section>
@@ -107,7 +108,7 @@ const softwareSchema = {
         </ul>
       </div>
       <div>
-        <p class="scope-note"><strong>Back up first.</strong> Orders moved to the trash can be restored until WooCommerce empties the trash. Permanent deletion cannot be undone. Take a database backup, scan, and start with a conservative age such as 90 days. The plugin processes every matching order in one request, whether it trashes or deletes them, so on a store with a very large backlog, work in smaller batches by narrowing the status or age.</p>
+        <p class="scope-note"><strong>Back up first.</strong> Orders moved to the trash can be restored until WooCommerce empties the trash. Permanent deletion cannot be undone. Take a database backup, scan, and start with a conservative age such as 90 days. Trashing and deleting run in batches of 100, so a large backlog does not need to be split up by hand. Keep the page open until it finishes, which takes minutes on a very large store. If a request fails, the run stops and reports how many orders were handled and how many are still waiting.</p>
       </div>
     </div>
   </section>
