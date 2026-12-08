@@ -5,8 +5,8 @@ import { shippingTester } from '../data/shipping-rules-tester';
 import { tablewrightDatabaseManager as tablewright } from '../data/tablewright-database-manager';
 
 const questions = [
-  { question: 'Which plugin should I start with?', answer: 'Use Tablewright Database Manager when your WordPress database has grown and you want to know why. Use Accessibility Fixer for common accessibility issues in your WooCommerce storefront. Shipping Rules Tester helps investigate shipping zones and local rates. Stale Order Cleaner finds old pending, failed, cancelled, draft, or trashed orders for review before deletion.' },
-  { question: 'Where can I install the plugins?', answer: 'Tablewright Database Manager, Accessibility Fixer and Shipping Rules Tester are on WordPress.org. Stale Order Cleaner is available through its GitHub repository. Each plugin listing links to its current install page.' },
+  { question: 'Which plugin should I start with?', answer: 'Use Tablewright Database Manager when your WordPress database has grown and you want to know why. Use Accessibility Fixer for common accessibility issues in your WooCommerce storefront. Shipping Rules Tester helps investigate shipping zones and local rates.' },
+  { question: 'Where can I install the plugins?', answer: 'Tablewright Database Manager, Accessibility Fixer and Shipping Rules Tester are on WordPress.org. Each plugin listing links to its current install page.' },
   { question: 'Do I need all the plugins?', answer: 'No. Each plugin has a separate job. Choose the one that matches your store’s problem and check its requirements before installing.' },
 ];
 
@@ -16,7 +16,7 @@ const organizationSchema = {
   "@type": "Organization",
   "name": "AmazingPlugins",
   "url": "https://amazingplugins.com",
-  "description": "Free WordPress and WooCommerce plugins for database cleanup, accessibility fixes, shipping rule checks, and order cleanup.",
+  "description": "Free WordPress and WooCommerce plugins for database cleanup, accessibility fixes, and shipping rule checks.",
   "sameAs": ["https://github.com/AmazingPlugins"],
   "contactPoint": {
     "@type": "ContactPoint",
@@ -26,7 +26,7 @@ const organizationSchema = {
 };
 ---
 
-<BaseLayout title="Free WooCommerce Plugins for Your Store" description="Clean up your WordPress database, fix accessibility issues, check shipping zones and rates, or clear stale orders. Free plugins with clear setup guides.">
+<BaseLayout title="Free WooCommerce Plugins for Your Store" description="Clean up your WordPress database, fix accessibility issues, or check shipping zones and rates. Free plugins with clear setup guides.">
   <!-- Organization Schema -->
   <script type="application/ld+json" set:html={JSON.stringify(organizationSchema)} />
 
@@ -56,7 +56,7 @@ const organizationSchema = {
         A <em>house</em> of plugins for WooCommerce.
       </h1>
       <p class="lede hero-lede">
-        See what fills your database, fix common accessibility issues, investigate shipping rules, and clear out stale orders. Pick the tool for the job.
+        See what fills your database, fix common accessibility issues, and investigate shipping rules. Pick the tool for the job.
       </p>
       <div class="hero-btns">
         <a href="/plugins/" class="btn btn-primary" style="padding:16px 28px;font-size:16px;">
@@ -114,16 +114,6 @@ const organizationSchema = {
             <span class="tile-action">View plugin details <span aria-hidden="true">↗</span></span>
           </div>
         </a>
-        <a href="/plugins/#stale-order-cleaner" class="tile tile-grad-cream product-tile">
-          <div style="display:flex;justify-content:space-between;align-items:flex-start;">
-            <span class="eyebrow">Source on GitHub</span>
-          </div>
-          <div>
-            <h3 class="display" style="font-size:32px;letter-spacing:-0.02em;line-height:1.05;">Stale Order Cleaner</h3>
-            <p class="tile-description">Find old pending, failed, and cancelled orders. See and export the matching orders, then move them to the trash or delete them.</p>
-            <span class="tile-action">View plugin details <span aria-hidden="true">↗</span></span>
-          </div>
-        </a>
       </div>
     </div>
   </section>
@@ -152,11 +142,6 @@ const organizationSchema = {
           <div style="font-family:var(--font-mono);font-size:11px;color:var(--ink-3);letter-spacing:0.14em;margin-bottom:28px;text-transform:uppercase;">03 · Shipping</div>
           <h3 class="display" style="font-size:28px;margin-bottom:16px;letter-spacing:-0.02em;">Investigate a missing shipping rate.</h3>
           <p style="font-size:15px;color:var(--ink-2);line-height:1.55;">Try a customer's destination with a sample package. Inspect the matched zone, compare package values, and see which methods need live checkout data.</p>
-        </div>
-        <div class="belief-cell">
-          <div style="font-family:var(--font-mono);font-size:11px;color:var(--ink-3);letter-spacing:0.14em;margin-bottom:28px;text-transform:uppercase;">04 · Order cleanup</div>
-          <h3 class="display" style="font-size:28px;margin-bottom:16px;letter-spacing:-0.02em;">Find the orders worth clearing out.</h3>
-          <p style="font-size:15px;color:var(--ink-2);line-height:1.55;">Filter stale orders by status and age. Scan and review the matching orders before deleting anything. Completed, processing, and on-hold orders aren't included in cleanup.</p>
         </div>
       </div>
     </div>
@@ -187,13 +172,6 @@ const organizationSchema = {
         <div class="card" style="padding:36px;">
           <div style="display:flex;gap:20px;align-items:baseline;margin-bottom:14px;">
             <span style="font-family:var(--font-mono);font-size:12px;color:var(--accent-text);letter-spacing:0.14em;">03</span>
-            <h3 class="display" style="font-size:26px;letter-spacing:-0.015em;flex:1;">Preview before order cleanup</h3>
-          </div>
-          <p style="font-size:15px;color:var(--ink-2);line-height:1.6;padding-left:44px;">Stale Order Cleaner's scan lists the orders that match your filters, 25 per page, and exports them to CSV. Deleting moves them to the WooCommerce trash by default, where you can restore them. Permanent deletion cannot be undone, so keep a backup.</p>
-        </div>
-        <div class="card" style="padding:36px;">
-          <div style="display:flex;gap:20px;align-items:baseline;margin-bottom:14px;">
-            <span style="font-family:var(--font-mono);font-size:12px;color:var(--accent-text);letter-spacing:0.14em;">04</span>
             <h3 class="display" style="font-size:26px;letter-spacing:-0.015em;flex:1;">Check the scope first</h3>
           </div>
           <p style="font-size:15px;color:var(--ink-2);line-height:1.6;padding-left:44px;">Each listing explains the supported features and links to the current source or install page. Have a store-specific question? <a href="/contact/#support">Contact support</a>.</p>
@@ -275,6 +253,9 @@ const organizationSchema = {
     grid-template-columns: repeat(2, 1fr);
     gap: 20px;
   }
+  .tiles-grid > :last-child:nth-child(odd),
+  .beliefs-grid > :last-child:nth-child(odd),
+  .principles-grid > :last-child:nth-child(odd) { grid-column: 1 / -1; }
 
   .beliefs-header {
     display: grid;

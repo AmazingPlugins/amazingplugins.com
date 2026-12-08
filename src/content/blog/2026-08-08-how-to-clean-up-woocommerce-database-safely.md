@@ -2,6 +2,7 @@
 title: "How to Clean Up a WooCommerce Database Safely"
 description: "Clean up a WooCommerce database safely: remove orphaned postmeta, expired transients, and old revisions with SQL or plugins without breaking your store."
 pubDate: 2026-08-08T00:00:00.000Z
+updatedDate: 2026-12-08T00:00:00.000Z
 author: Harun Ray
 tags:
   - WooCommerce
@@ -151,14 +152,6 @@ That preview step matters more than most people realize. The difference between 
 
 [Tablewright Database Manager](/plugins/tablewright-database-manager/) is our free cleaner for the rest of the database. It shows which options, tables and meta keys take the most space and which plugin each group belongs to, including plugins you already removed. Expired transients, orphan postmeta, old revisions and Action Scheduler history each show a count before anything runs. Most cleanups go to a trash for 30 days, so you can restore them. It's on [WordPress.org](https://wordpress.org/plugins/tablewright-database-manager/).
 
-### How Stale Order Cleaner Helps
-
-Orders are usually the trickiest part of cleanup to do manually. You need to be careful about which statuses are actually safe to remove. That is exactly what [Stale Order Cleaner for WooCommerce](https://github.com/AmazingPlugins/stale-order-cleaner-for-woocommerce) handles. The [plugin page](/plugins/stale-order-cleaner-for-woocommerce/) lists the statuses, ages, and requirements.
-
-It scans your orders by status (pending, failed, cancelled, draft, and trashed), lets you filter by age (any age, 7, 14, 30, 60, 90, 180, or 365 days), and runs a scan that shows how many orders match and lists them before anything changes. Once you confirm, it moves them to the WooCommerce trash (the default, so you can restore them) or deletes them permanently in one bulk action. It works with both classic order storage and HPOS, and it is completely free.
-
-The workflow is simple: scan, check the count, confirm, done. No SQL needed. Deleted orders cannot be restored from inside WooCommerce, so take a database backup first.
-
 ## Before and After: What Actually Changes
 
 Database size alone does not tell the full story, but it is a decent proxy for how much dead weight WordPress has to sort through. Here is what a typical mid-size store sees after a proper cleanup:
@@ -200,7 +193,7 @@ I have seen people rush through cleanup and regret it. These steps are not optio
 5. **Clear expired transients** from `wp_options` to free up cached data nobody is using.
 6. **Empty spam and trashed comments**, along with their orphaned commentmeta.
 7. **Delete old post revisions**, keeping only what your editorial workflow actually needs.
-8. **Clean up stale orders** (failed, cancelled, pending, draft) older than 90 days, using [Stale Order Cleaner](https://github.com/AmazingPlugins/stale-order-cleaner-for-woocommerce) if you want a scan that lists the matching orders, and a trash you can restore from, instead of raw SQL.
+8. **Clean up stale orders** (failed, cancelled, pending, draft) older than 90 days. Count them first and move them to the WooCommerce trash so you can restore them, instead of raw SQL.
 9. **Check your site thoroughly** after cleanup: checkout, product pages, admin dashboard, and recent orders.
 10. **Schedule your next cleanup** for 60 to 90 days out so bloat never builds back up to where you started.
 
