@@ -20,8 +20,9 @@ const blogLastModified = new Map(
     }),
 );
 
-// Pre-launch pages (Ironlatch Security Scanner): noindex in the layout and kept out of the sitemap. Remove at launch.
-const heldFromIndex = ['/plugins/ironlatch-security-scanner/', '/compare/ironlatch-security-scanner-vs-wordfence/', '/compare/ironlatch-security-scanner-vs-custonis/'];
+// Held pages: noindex in the layout and kept out of the sitemap. The two Ironlatch comparisons were written for version 0.1.0
+// (2026-10-20); they stay held until they are rechecked against the current release.
+const heldFromIndex = ['/compare/ironlatch-security-scanner-vs-wordfence/', '/compare/ironlatch-security-scanner-vs-custonis/'];
 
 export default defineConfig({
   site: 'https://amazingplugins.com',
