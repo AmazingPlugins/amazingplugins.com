@@ -7,7 +7,7 @@ export const staleOrderCleaner = {
   path: '/plugins/stale-order-cleaner-for-woocommerce/',
   source: 'https://github.com/AmazingPlugins/stale-order-cleaner-for-woocommerce',
   status: 'On GitHub',
-  version: '1.2.0',
+  version: '1.3.0',
   updated: '2026-12-08',
   description: 'Find old pending, failed, cancelled, draft, and trashed WooCommerce orders by status and age, review and export the matches, then move them to the WooCommerce trash or delete them permanently.',
 };

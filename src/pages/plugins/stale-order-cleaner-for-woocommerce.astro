@@ -4,9 +4,10 @@ import BreadcrumbSchema from '../../components/BreadcrumbSchema.astro';
 import FAQSection from '../../components/FAQSection.astro';
 import { staleOrderCleaner as plugin, staleOrderFAQs } from '../../data/stale-order-cleaner';
 
-// Versions 1.1.0, 1.1.1 and 1.2.0 were tested as installed ZIPs on WordPress 7.1.5 and WooCommerce 11.3.1, with HPOS on
+// Versions 1.1.0, 1.1.1, 1.2.0 and 1.3.0 were tested as installed ZIPs on WordPress 7.1.5 and WooCommerce 11.3.1, with HPOS on
 // and off, on test stores: list, count, export, trash, restore and permanent delete. Version 1.2.0 trash and delete run
 // in batches of 100: 21,000 orders trashed and 20,000 deleted at a 256 MB PHP limit, peak memory about 121 to 125 MB.
+// Version 1.3.0 renames code and headers only (text domain, soclean prefix) and re-ran the same checks. 21,000 trashed peaked at 121 to 123 MB, 20,000 deleted at 121 to 125 MB.
 // Not tested on a real store, with subscriptions, refunds, custom order statuses, or hosts with strict request limits.
 const facts = [
   { label: 'Price', value: 'Free. No Pro version.' },
