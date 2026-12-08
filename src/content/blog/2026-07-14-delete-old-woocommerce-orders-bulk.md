@@ -122,7 +122,7 @@ The <a href="https://github.com/AmazingPlugins/stale-order-cleaner-for-woocommer
 - Summary cards showing pending, failed, cancelled, draft, and trashed order counts
 - Status checkboxes to select which types to clean
 - Age filter (7, 14, 30, 60, 90, 180, or 365 days)
-- Dry-run preview before any deletion happens
+- A dry scan that shows how many orders match before anything is deleted (a count, not a list)
 - One-click bulk delete with confirmation
 - HPOS compatible (works with High-Performance Order Storage)
 
