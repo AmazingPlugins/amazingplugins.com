@@ -4,7 +4,7 @@ description: >-
   Learn how to bulk edit WooCommerce variations: attributes, prices, stock, and
   shipping classes across hundreds of variants at once.
 pubDate: 2026-04-14T00:00:00.000Z
-author: Harun Ray
+author: "Harun R. Rayhan"
 tags:
   - WooCommerce
   - Bulk Edit

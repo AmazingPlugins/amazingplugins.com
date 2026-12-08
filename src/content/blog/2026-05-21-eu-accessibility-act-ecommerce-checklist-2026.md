@@ -5,7 +5,7 @@ description: >-
   path, document barriers, and check national requirements.
 pubDate: 2026-05-21T10:25:00.000Z
 updatedDate: 2026-09-28T00:00:00.000Z
-author: Harun Ray
+author: "Harun R. Rayhan"
 tags:
   - EAA
   - EU

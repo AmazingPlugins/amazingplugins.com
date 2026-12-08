@@ -6,7 +6,7 @@ description: >-
   already does.
 pubDate: 2026-04-12T00:00:00.000Z
 updatedDate: 2026-11-26T00:00:00.000Z
-author: Harun Ray
+author: "Harun R. Rayhan"
 tags:
   - WooCommerce
   - Bulk Edit

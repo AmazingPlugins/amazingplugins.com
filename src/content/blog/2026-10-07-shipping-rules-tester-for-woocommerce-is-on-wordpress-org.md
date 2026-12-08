@@ -2,7 +2,7 @@
 title: "Shipping Rules Tester is on WordPress.org"
 description: "Install AP Shipping Rules Tester 1.2.8 and check a sample package against your WooCommerce zones. It skips live-cart and carrier methods."
 pubDate: 2026-10-07
-author: "Harun Ray"
+author: "Harun R. Rayhan"
 tags: ["woocommerce", "shipping", "wordpress"]
 seoKeywords: ["WooCommerce shipping rules tester", "test shipping zones", "WordPress.org shipping plugin"]
 seoCategory: "WooCommerce shipping"

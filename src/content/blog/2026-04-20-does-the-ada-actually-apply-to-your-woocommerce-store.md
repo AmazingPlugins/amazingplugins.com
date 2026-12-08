@@ -5,7 +5,7 @@ description: >-
   EN301549, and the EU Accessibility Act apply to you.
 pubDate: 2026-04-20T00:00:00.000Z
 updatedDate: 2026-11-27T00:00:00.000Z
-author: Harun Ray
+author: "Harun R. Rayhan"
 tags:
   - ADA
   - EU Accessibility Act

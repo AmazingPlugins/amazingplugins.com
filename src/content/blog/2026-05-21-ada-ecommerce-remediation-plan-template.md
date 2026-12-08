@@ -5,7 +5,7 @@ description: >-
   stores, with fields for issue, WCAG criterion, owner, fix, evidence, and due
   date.
 pubDate: 2026-05-21T10:20:00.000Z
-author: Harun Ray
+author: "Harun R. Rayhan"
 tags:
   - ADA
   - Ecommerce

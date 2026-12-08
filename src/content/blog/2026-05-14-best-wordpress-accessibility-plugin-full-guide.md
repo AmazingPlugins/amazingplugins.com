@@ -5,7 +5,7 @@ description: >-
   scanners, real code fixers, and overlays, plus what WCAG 2.2 AA actually needs.
 pubDate: 2026-05-14T13:02:19.339Z
 updatedDate: 2026-09-28T00:00:00.000Z
-author: Harun Ray
+author: "Harun R. Rayhan"
 tags:
   - Accessibility
   - WooCommerce

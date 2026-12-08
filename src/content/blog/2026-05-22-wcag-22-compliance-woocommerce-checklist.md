@@ -3,7 +3,7 @@ title: "WooCommerce WCAG 2.2 AA Checklist: Six New Criteria to Test"
 description: "A practical WCAG 2.2 AA checklist for WooCommerce: test focus, dragging, target size, help, repeated input, and authentication on your actual store."
 pubDate: 2026-05-22T13:03:41.048Z
 updatedDate: 2026-09-28T00:00:00.000Z
-author: Harun Ray
+author: "Harun R. Rayhan"
 tags:
   - WooCommerce
   - Accessibility

@@ -4,7 +4,7 @@ description: >-
   WooCommerce sites fail WCAG for predictable reasons. Learn what breaks
   compliance most often and how to fix each violation.
 pubDate: 2026-05-08T00:00:00.000Z
-author: Harun Ray
+author: "Harun R. Rayhan"
 tags:
   - WooCommerce
   - WCAG

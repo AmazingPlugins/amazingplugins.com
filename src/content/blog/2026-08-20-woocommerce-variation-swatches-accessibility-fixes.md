@@ -2,7 +2,7 @@
 title: "Are WooCommerce Variation Swatches Hurting Accessibility?"
 description: "Most WooCommerce color and size swatch plugins render unlabeled divs instead of real form controls. Here's how to test your swatches and fix them."
 pubDate: 2026-08-20T00:00:00.000Z
-author: "Harun Ray"
+author: "Harun R. Rayhan"
 tags:
   - woocommerce accessibility
   - variation swatches

@@ -301,7 +301,7 @@ function writeBlogPost(filename: string, data: any, keyword: string, angle: stri
     title: data.title,
     description: data.description,
     pubDate: new Date().toISOString(),
-    author: 'Harun Ray',
+    author: 'Harun R. Rayhan',
     tags: data.tags || guessTags(keyword, angle),
     seoKeywords: [keyword],
     seoCategory: guessCategory(keyword),

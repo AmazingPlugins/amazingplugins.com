@@ -5,7 +5,7 @@ description: >-
   product images, gallery images, and variation images - with and without a
   plugin.
 pubDate: 2026-07-13T00:00:00.000Z
-author: Harun Ray
+author: "Harun R. Rayhan"
 tags:
   - WooCommerce
   - Alt Text

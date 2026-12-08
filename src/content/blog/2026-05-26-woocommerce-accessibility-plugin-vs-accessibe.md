@@ -5,7 +5,7 @@ description: >-
   each works, what to test in checkout, and what still needs human review.
 pubDate: 2026-05-26T18:40:00.000Z
 updatedDate: 2026-09-28T00:00:00.000Z
-author: Harun Ray
+author: "Harun R. Rayhan"
 tags:
   - WooCommerce
   - Accessibility

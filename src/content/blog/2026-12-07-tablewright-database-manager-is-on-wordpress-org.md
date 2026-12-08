@@ -2,7 +2,7 @@
 title: "Tablewright Database Manager is on WordPress.org"
 description: "Install Tablewright 0.16.5 to see what fills your WordPress database and which plugin left it. Most cleanups go to a trash you can restore from."
 pubDate: 2026-12-07
-author: "Harun Ray"
+author: "Harun R. Rayhan"
 tags: ["wordpress", "database", "woocommerce"]
 seoKeywords: ["WordPress database cleaner", "find plugin leftovers in database", "clean wp_options autoload"]
 seoCategory: "WordPress database"

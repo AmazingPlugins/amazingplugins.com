@@ -5,7 +5,7 @@ description: >-
   screen reader users, motor impairments, and more.
 pubDate: 2026-04-22T00:00:00.000Z
 updatedDate: 2026-11-27T00:00:00.000Z
-author: Harun Ray
+author: "Harun R. Rayhan"
 tags:
   - Keyboard Navigation
   - Accessibility

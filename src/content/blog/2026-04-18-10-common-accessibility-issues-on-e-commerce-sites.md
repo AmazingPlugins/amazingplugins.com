@@ -3,7 +3,7 @@ title: "10 Common E-commerce Accessibility Issues (With Fixes)"
 description: "The 10 accessibility violations most common on e-commerce sites, from missing alt text to keyboard traps, with a practical fix for each one."
 pubDate: 2026-04-18T00:00:00.000Z
 updatedDate: 2026-11-27T00:00:00.000Z
-author: Harun Ray
+author: "Harun R. Rayhan"
 tags:
   - Accessibility
   - WCAG

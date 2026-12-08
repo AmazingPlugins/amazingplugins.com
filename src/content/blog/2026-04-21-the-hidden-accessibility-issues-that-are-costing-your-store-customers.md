@@ -3,7 +3,7 @@ title: "Hidden Accessibility Barriers in a WooCommerce Purchase"
 description: "Find keyboard traps, unclear checkout errors, missing focus indicators, and other barriers that a visual review of your WooCommerce store can miss."
 pubDate: 2026-04-21T00:00:00.000Z
 updatedDate: 2026-11-27T00:00:00.000Z
-author: Harun Ray
+author: "Harun R. Rayhan"
 tags:
   - Accessibility
   - User Experience

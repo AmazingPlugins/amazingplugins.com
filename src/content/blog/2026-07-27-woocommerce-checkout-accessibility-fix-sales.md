@@ -2,7 +2,7 @@
 title: "WooCommerce Checkout Accessibility: 5 Issues to Fix"
 description: "Check five WooCommerce checkout accessibility barriers that cost sales, with practical keyboard, screen reader, and form tests you can run today."
 pubDate: 2026-07-27T00:00:00.000Z
-author: Harun Ray
+author: "Harun R. Rayhan"
 tags:
   - woocommerce
   - accessibility

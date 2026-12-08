@@ -3,7 +3,7 @@ title: "How to Clean Up a WooCommerce Database Safely"
 description: "Clean up a WooCommerce database safely: remove orphaned postmeta, expired transients, and old revisions with SQL or plugins without breaking your store."
 pubDate: 2026-08-08T00:00:00.000Z
 updatedDate: 2026-12-08T00:00:00.000Z
-author: Harun Ray
+author: "Harun R. Rayhan"
 tags:
   - WooCommerce
   - Database

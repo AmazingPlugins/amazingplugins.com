@@ -3,7 +3,7 @@ title: "What to Do With Pending Payment Orders in WooCommerce"
 description: "Learn why WooCommerce orders get stuck in Pending Payment, which ones are safe to cancel or delete, and how to clean them up without losing real sales."
 pubDate: 2026-08-20T00:00:00.000Z
 updatedDate: 2026-12-08T00:00:00.000Z
-author: "Harun Ray"
+author: "Harun R. Rayhan"
 tags:
   - WooCommerce
   - Orders

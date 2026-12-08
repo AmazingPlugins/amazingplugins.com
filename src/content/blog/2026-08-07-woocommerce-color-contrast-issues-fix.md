@@ -2,7 +2,7 @@
 title: "Fix WooCommerce Color Contrast Issues (2026 Guide)"
 description: "Fix WooCommerce color contrast problems that fail WCAG compliance. Learn the standards, test your store, and fix contrast issues step by step."
 pubDate: 2026-08-07T00:00:00.000Z
-author: "Harun Ray"
+author: "Harun R. Rayhan"
 tags:
   - woocommerce accessibility
   - color contrast
