@@ -10,7 +10,7 @@
 - [AP Accessibility Fixer for WooCommerce](https://amazingplugins.com/plugins/woocommerce-accessibility-fixer/): Nine free fixers for WooCommerce accessibility issues, including missing image alt text, focus styles, form labels, and skip links.
 - [Accessibility Fixer on WordPress.org](https://wordpress.org/plugins/amazingplugins-accessibility-fixer-for-woocommerce/): Install the published plugin.
 - [Shipping Rules Tester for WooCommerce](https://amazingplugins.com/plugins/shipping-rules-tester-for-woocommerce/): Check WooCommerce shipping zones and local rates with sample destinations and packages. Compare scenarios without changing your store settings.
-- [Shipping Rules Tester on WordPress.org](https://wordpress.org/plugins/ap-shipping-rules-tester-for-woocommerce/): Install version 1.2.9.
+- [Shipping Rules Tester on WordPress.org](https://wordpress.org/plugins/ap-shipping-rules-tester-for-woocommerce/): Install version 1.2.10.
 - [Shipping Rules Tester source](https://github.com/AmazingPlugins/shipping-rules-tester-for-woocommerce): Source code.
 - [Tablewright Database Manager for WordPress](https://amazingplugins.com/plugins/tablewright-database-manager/): Tablewright Database Manager is a free WordPress plugin that shows what makes your database big, who owns it, and what is safe to clean, with a trash you can restore from.
 - [Tablewright Database Manager on WordPress.org](https://wordpress.org/plugins/tablewright-database-manager/): Install version 0.16.5.
