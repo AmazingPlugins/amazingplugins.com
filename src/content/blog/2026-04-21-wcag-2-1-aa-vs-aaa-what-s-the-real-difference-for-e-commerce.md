@@ -3,7 +3,7 @@ title: "WCAG 2.1 AA vs AAA: What Changes for E-commerce?"
 description: "A practical breakdown of WCAG AA vs AAA for e-commerce: what each conformance level requires and whether AAA is worth the effort for your store."
 pubDate: 2026-04-21T00:00:00.000Z
 updatedDate: 2026-11-26T00:00:00.000Z
-author: Harun Ray
+author: "Harun R. Rayhan"
 tags:
   - WCAG
   - Accessibility Standards

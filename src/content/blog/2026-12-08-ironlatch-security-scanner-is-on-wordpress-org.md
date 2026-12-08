@@ -2,7 +2,7 @@
 title: "Ironlatch Security Scanner is on WordPress.org"
 description: "Ironlatch Security Scanner checks your WordPress security settings and scans files locally. Each finding shows its evidence. Nothing changes without approval."
 pubDate: 2026-12-08
-author: "Harun Ray"
+author: "Harun R. Rayhan"
 tags: ["wordpress", "security"]
 seoKeywords: ["WordPress security plugin", "WordPress malware scan plugin", "WordPress file integrity check"]
 seoCategory: "WordPress security"

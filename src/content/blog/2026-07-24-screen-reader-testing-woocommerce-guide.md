@@ -4,7 +4,7 @@ description: >-
   Learn how to test your WooCommerce store with a screen reader in 15 minutes
   using NVDA, VoiceOver, and JAWS, plus fast fixes.
 pubDate: 2026-07-24T00:00:00.000Z
-author: Harun Ray
+author: "Harun R. Rayhan"
 tags:
   - WooCommerce
   - Accessibility

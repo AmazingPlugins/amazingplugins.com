@@ -6,7 +6,7 @@ description: >-
   human.
 pubDate: 2026-08-25T12:00:00.000Z
 updatedDate: 2026-09-28T00:00:00.000Z
-author: Harun Ray
+author: "Harun R. Rayhan"
 tags:
   - Accessibility
   - WordPress

@@ -3,7 +3,7 @@ title: "Which Shipping Zone Is WooCommerce Matching? Debug a Missing Rate"
 description: "Find the shipping zone WooCommerce matches when a rate is missing at checkout: built-in debug mode, zone order, free shipping, and plugins that test a package."
 pubDate: 2026-09-25T00:00:00.000Z
 updatedDate: 2026-12-08T00:00:00.000Z
-author: Harun Ray
+author: "Harun R. Rayhan"
 tags:
   - WooCommerce
   - Shipping

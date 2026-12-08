@@ -5,7 +5,7 @@ description: >-
   overlays fix, what they miss, and when source-level fixes make more sense.
 pubDate: 2026-08-26T12:00:00.000Z
 updatedDate: 2026-09-28T00:00:00.000Z
-author: Harun Ray
+author: "Harun R. Rayhan"
 tags:
   - Accessibility
   - WooCommerce

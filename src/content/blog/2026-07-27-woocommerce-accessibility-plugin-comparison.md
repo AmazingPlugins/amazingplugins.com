@@ -5,7 +5,7 @@ description: >-
   See what their public documentation says and what to test on your own store.
 pubDate: 2026-07-27T00:00:00.000Z
 updatedDate: 2026-10-02T00:00:00.000Z
-author: Harun Ray
+author: "Harun R. Rayhan"
 tags:
   - WooCommerce
   - Accessibility

@@ -4,7 +4,7 @@ description: >-
   WooCommerce bulk edit not working? Here are the most common causes from memory
   limits to plugin conflicts and how to fix each.
 pubDate: 2026-04-15T00:00:00.000Z
-author: Harun Ray
+author: "Harun R. Rayhan"
 tags:
   - WooCommerce
   - Bulk Edit

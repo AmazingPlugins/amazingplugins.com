@@ -3,7 +3,7 @@ title: 'How to Buy an Accessibility Checker for WooCommerce'
 description: 'What an accessibility checker can and cannot fix on a WooCommerce store, a WCAG 2.2 buyer checklist, and the questions to ask before you pay.'
 pubDate: 2026-05-15T13:02:14.756Z
 updatedDate: 2026-11-27T00:00:00.000Z
-author: Harun Ray
+author: "Harun R. Rayhan"
 tags:
   - Accessibility
   - WooCommerce

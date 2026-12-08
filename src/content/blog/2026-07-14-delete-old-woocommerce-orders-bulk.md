@@ -5,7 +5,7 @@ description: >-
   cancelled, and draft orders - in bulk, with the WooCommerce admin, SQL, or WP-CLI.
 pubDate: 2026-07-14T00:00:00.000Z
 updatedDate: 2026-12-08T00:00:00.000Z
-author: Harun Ray
+author: "Harun R. Rayhan"
 tags:
   - WooCommerce
   - Orders

@@ -5,7 +5,7 @@ description: >-
   testing, and how to evaluate scanners, widgets, and targeted fixes.
 pubDate: 2026-05-26T13:12:43.588Z
 updatedDate: 2026-10-03T00:00:00.000Z
-author: Harun Ray
+author: "Harun R. Rayhan"
 tags:
   - WooCommerce
   - Accessibility

@@ -3,7 +3,7 @@ title: "ADA Compliance WooCommerce Plugin: Complete 2026 Guide"
 description: >-
   How to evaluate a WooCommerce accessibility plugin, test its scope, and understand what AP Accessibility Fixer 1.5.1 actually changes.
 pubDate: 2026-05-13T11:03:56.261Z
-author: Harun Ray
+author: "Harun R. Rayhan"
 tags:
   - Accessibility
   - WooCommerce

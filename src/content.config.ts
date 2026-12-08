@@ -8,7 +8,7 @@ const blog = defineCollection({
     description: z.string(),
     pubDate: z.date(),
     updatedDate: z.date().optional(),
-    author: z.string().default('Harun Ray'),
+    author: z.string().default('Harun R. Rayhan'),
     tags: z.array(z.string()).optional(),
     seoKeywords: z.array(z.string()).optional(),
     seoCategory: z.string().optional(),

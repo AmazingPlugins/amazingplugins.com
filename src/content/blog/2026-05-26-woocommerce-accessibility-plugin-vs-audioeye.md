@@ -5,7 +5,7 @@ description: >-
   that scope with a WooCommerce plugin and test the checkout either way.
 pubDate: 2026-05-26T19:00:00.000Z
 updatedDate: 2026-09-28T00:00:00.000Z
-author: Harun Ray
+author: "Harun R. Rayhan"
 tags:
   - WooCommerce
   - Accessibility

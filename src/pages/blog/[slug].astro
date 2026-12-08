@@ -53,7 +53,7 @@ const articleSchema = {
   "author": {
     "@type": "Person",
     "name": author,
-    "url": "https://harun.dev/bio"
+    "url": "https://harun.dev/bio/"
   },
   "publisher": {
     "@type": "Organization",
@@ -87,7 +87,7 @@ const articleSchema = {
           <span class="post-tag">{tags?.[0] ?? 'Accessibility'}</span>
           <time datetime={pubDate.toISOString()}>{formattedDate}</time>
           {updatedDate && <time datetime={updatedDate.toISOString()}>Updated {formattedUpdatedDate}</time>}
-          <span class="post-author">by <a href="https://harun.dev/bio" rel="author">{author}</a></span>
+          <span class="post-author">by <a href="https://harun.dev/bio/" rel="author">{author}</a></span>
         </div>
         <h1 class="post-title">{title}</h1>
         <p class="post-description">{description}</p>
@@ -105,7 +105,7 @@ const articleSchema = {
         )}
         <aside class="author-note" aria-label="About the author">
           <h2>About the author</h2>
-          <p><a href="https://harun.dev/bio" rel="author">Harun Ray</a> writes about WooCommerce tools for AmazingPlugins. His public bio lists AmazingPlugins among his projects. Where an article describes testing, check its stated method and date before treating the result as current.</p>
+          <p><a href="https://harun.dev/bio/" rel="author">Harun R. Rayhan</a> writes about WooCommerce tools for AmazingPlugins. His public bio lists AmazingPlugins among his projects. Where an article describes testing, check its stated method and date before treating the result as current.</p>
         </aside>
       </div>
     </div>

@@ -5,7 +5,7 @@ description: >-
   Vitals, image search, and content structure for WooCommerce.
 date: 2026-05-13T00:00:00.000Z
 pubDate: 2026-05-13T00:00:00.000Z
-author: Harun Ray
+author: "Harun R. Rayhan"
 tags:
   - WooCommerce
   - SEO
