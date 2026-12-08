@@ -1,14 +1,12 @@
 // Guards the intentional SEO choices that were code-only: canonicals, sitemap contents, and the
-// held pages (the two Ironlatch comparisons). Reads dist/, so run `npm run build` first.
+// held pages (none right now). Reads dist/, so run `npm run build` first.
 import assert from 'node:assert/strict';
 import { readdir, readFile } from 'node:fs/promises';
 import test from 'node:test';
 
 const dist = new URL('../dist/client/', import.meta.url);
-const held = [
-  '/compare/ironlatch-security-scanner-vs-wordfence/',
-  '/compare/ironlatch-security-scanner-vs-custonis/',
-];
+// Paths that must be noindex and out of the sitemap. Empty while nothing is held; keep it in sync with heldFromIndex in astro.config.mjs.
+const held = [];
 
 const pagePaths = async (dir = '') => {
   const out = [];
