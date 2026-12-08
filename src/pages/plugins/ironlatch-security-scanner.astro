@@ -50,7 +50,7 @@ const softwareSchema = {
 
   <section class="as-shell" id="features"><div class="wrap">
     <h2 class="as-heading">What's in version {product.version}</h2>
-    <p class="as-intro">Every protection is off when you install the plugin. Nothing runs in the background until you press Scan for the first time. After that, the scan repeats once a day.</p>
+    <p class="as-intro">Every protection is off when you install the plugin. Nothing scans until you press Scan for the first time. After that, the scan repeats once a day. The one thing that runs from the start is a REST request watch, which only records matches on your server and blocks nothing.</p>
     <div class="as-list">{product.capabilities.map(capability => <article><h3>{capability.label}</h3><p>{capability.description}</p></article>)}</div>
   </div></section>
 
@@ -72,7 +72,7 @@ const softwareSchema = {
   <section class="as-shell"><div class="wrap as-split">
     <div><h2 class="as-heading">Get it.</h2></div>
     <div class="as-prose">
-      <p>From the <a href={product.directory} target="_blank" rel="noopener">WordPress.org plugin directory</a>. It's free. Version {product.version} is the release on WordPress.org. {product.requirements}</p>
+      <p>From the <a href={product.directory} target="_blank" rel="noopener">WordPress.org plugin directory</a>. It's free. Version {product.version} is the release on WordPress.org. Read the <a href={product.announcement}>announcement</a>. {product.requirements}</p>
       <div class="as-actions"><a href={product.directory} class="btn btn-primary" target="_blank" rel="noopener">Install free on WordPress.org</a><a href="/contact/#general" class="btn btn-ghost">Ask a question</a></div>
     </div>
   </div></section>

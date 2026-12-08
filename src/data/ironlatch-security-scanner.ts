@@ -3,6 +3,7 @@ export const ironlatchSecurityScanner = {
   fullName: 'Ironlatch Security Scanner by AmazingPlugins',
   path: '/plugins/ironlatch-security-scanner/',
   directory: 'https://wordpress.org/plugins/ironlatch-security-scanner/',
+  announcement: '/blog/ironlatch-security-scanner-is-on-wordpress-org/',
   version: '0.1.12',
   status: 'On WordPress.org',
   description: 'A free WordPress security plugin: hardening checks, a malware scan, file integrity, login protection and traffic controls. Every finding shows its evidence, and nothing changes until you approve it.',
