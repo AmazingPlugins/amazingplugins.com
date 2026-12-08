@@ -7,7 +7,7 @@ export const staleOrderCleaner = {
   path: '/plugins/stale-order-cleaner-for-woocommerce/',
   source: 'https://github.com/AmazingPlugins/stale-order-cleaner-for-woocommerce',
   status: 'On GitHub',
-  version: '1.1.1',
+  version: '1.2.0',
   updated: '2026-12-08',
   description: 'Find old pending, failed, cancelled, draft, and trashed WooCommerce orders by status and age, review and export the matches, then move them to the WooCommerce trash or delete them permanently.',
 };
@@ -32,6 +32,10 @@ export const staleOrderFAQs = [
   {
     question: 'Can I export the matching orders?',
     answer: 'Yes. Export CSV downloads the orders your last scan matched: order number, date created, status, total, currency, payment method, and customer name. It leaves out email addresses, phone numbers, and street addresses. Text that starts with =, +, - or @ is saved as plain text so a spreadsheet does not run it as a formula.',
+  },
+  {
+    question: 'Can it handle a store with tens of thousands of old orders?',
+    answer: 'It was built for that. Moving to the trash and deleting both run in batches of 100 orders, with progress shown on the screen and a Stop button that ends the run after the current batch. In version 1.2.0 test runs on a WordPress and WooCommerce test site with a 256 MB PHP memory limit, moving 21,000 orders to the trash and permanently deleting 20,000 orders both finished with peak memory around 125 MB. The page has to stay open while it runs, and a very large cleanup takes minutes. If a request fails, the run stops and tells you how many orders were handled and how many are still waiting. It has not been tested on a real store, with subscriptions, refunds, or custom order statuses, or on hosts with strict request limits.',
   },
   {
     question: 'Does it ask before deleting?',

@@ -116,7 +116,7 @@ wp post delete $(wp post list --post_type=shop_order --post_status=wc-pending \
 
 The scan, the export and the trash option are described on the [Stale Order Cleaner page](/plugins/stale-order-cleaner-for-woocommerce/).
 
-The <a href="https://github.com/AmazingPlugins/stale-order-cleaner-for-woocommerce">Stale Order Cleaner for WooCommerce</a> plugin gives you a visual interface under WooCommerce > Order Cleaner. It shows exactly how many stale orders you have, lets you filter by status and minimum age, runs a scan that reports how many orders match and lists them, and then moves them to the WooCommerce trash or deletes them permanently in one bulk action after you confirm.
+The <a href="https://github.com/AmazingPlugins/stale-order-cleaner-for-woocommerce">Stale Order Cleaner for WooCommerce</a> plugin gives you a visual interface under WooCommerce > Order Cleaner. It shows exactly how many stale orders you have, lets you filter by status and minimum age, runs a scan that reports how many orders match and lists them, and then moves them to the WooCommerce trash or deletes them permanently after you confirm, 100 orders at a time with progress shown and a Stop button.
 
 **What it includes:**
 - Summary cards showing pending, failed, cancelled, draft, and trashed order counts
