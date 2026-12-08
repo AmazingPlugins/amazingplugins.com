@@ -2,7 +2,7 @@
 
 > Free WordPress and WooCommerce plugins for database cleanup, storefront accessibility fixes, and shipping checks. Product pages are the source of truth. AP Accessibility Fixer has nine free fixers and no Pro version. It does not make a store fully accessible. Shipping Rules Tester only reads shipping settings. Tablewright Database Manager shows what makes a WordPress database big and which plugin owns it. Most cleanups go to a 30-day trash first.
 
-50 guides are listed in [llms-full.txt](https://amazingplugins.com/llms-full.txt).
+51 guides are listed in [llms-full.txt](https://amazingplugins.com/llms-full.txt).
 
 ## Plugins
 
