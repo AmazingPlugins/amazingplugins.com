@@ -2,7 +2,7 @@
 title: "How to Delete Old WooCommerce Orders in Bulk"
 description: >-
   Learn how to safely delete old WooCommerce orders - pending, failed,
-  cancelled, and draft orders - in bulk, with and without plugins.
+  cancelled, and draft orders - in bulk, with the WooCommerce admin, SQL, or WP-CLI.
 pubDate: 2026-07-14T00:00:00.000Z
 updatedDate: 2026-12-08T00:00:00.000Z
 author: Harun Ray
@@ -16,7 +16,7 @@ gscSubmitted: true
 
 If your WooCommerce orders list is cluttered with old pending payments, failed checkouts, and cancelled requests, you are not alone. Every WooCommerce store accumulates junk orders over time. The real orders you need to manage get buried, and your database grows with records that will never be completed.
 
-Here is how to safely delete old WooCommerce orders in bulk - manually, via SQL, and with a free plugin.
+Here is how to safely delete old WooCommerce orders in bulk - manually, with SQL, and with WP-CLI.
 
 ## Why Delete Old Orders?
 
@@ -112,23 +112,6 @@ wp post delete $(wp post list --post_type=shop_order --post_status=wc-pending \
   --year="<$(date -d '-90 days' +%Y)") --force
 ```
 
-## Method 4: Free Plugin (Easiest for Most Store Owners)
-
-The scan, the export and the trash option are described on the [Stale Order Cleaner page](/plugins/stale-order-cleaner-for-woocommerce/).
-
-The <a href="https://github.com/AmazingPlugins/stale-order-cleaner-for-woocommerce">Stale Order Cleaner for WooCommerce</a> plugin gives you a visual interface under WooCommerce > Order Cleaner. It shows exactly how many stale orders you have, lets you filter by status and minimum age, runs a scan that reports how many orders match and lists them, and then moves them to the WooCommerce trash or deletes them permanently after you confirm, 100 orders at a time with progress shown and a Stop button.
-
-**What it includes:**
-- Summary cards showing pending, failed, cancelled, draft, and trashed order counts
-- Status checkboxes to select which types to clean
-- Age filter (7, 14, 30, 60, 90, 180, or 365 days)
-- A scan that shows how many orders match and lists them, 25 per page, before anything is changed
-- Export CSV of the matching orders (order number, date, status, total, currency, payment method, customer name; no email, phone, or address)
-- A choice between moving orders to the WooCommerce trash (the default, restorable from WooCommerce > Orders > Trash) and deleting them permanently, with a confirmation that states how many orders it affects
-- HPOS compatible (works with High-Performance Order Storage)
-
-It is 100% free with no upsells.
-
 ## How Often Should You Clean Old Orders?
 
 | Store Volume | Recommended Frequency |
@@ -148,7 +131,7 @@ This is a good thing - your reports become a more accurate reflection of actual 
 
 ## The Safe Way
 
-The safest workflow is always: back up, scan first, check which orders match, then trash or delete. This is exactly how the <a href="https://github.com/AmazingPlugins/stale-order-cleaner-for-woocommerce">Stale Order Cleaner for WooCommerce</a> works. Scan, review the list, confirm, done. No SQL and no WP-CLI. It acts on every order that matches your filters. Trashed orders can be restored until WooCommerce empties the trash, but permanent deletion cannot be undone, so keep a backup and start with a conservative age.
+The safest workflow is always: back up, count what matches first, check which orders they are, then trash or delete. Whichever method you use, run the count or a filtered list before you delete anything. Trashed orders can be restored until WooCommerce empties the trash, but permanent deletion cannot be undone, so keep a backup and start with a conservative age.
 
 ---
 

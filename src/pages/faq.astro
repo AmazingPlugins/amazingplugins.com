@@ -9,8 +9,8 @@ const groups = [
   {
     id: 'choosing-a-plugin', title: 'Choosing a plugin', href: '/plugins/', link: 'Compare all plugins',
     questions: [
-      { question: 'Which plugin should I use?', answer: 'Tablewright Database Manager shows what makes a WordPress database big and which plugin left it. Accessibility Fixer addresses common storefront accessibility issues. Shipping Rules Tester helps investigate zones and local shipping rates. Stale Order Cleaner finds old orders by status and age for review before deletion. Install the tool that matches the problem you need to solve.' },
-      { question: 'Where do I find the current install links?', answer: 'Tablewright Database Manager, Accessibility Fixer and Shipping Rules Tester are on WordPress.org. Stale Order Cleaner is available through its GitHub repository. The plugin catalog links to each current install page.' },
+      { question: 'Which plugin should I use?', answer: 'Tablewright Database Manager shows what makes a WordPress database big and which plugin left it. Accessibility Fixer addresses common storefront accessibility issues. Shipping Rules Tester helps investigate zones and local shipping rates. Install the tool that matches the problem you need to solve.' },
+      { question: 'Where do I find the current install links?', answer: 'Tablewright Database Manager, Accessibility Fixer and Shipping Rules Tester are on WordPress.org. The plugin catalog links to each current install page.' },
       { question: 'What should I include in a support request?', answer: 'Tell us the plugin name and version, your WordPress and WooCommerce versions, the steps you took, and what you expected to happen. Include a screenshot or error message if it helps explain the issue. Leave passwords, API keys, and customer information out of the message.' },
     ],
   },
@@ -31,18 +31,10 @@ const groups = [
       { question: 'Where can I check compatibility before installing?', answer: 'Use the current WordPress.org listing for requirements, the changelog, and installation instructions. Check those requirements against your store before installing or updating.' },
     ],
   },
-  {
-    id: 'stale-order-cleaner', title: 'Stale Order Cleaner', href: '/plugins/stale-order-cleaner-for-woocommerce/', link: 'See order cleanup features',
-    questions: [
-      { question: 'Which orders can Stale Order Cleaner remove?', answer: 'It finds pending, failed, cancelled, draft, and trashed orders using status and minimum-age filters. Completed, processing, and on-hold orders are excluded from cleanup. Scan first to see and export the matching orders before you delete or trash them.' },
-      { question: 'Can I undo an order deletion?', answer: 'It depends on the option you pick. Orders moved to the WooCommerce trash (the default) can be restored from WooCommerce > Orders > Trash until WooCommerce empties it. Permanent deletion cannot be undone, so keep a backup. Deleting an order does not delete the customer account.' },
-      { question: 'Does Stale Order Cleaner work with HPOS?', answer: 'Yes. It supports both legacy WooCommerce order tables and High-Performance Order Storage (HPOS).' },
-    ],
-  },
 ];
 ---
 
-<BaseLayout title="WooCommerce Plugin FAQs" description="Answers about Tablewright, Shipping Rules Tester, Accessibility Fixer, and Stale Order Cleaner: installation, compatibility, read-only checks, and order cleanup.">
+<BaseLayout title="WooCommerce Plugin FAQs" description="Answers about Tablewright, Shipping Rules Tester, and Accessibility Fixer: installation, compatibility, and read-only checks.">
   <BreadcrumbSchema items={[{ name: 'Home', url: '/' }, { name: 'FAQ', url: '/faq/' }]} />
   <FAQSchema questions={groups.flatMap(group => group.questions)} />
   <section class="page-hero">

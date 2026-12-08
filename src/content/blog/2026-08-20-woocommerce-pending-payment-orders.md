@@ -2,6 +2,7 @@
 title: "What to Do With Pending Payment Orders in WooCommerce"
 description: "Learn why WooCommerce orders get stuck in Pending Payment, which ones are safe to cancel or delete, and how to clean them up without losing real sales."
 pubDate: 2026-08-20T00:00:00.000Z
+updatedDate: 2026-12-08T00:00:00.000Z
 author: "Harun Ray"
 tags:
   - WooCommerce
@@ -95,14 +96,6 @@ WHERE post_type = 'shop_order'
 ```
 
 If your store uses WooCommerce's High-Performance Order Storage (HPOS), orders live in `wp_wc_orders` instead of `wp_posts`, and this query needs adjusting to match. Check WooCommerce > Settings > Advanced > Features to see which storage mode you're on before running anything.
-
-## Method 4: A Plugin That Does the Filtering For You
-
-Manually deciding which pending orders are safe requires checking status and age for every single order, which is exactly the kind of repetitive task a plugin should handle instead of a person clicking through pages of the orders screen.
-
-The [Stale Order Cleaner for WooCommerce](https://github.com/AmazingPlugins/stale-order-cleaner-for-woocommerce) plugin adds a screen under WooCommerce > Order Cleaner that shows a live count of pending, failed, cancelled, draft, and trashed orders, lets you filter by status and a minimum age (any age, or 7 to 365 days), and runs a scan that tells you how many orders match and lists them, 25 per page, before you confirm anything. You can export the list to CSV. Nothing is changed until you've run the scan and confirmed the prompt. See the [Stale Order Cleaner page](/plugins/stale-order-cleaner-for-woocommerce/) for requirements and limits.
-
-It's free, works with both legacy post-based storage and HPOS, and never includes orders in Processing, On Hold, or Completed regardless of age. By default it moves what matches to the WooCommerce trash, where you can restore it until WooCommerce empties the trash. If you choose permanent delete, those orders cannot be restored from inside WooCommerce, so take a database backup first.
 
 ## After You Clean Up: Prevent the Backlog From Coming Back
 

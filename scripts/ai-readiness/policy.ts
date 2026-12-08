@@ -60,11 +60,10 @@ export const RATE_LIMIT = {
 };
 
 export const PRODUCT_SUMMARY = [
-  'Free WordPress and WooCommerce plugins for database cleanup, storefront accessibility fixes, shipping checks, and stale order cleanup.',
+  'Free WordPress and WooCommerce plugins for database cleanup, storefront accessibility fixes, and shipping checks.',
   'Product pages are the source of truth.',
   'AP Accessibility Fixer has nine free fixers and no Pro version. It does not make a store fully accessible.',
   'Shipping Rules Tester only reads shipping settings.',
-  'Stale Order Cleaner lists old orders after a scan and can move them to the WooCommerce trash or delete them. Permanent deletion cannot be undone.',
   'Tablewright Database Manager shows what makes a WordPress database big and which plugin owns it. Most cleanups go to a 30-day trash first.',
 ].join(' ');
 

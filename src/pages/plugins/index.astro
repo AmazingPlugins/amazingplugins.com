@@ -2,7 +2,6 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import BreadcrumbSchema from '../../components/BreadcrumbSchema.astro';
 import { shippingTester } from '../../data/shipping-rules-tester';
-import { staleOrderCleaner } from '../../data/stale-order-cleaner';
 import { ironlatchSecurityScanner } from '../../data/ironlatch-security-scanner';
 import { tablewrightDatabaseManager } from '../../data/tablewright-database-manager';
 
@@ -18,21 +17,20 @@ const catalogSchema = {
   itemListElement: [
     { name: 'WooCommerce Accessibility Fixer', url: '/plugins/woocommerce-accessibility-fixer/' },
     { name: shippingTester.name, url: shippingTester.path },
-    { name: 'Stale Order Cleaner for WooCommerce', url: staleOrderCleaner.path },
     { name: ironlatchSecurityScanner.fullName, url: ironlatchSecurityScanner.path },
     { name: tablewrightDatabaseManager.fullName, url: tablewrightDatabaseManager.path },
   ].map((item, index) => ({ '@type': 'ListItem', position: index + 1, name: item.name, url: new URL(item.url, Astro.site).href })),
 };
 ---
 
-<BaseLayout title="WordPress and WooCommerce Plugin Catalog" description="Explore AmazingPlugins tools for WordPress database cleanup, security, WooCommerce accessibility, shipping checks, and order cleanup. See current availability for each plugin.">
+<BaseLayout title="WordPress and WooCommerce Plugin Catalog" description="Explore AmazingPlugins tools for WordPress database cleanup, security, WooCommerce accessibility, and shipping checks. See current availability for each plugin.">
   <BreadcrumbSchema items={[{ name: 'Home', url: '/' }, { name: 'Plugins', url: '/plugins/' }]} />
   <script type="application/ld+json" set:html={JSON.stringify(catalogSchema)} />
 
   <section class="section" style="padding-bottom: 2rem;">
     <div class="container">
       <h1>Plugins for WordPress and WooCommerce</h1>
-      <p class="page-intro">Clean up your WordPress database, check storefront accessibility, investigate shipping rates, or review stale orders. Ironlatch Security Scanner, our free WordPress security plugin, is coming to WordPress.org. Check each tool's job and availability below.</p>
+      <p class="page-intro">Clean up your WordPress database, check storefront accessibility, or investigate shipping rates. Ironlatch Security Scanner, our free WordPress security plugin, is coming to WordPress.org. Check each tool's job and availability below.</p>
     </div>
   </section>
 
@@ -167,50 +165,6 @@ const catalogSchema = {
         </div>
       </article>
 
-      <article class="plugin-card" id="stale-order-cleaner">
-        <div class="plugin-header">
-          <div>
-            <div class="plugin-badges">
-              <span class="badge badge-free">Free</span>
-            </div>
-            <h2>Stale Order Cleaner for WooCommerce</h2>
-            <p class="plugin-desc">Find stale WooCommerce orders (pending, failed, cancelled, draft, trashed) by status and age, review and export the matches, then move them to the trash or delete them in one bulk action.</p>
-          </div>
-        </div>
-
-        <div class="fixer-grid">
-          <div class="fixer-item">
-            <span class="fixer-check">✓</span>
-            <span>Scan by status (Pending, Failed, Cancelled, Draft, Trashed)</span>
-          </div>
-          <div class="fixer-item">
-            <span class="fixer-check">✓</span>
-            <span>Filter by minimum age (any age, 7, 14, 30, 60, 90, 180, or 365 days)</span>
-          </div>
-          <div class="fixer-item">
-            <span class="fixer-check">✓</span>
-            <span>Scan lists the matching orders and exports them to CSV</span>
-          </div>
-          <div class="fixer-item">
-            <span class="fixer-check">✓</span>
-            <span>Move to the WooCommerce trash (restorable) or delete permanently, after a confirmation prompt</span>
-          </div>
-          <div class="fixer-item">
-            <span class="fixer-check">✓</span>
-            <span>HPOS compatible - works with modern WooCommerce</span>
-          </div>
-          <div class="fixer-item">
-            <span class="fixer-check">✓</span>
-            <span>100% free, no ads or upsells</span>
-          </div>
-        </div>
-
-        <p class="availability-note">Scan before cleanup. Orders in the trash can be restored; permanent deletion cannot be undone.</p>
-        <div class="plugin-actions">
-          <a href={staleOrderCleaner.path} class="btn btn-primary">See the plugin</a>
-          <a href="https://github.com/AmazingPlugins/stale-order-cleaner-for-woocommerce" class="btn btn-ghost" target="_blank" rel="noopener">View on GitHub →</a>
-        </div>
-      </article>
 
       <div class="coming-soon-section">
         <h2>Coming Soon</h2>
