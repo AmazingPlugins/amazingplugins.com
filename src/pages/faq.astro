@@ -34,8 +34,8 @@ const groups = [
   {
     id: 'stale-order-cleaner', title: 'Stale Order Cleaner', href: '/plugins/stale-order-cleaner-for-woocommerce/', link: 'See order cleanup features',
     questions: [
-      { question: 'Which orders can Stale Order Cleaner remove?', answer: 'It finds pending, failed, cancelled, draft, and trashed orders using status and minimum-age filters. Completed, processing, and on-hold orders are excluded from cleanup. Run a dry scan first to see how many orders match before deletion.' },
-      { question: 'Can I undo an order deletion?', answer: 'No. Deletion permanently removes matching order records. Run the dry scan, read the count, and keep a backup before cleanup. Deleting an order does not delete the customer account.' },
+      { question: 'Which orders can Stale Order Cleaner remove?', answer: 'It finds pending, failed, cancelled, draft, and trashed orders using status and minimum-age filters. Completed, processing, and on-hold orders are excluded from cleanup. Scan first to see and export the matching orders before you delete or trash them.' },
+      { question: 'Can I undo an order deletion?', answer: 'It depends on the option you pick. Orders moved to the WooCommerce trash (the default) can be restored from WooCommerce > Orders > Trash until WooCommerce empties it. Permanent deletion cannot be undone, so keep a backup. Deleting an order does not delete the customer account.' },
       { question: 'Does Stale Order Cleaner work with HPOS?', answer: 'Yes. It supports both legacy WooCommerce order tables and High-Performance Order Storage (HPOS).' },
     ],
   },

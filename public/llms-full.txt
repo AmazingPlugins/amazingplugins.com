@@ -1,6 +1,6 @@
 # AmazingPlugins
 
-> Free WordPress and WooCommerce plugins for database cleanup, storefront accessibility fixes, shipping checks, and stale order cleanup. Product pages are the source of truth. AP Accessibility Fixer has nine free fixers and no Pro version. It does not make a store fully accessible. Shipping Rules Tester only reads shipping settings. Stale Order Cleaner can delete old orders after a dry run. Deletion is permanent. Tablewright Database Manager shows what makes a WordPress database big and which plugin owns it. Most cleanups go to a 30-day trash first.
+> Free WordPress and WooCommerce plugins for database cleanup, storefront accessibility fixes, shipping checks, and stale order cleanup. Product pages are the source of truth. AP Accessibility Fixer has nine free fixers and no Pro version. It does not make a store fully accessible. Shipping Rules Tester only reads shipping settings. Stale Order Cleaner lists old orders after a scan and can move them to the WooCommerce trash or delete them. Permanent deletion cannot be undone. Tablewright Database Manager shows what makes a WordPress database big and which plugin owns it. Most cleanups go to a 30-day trash first.
 
 ## What crawlers may do
 
@@ -31,7 +31,7 @@ Install: https://wordpress.org/plugins/ap-shipping-rules-tester-for-woocommerce/
 Page: https://amazingplugins.com/plugins/shipping-rules-tester-for-woocommerce/
 Source: https://github.com/AmazingPlugins/shipping-rules-tester-for-woocommerce
 
-Stale Order Cleaner finds old pending, failed, cancelled, draft, or trashed orders and can delete them after a dry run. Deletion is permanent.
+Stale Order Cleaner finds old pending, failed, cancelled, draft, or trashed orders, lists them after a scan, and can move them to the WooCommerce trash or delete them. Permanent deletion cannot be undone.
 Page: https://amazingplugins.com/plugins/stale-order-cleaner-for-woocommerce/
 Source: https://github.com/AmazingPlugins/stale-order-cleaner-for-woocommerce
 
@@ -47,7 +47,7 @@ Source: https://github.com/AmazingPlugins/stale-order-cleaner-for-woocommerce
 - [WordPress and WooCommerce Plugin Catalog](https://amazingplugins.com/plugins/): Explore AmazingPlugins tools for WordPress database cleanup, security, WooCommerce accessibility, shipping checks, and order cleanup. See current availability for each plugin.
 - [Ironlatch Security Scanner for WordPress](https://amazingplugins.com/plugins/ironlatch-security-scanner/): Ironlatch Security Scanner is a free WordPress security plugin: hardening checks, a malware scan, file integrity, login protection and traffic controls. Every finding shows its evidence.
 - [Shipping Rules Tester for WooCommerce](https://amazingplugins.com/plugins/shipping-rules-tester-for-woocommerce/): Check WooCommerce shipping zones and local rates with sample destinations and packages. Compare scenarios without changing your store settings.
-- [Stale Order Cleaner for WooCommerce](https://amazingplugins.com/plugins/stale-order-cleaner-for-woocommerce/): Find old pending, failed, cancelled, draft, and trashed WooCommerce orders by status and age, check how many match with a dry scan, then permanently delete them.
+- [Stale Order Cleaner for WooCommerce](https://amazingplugins.com/plugins/stale-order-cleaner-for-woocommerce/): Find old pending, failed, cancelled, draft, and trashed WooCommerce orders by status and age, review and export the matches, then move them to the WooCommerce trash or delete them permanently.
 - [Tablewright Database Manager for WordPress](https://amazingplugins.com/plugins/tablewright-database-manager/): Tablewright Database Manager is a free WordPress plugin that shows what makes your database big, who owns it, and what is safe to clean, with a trash you can restore from.
 - [AP Accessibility Fixer for WooCommerce](https://amazingplugins.com/plugins/woocommerce-accessibility-fixer/): Nine free fixers for WooCommerce accessibility issues, including missing image alt text, focus styles, form labels, and skip links.
 - [Privacy Policy](https://amazingplugins.com/privacy/): Privacy policy for AmazingPlugins: what data this website and our free WooCommerce plugins collect, how it is used, and how to contact us about it.
@@ -57,6 +57,7 @@ Source: https://github.com/AmazingPlugins/stale-order-cleaner-for-woocommerce
 
 ## Guides (50)
 
+- [How to Delete Old WooCommerce Orders in Bulk](https://amazingplugins.com/blog/delete-old-woocommerce-orders-bulk/) (2026-12-08): Learn how to safely delete old WooCommerce orders - pending, failed, cancelled, and draft orders - in bulk, with and without plugins.
 - [Tablewright Database Manager is on WordPress.org](https://amazingplugins.com/blog/tablewright-database-manager-is-on-wordpress-org/) (2026-12-07): Install Tablewright 0.16.5 to see what fills your WordPress database and which plugin left it. Most cleanups go to a trash you can restore from.
 - [10 Common E-commerce Accessibility Issues (With Fixes)](https://amazingplugins.com/blog/10-common-accessibility-issues-on-e-commerce-sites/) (2026-11-27): The 10 accessibility violations most common on e-commerce sites, from missing alt text to keyboard traps, with a practical fix for each one.
 - [How to Buy an Accessibility Checker for WooCommerce](https://amazingplugins.com/blog/accessibility-checker-tool-buying-guide/) (2026-11-27): What an accessibility checker can and cannot fix on a WooCommerce store, a WCAG 2.2 buyer checklist, and the questions to ask before you pay.
@@ -68,7 +69,6 @@ Source: https://github.com/AmazingPlugins/stale-order-cleaner-for-woocommerce
 - [WCAG 2.2 Requirements for WordPress and WooCommerce](https://amazingplugins.com/blog/wcag-2-2-wordpress-woocommerce-requirements/) (2026-10-26): The nine WCAG 2.2 additions, which dates apply to whom, and how to test product, checkout, and account flows on a WordPress store.
 - [Website Accessibility Checker Pricing in 2026: What Each Option Costs](https://amazingplugins.com/blog/website-accessibility-checker-pricing/) (2026-10-14): What website accessibility checkers and widgets cost in 2026, from free scanners to $3,990 a year, and why the pricing basis matters more than the sticker price.
 - [Shipping Rules Tester is on WordPress.org](https://amazingplugins.com/blog/shipping-rules-tester-for-woocommerce-is-on-wordpress-org/) (2026-10-07): Install AP Shipping Rules Tester 1.2.8 and check a sample package against your WooCommerce zones. It skips live-cart and carrier methods.
-- [How to Delete Old WooCommerce Orders in Bulk](https://amazingplugins.com/blog/delete-old-woocommerce-orders-bulk/) (2026-10-03): Learn how to safely delete old WooCommerce orders - pending, failed, cancelled, and draft orders - in bulk, with and without plugins.
 - [Website Accessibility Plugin: 2026 Guide for WooCommerce](https://amazingplugins.com/blog/website-accessibility-plugin-full-guide/) (2026-10-03): What accessibility plugins can fix on a WooCommerce store, what needs manual testing, and how to evaluate scanners, widgets, and targeted fixes.
 - [WooCommerce Accessibility Tools: Fixers, Widgets, Audits](https://amazingplugins.com/blog/woocommerce-accessibility-plugin-comparison/) (2026-10-02): Compare how AP Accessibility Fixer, accessWidget, UserWay, and AudioEye work. See what their public documentation says and what to test on your own store.
 - [ARIA Labels in WooCommerce: A Reference for Store Owners](https://amazingplugins.com/blog/aria-labels-reference-guide/) (2026-09-28): Learn the 10 essential ARIA attributes for WooCommerce, common mistakes, and how to test them so your store works with screen readers.
