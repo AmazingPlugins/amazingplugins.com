@@ -32,6 +32,9 @@
 .as-prose ul, .as-prose ol { padding-left: 1.3em; }
 .as-prose li + li { margin-top: 12px; }
 .as-prose a, .as-table a, .as-text-link { color: var(--accent-text); text-decoration: underline; text-underline-offset: 3px; }
+.as-prose a.btn { text-decoration: none; }
+.as-prose a.btn-primary { color: var(--cream); }
+.as-prose a.btn-ghost { color: var(--ink); }
 .as-table-wrap { overflow-x: auto; margin: 28px 0; }
 .as-table { border-collapse: collapse; width: 100%; min-width: 580px; line-height: 1.5; }
 .as-table th, .as-table td { padding: 16px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
