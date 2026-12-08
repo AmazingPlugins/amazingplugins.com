@@ -4,8 +4,9 @@ import BreadcrumbSchema from '../../components/BreadcrumbSchema.astro';
 import FAQSection from '../../components/FAQSection.astro';
 import { staleOrderCleaner as plugin, staleOrderFAQs } from '../../data/stale-order-cleaner';
 
-// HPOS: version 1.0.1 declares custom order tables compatibility. Tested with HPOS on and off
-// on a test store. Not tested on a real store, with subscriptions, or with custom order statuses.
+// Version 1.1.0 was tested as an installed ZIP on WordPress 7.1.5 and WooCommerce 11.3.1, with HPOS on and off,
+// on test stores: list, count, export, trash, restore and permanent delete. A 20,000-order run covered the scan,
+// list and export. Not tested on a real store, with subscriptions, refunds, or custom order statuses.
 const facts = [
   { label: 'Price', value: 'Free. No Pro version.' },
   { label: 'License', value: 'GPLv2 or later' },
@@ -15,8 +16,11 @@ const facts = [
   { label: 'Order statuses', value: 'Pending Payment, Failed, Cancelled, Draft, Trashed' },
   { label: 'Never touched', value: 'Completed, Processing, On Hold' },
   { label: 'Minimum age', value: 'Any age, 7, 14, 30, 60, 90, 180, 365 days' },
-  { label: 'Dry scan', value: 'Shows how many orders match. Deletes nothing.' },
-  { label: 'Deletion', value: 'Permanent. Orders are force-deleted, not trashed.' },
+  { label: 'Scan', value: 'Shows how many orders match and lists them, 25 per page, with a link to each order. Changes nothing.' },
+  { label: 'CSV export', value: 'Order number, date, status, total, currency, payment method, customer name. No email, phone, or address.' },
+  { label: 'Deletion', value: 'Your choice each time: move to the WooCommerce trash (the default, restorable) or delete permanently. Orders already in the trash can only be deleted permanently.' },
+  { label: 'Trash', value: 'Needs the WordPress trash to be on (EMPTY_TRASH_DAYS above 0, default 30). If it is 0, only permanent delete is offered.' },
+  { label: 'Tested on', value: 'WordPress 7.1.5 and WooCommerce 11.3.1 on test stores. Not tested on a real store, with subscriptions, refunds, or custom order statuses.' },
   { label: 'Permission needed', value: 'manage_woocommerce' },
   { label: 'Where to find it', value: 'WooCommerce > Order Cleaner' },
   { label: 'Install from', value: 'GitHub (not on WordPress.org)' },
@@ -55,7 +59,7 @@ const softwareSchema = {
       </nav>
       <div class="status-row"><span class="status">{plugin.status}</span><span class="eyebrow">Free · WooCommerce</span></div>
       <h1 class="display">Stale Order Cleaner <em>for WooCommerce.</em></h1>
-      <p class="lede">Stale Order Cleaner finds WooCommerce orders in Pending Payment, Failed, Cancelled, Draft, or Trashed status that are older than an age you choose, and deletes them in one bulk action. Deletion is permanent, so you run a dry scan first to see how many orders match.</p>
+      <p class="lede">Stale Order Cleaner finds WooCommerce orders in Pending Payment, Failed, Cancelled, Draft, or Trashed status that are older than an age you choose, and removes them in one bulk action. You scan first to see and export the matching orders. They go to the WooCommerce trash by default, where you can restore them. Permanent deletion cannot be undone.</p>
       <div class="actions">
         <a href={plugin.source} class="btn btn-primary" target="_blank" rel="noopener">Get it on GitHub</a>
         <a href="#how-it-works" class="btn btn-ghost">See how it works</a>
@@ -71,8 +75,8 @@ const softwareSchema = {
       <ol class="steps">
         <li><span class="step-number" aria-hidden="true">01</span><h3>Open the screen</h3><p>Go to <strong>WooCommerce &gt; Order Cleaner</strong>. Summary cards show how many stale orders you have in each status.</p></li>
         <li><span class="step-number" aria-hidden="true">02</span><h3>Pick statuses and age</h3><p>Choose one or more of the five statuses and a minimum age. The default is 30 days.</p></li>
-        <li><span class="step-number" aria-hidden="true">03</span><h3>Run the dry scan</h3><p>The scan reports how many orders match, such as "12 orders found". Nothing is deleted. The delete button stays off until a scan finds orders.</p></li>
-        <li><span class="step-number" aria-hidden="true">04</span><h3>Confirm and delete</h3><p>Choose delete and confirm the browser prompt. Matching orders are removed permanently.</p></li>
+        <li><span class="step-number" aria-hidden="true">03</span><h3>Scan and review</h3><p>The scan reports how many orders match, such as "12 orders found", and lists them 25 per page. Export CSV saves the list. Nothing is changed. The delete button stays off until a scan finds orders.</p></li>
+        <li><span class="step-number" aria-hidden="true">04</span><h3>Trash or delete</h3><p>Pick "Move to the trash" (the default) or "Delete permanently", then confirm the browser prompt, which states how many orders it affects.</p></li>
       </ol>
     </div>
   </section>
@@ -103,7 +107,7 @@ const softwareSchema = {
         </ul>
       </div>
       <div>
-        <p class="scope-note"><strong>Back up first.</strong> Deletion is permanent and cannot be undone from WooCommerce. Take a database backup, run the dry scan, and start with a conservative age such as 90 days. The plugin deletes every matching order in one request, so on a store with a very large backlog, work in smaller batches by narrowing the status or age.</p>
+        <p class="scope-note"><strong>Back up first.</strong> Orders moved to the trash can be restored until WooCommerce empties the trash. Permanent deletion cannot be undone. Take a database backup, scan, and start with a conservative age such as 90 days. The plugin processes every matching order in one request, whether it trashes or deletes them, so on a store with a very large backlog, work in smaller batches by narrowing the status or age.</p>
       </div>
     </div>
   </section>
@@ -117,10 +121,10 @@ const softwareSchema = {
         <a href={plugin.source} class="text-link" target="_blank" rel="noopener">Open the GitHub repository</a>
       </div>
       <ol class="install-steps">
-        <li>Download the plugin from GitHub.</li>
-        <li>Upload the <code>stale-order-cleaner-for-woocommerce</code> folder to <code>/wp-content/plugins/</code>.</li>
+        <li>Download <code>stale-order-cleaner-for-woocommerce.zip</code> from the latest release on GitHub.</li>
+        <li>Upload it under <strong>Plugins &gt; Add New Plugin &gt; Upload Plugin</strong>.</li>
         <li>Activate it from the Plugins screen.</li>
-        <li>Open <strong>WooCommerce &gt; Order Cleaner</strong> and run a dry scan.</li>
+        <li>Open <strong>WooCommerce &gt; Order Cleaner</strong> and run a scan.</li>
       </ol>
     </div>
   </section>
@@ -131,7 +135,7 @@ const softwareSchema = {
     <div class="wrap closing">
       <div>
         <h2 class="display section-heading">Clearing out <em>an old orders table?</em></h2>
-        <p class="lede">Run the dry scan first and read the count. If a result looks wrong, tell us the statuses and age you chose.</p>
+        <p class="lede">Scan first and read the list. If a result looks wrong, tell us the statuses and age you chose.</p>
       </div>
       <div class="actions">
         <a href={plugin.source} class="btn btn-primary" target="_blank" rel="noopener">Get it on GitHub</a>

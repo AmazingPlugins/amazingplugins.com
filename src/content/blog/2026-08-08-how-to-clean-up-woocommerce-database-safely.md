@@ -155,7 +155,7 @@ That preview step matters more than most people realize. The difference between 
 
 Orders are usually the trickiest part of cleanup to do manually. You need to be careful about which statuses are actually safe to remove. That is exactly what [Stale Order Cleaner for WooCommerce](https://github.com/AmazingPlugins/stale-order-cleaner-for-woocommerce) handles. The [plugin page](/plugins/stale-order-cleaner-for-woocommerce/) lists the statuses, ages, and requirements.
 
-It scans your orders by status (pending, failed, cancelled, draft, and trashed), lets you filter by age (any age, 7, 14, 30, 60, 90, 180, or 365 days), and runs a dry scan that shows how many orders match before anything gets deleted. Once you confirm, it deletes them in one bulk action. It works with both classic order storage and HPOS, and it is completely free.
+It scans your orders by status (pending, failed, cancelled, draft, and trashed), lets you filter by age (any age, 7, 14, 30, 60, 90, 180, or 365 days), and runs a scan that shows how many orders match and lists them before anything changes. Once you confirm, it moves them to the WooCommerce trash (the default, so you can restore them) or deletes them permanently in one bulk action. It works with both classic order storage and HPOS, and it is completely free.
 
 The workflow is simple: scan, check the count, confirm, done. No SQL needed. Deleted orders cannot be restored from inside WooCommerce, so take a database backup first.
 
@@ -200,7 +200,7 @@ I have seen people rush through cleanup and regret it. These steps are not optio
 5. **Clear expired transients** from `wp_options` to free up cached data nobody is using.
 6. **Empty spam and trashed comments**, along with their orphaned commentmeta.
 7. **Delete old post revisions**, keeping only what your editorial workflow actually needs.
-8. **Clean up stale orders** (failed, cancelled, pending, draft) older than 90 days, using [Stale Order Cleaner](https://github.com/AmazingPlugins/stale-order-cleaner-for-woocommerce) if you want a dry scan that counts the matching orders instead of raw SQL.
+8. **Clean up stale orders** (failed, cancelled, pending, draft) older than 90 days, using [Stale Order Cleaner](https://github.com/AmazingPlugins/stale-order-cleaner-for-woocommerce) if you want a scan that lists the matching orders, and a trash you can restore from, instead of raw SQL.
 9. **Check your site thoroughly** after cleanup: checkout, product pages, admin dashboard, and recent orders.
 10. **Schedule your next cleanup** for 60 to 90 days out so bloat never builds back up to where you started.
 

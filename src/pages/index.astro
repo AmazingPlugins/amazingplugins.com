@@ -120,7 +120,7 @@ const organizationSchema = {
           </div>
           <div>
             <h3 class="display" style="font-size:32px;letter-spacing:-0.02em;line-height:1.05;">Stale Order Cleaner</h3>
-            <p class="tile-description">Find old pending, failed, and cancelled orders. Preview the matching records before permanent deletion.</p>
+            <p class="tile-description">Find old pending, failed, and cancelled orders. See and export the matching orders, then move them to the trash or delete them.</p>
             <span class="tile-action">View plugin details <span aria-hidden="true">↗</span></span>
           </div>
         </a>
@@ -156,7 +156,7 @@ const organizationSchema = {
         <div class="belief-cell">
           <div style="font-family:var(--font-mono);font-size:11px;color:var(--ink-3);letter-spacing:0.14em;margin-bottom:28px;text-transform:uppercase;">04 · Order cleanup</div>
           <h3 class="display" style="font-size:28px;margin-bottom:16px;letter-spacing:-0.02em;">Find the orders worth clearing out.</h3>
-          <p style="font-size:15px;color:var(--ink-2);line-height:1.55;">Filter stale orders by status and age. Run a dry scan before deleting anything. Completed, processing, and on-hold orders aren't included in cleanup.</p>
+          <p style="font-size:15px;color:var(--ink-2);line-height:1.55;">Filter stale orders by status and age. Scan and review the matching orders before deleting anything. Completed, processing, and on-hold orders aren't included in cleanup.</p>
         </div>
       </div>
     </div>
@@ -189,7 +189,7 @@ const organizationSchema = {
             <span style="font-family:var(--font-mono);font-size:12px;color:var(--accent-text);letter-spacing:0.14em;">03</span>
             <h3 class="display" style="font-size:26px;letter-spacing:-0.015em;flex:1;">Preview before order cleanup</h3>
           </div>
-          <p style="font-size:15px;color:var(--ink-2);line-height:1.6;padding-left:44px;">Stale Order Cleaner's dry scan shows how many orders match your filters. It does not list them. Deletion is permanent, so read the count and keep a backup before cleanup.</p>
+          <p style="font-size:15px;color:var(--ink-2);line-height:1.6;padding-left:44px;">Stale Order Cleaner's scan lists the orders that match your filters, 25 per page, and exports them to CSV. Deleting moves them to the WooCommerce trash by default, where you can restore them. Permanent deletion cannot be undone, so keep a backup.</p>
         </div>
         <div class="card" style="padding:36px;">
           <div style="display:flex;gap:20px;align-items:baseline;margin-bottom:14px;">

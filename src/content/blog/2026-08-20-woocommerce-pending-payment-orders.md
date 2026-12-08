@@ -100,9 +100,9 @@ If your store uses WooCommerce's High-Performance Order Storage (HPOS), orders l
 
 Manually deciding which pending orders are safe requires checking status and age for every single order, which is exactly the kind of repetitive task a plugin should handle instead of a person clicking through pages of the orders screen.
 
-The [Stale Order Cleaner for WooCommerce](https://github.com/AmazingPlugins/stale-order-cleaner-for-woocommerce) plugin adds a screen under WooCommerce > Order Cleaner that shows a live count of pending, failed, cancelled, draft, and trashed orders, lets you filter by status and a minimum age (any age, or 7 to 365 days), and runs a dry scan that tells you how many orders match before you confirm anything. The scan shows a count, not a list of orders. Nothing gets deleted until you've run the scan and confirmed the prompt. See the [Stale Order Cleaner page](/plugins/stale-order-cleaner-for-woocommerce/) for requirements and limits.
+The [Stale Order Cleaner for WooCommerce](https://github.com/AmazingPlugins/stale-order-cleaner-for-woocommerce) plugin adds a screen under WooCommerce > Order Cleaner that shows a live count of pending, failed, cancelled, draft, and trashed orders, lets you filter by status and a minimum age (any age, or 7 to 365 days), and runs a scan that tells you how many orders match and lists them, 25 per page, before you confirm anything. You can export the list to CSV. Nothing is changed until you've run the scan and confirmed the prompt. See the [Stale Order Cleaner page](/plugins/stale-order-cleaner-for-woocommerce/) for requirements and limits.
 
-It's free, works with both legacy post-based storage and HPOS, and never includes orders in Processing, On Hold, or Completed regardless of age. It force-deletes what matches, and those orders cannot be restored from inside WooCommerce, so take a database backup first.
+It's free, works with both legacy post-based storage and HPOS, and never includes orders in Processing, On Hold, or Completed regardless of age. By default it moves what matches to the WooCommerce trash, where you can restore it until WooCommerce empties the trash. If you choose permanent delete, those orders cannot be restored from inside WooCommerce, so take a database backup first.
 
 ## After You Clean Up: Prevent the Backlog From Coming Back
 

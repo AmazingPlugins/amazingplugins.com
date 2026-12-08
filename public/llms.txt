@@ -1,6 +1,6 @@
 # AmazingPlugins
 
-> Free WordPress and WooCommerce plugins for database cleanup, storefront accessibility fixes, shipping checks, and stale order cleanup. Product pages are the source of truth. AP Accessibility Fixer has nine free fixers and no Pro version. It does not make a store fully accessible. Shipping Rules Tester only reads shipping settings. Stale Order Cleaner can delete old orders after a dry run. Deletion is permanent. Tablewright Database Manager shows what makes a WordPress database big and which plugin owns it. Most cleanups go to a 30-day trash first.
+> Free WordPress and WooCommerce plugins for database cleanup, storefront accessibility fixes, shipping checks, and stale order cleanup. Product pages are the source of truth. AP Accessibility Fixer has nine free fixers and no Pro version. It does not make a store fully accessible. Shipping Rules Tester only reads shipping settings. Stale Order Cleaner lists old orders after a scan and can move them to the WooCommerce trash or delete them. Permanent deletion cannot be undone. Tablewright Database Manager shows what makes a WordPress database big and which plugin owns it. Most cleanups go to a 30-day trash first.
 
 50 guides are listed in [llms-full.txt](https://amazingplugins.com/llms-full.txt).
 
@@ -12,7 +12,7 @@
 - [Shipping Rules Tester for WooCommerce](https://amazingplugins.com/plugins/shipping-rules-tester-for-woocommerce/): Check WooCommerce shipping zones and local rates with sample destinations and packages. Compare scenarios without changing your store settings.
 - [Shipping Rules Tester on WordPress.org](https://wordpress.org/plugins/ap-shipping-rules-tester-for-woocommerce/): Install version 1.2.8.
 - [Shipping Rules Tester source](https://github.com/AmazingPlugins/shipping-rules-tester-for-woocommerce): Source code.
-- [Stale Order Cleaner for WooCommerce](https://amazingplugins.com/plugins/stale-order-cleaner-for-woocommerce/): Find old pending, failed, cancelled, draft, or trashed orders by status and age. A dry scan shows how many match before deletion. Deletion is permanent.
+- [Stale Order Cleaner for WooCommerce](https://amazingplugins.com/plugins/stale-order-cleaner-for-woocommerce/): Find old pending, failed, cancelled, draft, or trashed orders by status and age. A scan lists the matches, and they can be exported to CSV. They can be moved to the WooCommerce trash or deleted permanently. Permanent deletion cannot be undone.
 - [Stale Order Cleaner source](https://github.com/AmazingPlugins/stale-order-cleaner-for-woocommerce): Source on GitHub.
 - [Tablewright Database Manager for WordPress](https://amazingplugins.com/plugins/tablewright-database-manager/): Tablewright Database Manager is a free WordPress plugin that shows what makes your database big, who owns it, and what is safe to clean, with a trash you can restore from.
 - [Tablewright Database Manager on WordPress.org](https://wordpress.org/plugins/tablewright-database-manager/): Install version 0.16.5.

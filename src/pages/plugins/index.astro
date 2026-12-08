@@ -174,7 +174,7 @@ const catalogSchema = {
               <span class="badge badge-free">Free</span>
             </div>
             <h2>Stale Order Cleaner for WooCommerce</h2>
-            <p class="plugin-desc">Find stale WooCommerce orders (pending, failed, cancelled, draft, trashed) by status and age, check the count with a dry scan, then delete them in one bulk action.</p>
+            <p class="plugin-desc">Find stale WooCommerce orders (pending, failed, cancelled, draft, trashed) by status and age, review and export the matches, then move them to the trash or delete them in one bulk action.</p>
           </div>
         </div>
 
@@ -189,11 +189,11 @@ const catalogSchema = {
           </div>
           <div class="fixer-item">
             <span class="fixer-check">✓</span>
-            <span>Dry scan shows how many orders match before deleting</span>
+            <span>Scan lists the matching orders and exports them to CSV</span>
           </div>
           <div class="fixer-item">
             <span class="fixer-check">✓</span>
-            <span>Bulk delete after a confirmation prompt</span>
+            <span>Move to the WooCommerce trash (restorable) or delete permanently, after a confirmation prompt</span>
           </div>
           <div class="fixer-item">
             <span class="fixer-check">✓</span>
@@ -205,7 +205,7 @@ const catalogSchema = {
           </div>
         </div>
 
-        <p class="availability-note">Run a dry scan before cleanup. Deletion is permanent and cannot be undone.</p>
+        <p class="availability-note">Scan before cleanup. Orders in the trash can be restored; permanent deletion cannot be undone.</p>
         <div class="plugin-actions">
           <a href={staleOrderCleaner.path} class="btn btn-primary">See the plugin</a>
           <a href="https://github.com/AmazingPlugins/stale-order-cleaner-for-woocommerce" class="btn btn-ghost" target="_blank" rel="noopener">View on GitHub →</a>
