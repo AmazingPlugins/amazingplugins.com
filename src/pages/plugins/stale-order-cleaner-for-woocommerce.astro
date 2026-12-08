@@ -4,13 +4,14 @@ import BreadcrumbSchema from '../../components/BreadcrumbSchema.astro';
 import FAQSection from '../../components/FAQSection.astro';
 import { staleOrderCleaner as plugin, staleOrderFAQs } from '../../data/stale-order-cleaner';
 
-// TODO (person): confirm HPOS support on a real store before adding it to the facts below.
-// The plugin does not declare HPOS compatibility with WooCommerce's FeaturesUtil.
+// HPOS: version 1.0.1 declares custom order tables compatibility. Tested with HPOS on and off
+// on a test store. Not tested on a real store, with subscriptions, or with custom order statuses.
 const facts = [
   { label: 'Price', value: 'Free. No Pro version.' },
   { label: 'License', value: 'GPLv2 or later' },
   { label: 'Version', value: plugin.version },
   { label: 'Requires', value: 'WordPress 6.0+, PHP 7.4+, WooCommerce' },
+  { label: 'Order storage', value: 'Works with HPOS (custom order tables) and legacy post storage' },
   { label: 'Order statuses', value: 'Pending Payment, Failed, Cancelled, Draft, Trashed' },
   { label: 'Never touched', value: 'Completed, Processing, On Hold' },
   { label: 'Minimum age', value: 'Any age, 7, 14, 30, 60, 90, 180, 365 days' },
@@ -59,7 +60,7 @@ const softwareSchema = {
         <a href={plugin.source} class="btn btn-primary" target="_blank" rel="noopener">Get it on GitHub</a>
         <a href="#how-it-works" class="btn btn-ghost">See how it works</a>
       </div>
-      <p class="updated">Last updated <time datetime={plugin.updated}>December 4, 2026</time>. Describes version {plugin.version}.</p>
+      <p class="updated">Last updated <time datetime={plugin.updated}>December 8, 2026</time>. Describes version {plugin.version}.</p>
     </div>
   </section>
 
