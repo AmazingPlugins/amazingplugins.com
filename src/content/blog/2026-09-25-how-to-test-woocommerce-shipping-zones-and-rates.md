@@ -40,15 +40,28 @@ The limit to know about: WooCommerce says not to rely on the notice appearing in
 
 ## Three ways to see the matched zone
 
-| | Built-in debug mode | Shipping Doctor for WooCommerce | Shipping Rules Tester |
-|---|---|---|---|
-| What it is | A WooCommerce setting | A free plugin by tinywebtools on WordPress.org | A free plugin by AmazingPlugins on WordPress.org (our own) |
-| How you use it | Real cart on the classic Cart page | Shipping health check, plus an address test | Destination and sample package entered in WooCommerce admin |
-| What it shows | A notice naming the matched zone | By its listing: likely zone and Free Shipping problems, and the zone and built-in methods an address returns | Matched zone, calculated flat rate, free shipping and local pickup results, and why a method was skipped |
-| Changes your settings? | Debug mode is a setting you turn on and off | Read-only, per its listing | Read-only; results aren't saved |
-| Limits | Not reliable on blocks; needs a cart each time | Built-in methods only, per its listing | No coupons, customer roles, subscriptions, live-cart state, or carrier rates |
+### WooCommerce's built-in debug mode
 
-We make Shipping Rules Tester, so weigh that. The Shipping Doctor column comes from its [WordPress.org listing](https://wordpress.org/plugins/shipping-doctor-for-woocommerce/); we haven't compared the plugins in a test store, and the table says nothing about which is better. If the built-in notice answers your question, use it and skip the plugins.
+- **What it is:** a WooCommerce setting, free, with nothing to install.
+- **How you use it:** load the classic Cart page with a shippable product and the test address.
+- **What it shows:** a notice naming the matched zone.
+- **Limits:** not reliable in the Cart and Checkout blocks, and it needs a cart each time you change the address. It's a setting you turn on and off, and customers can see its notice while it's on.
+
+### Shipping Doctor for WooCommerce
+
+- **What it is:** a free plugin by tinywebtools on WordPress.org.
+- **How you use it:** a shipping health check, plus an address test.
+- **What it shows, according to its listing:** likely zone and Free Shipping problems, and the zone and built-in methods an address returns.
+- **Limits, according to its listing:** it's read-only and covers the built-in methods.
+
+### Shipping Rules Tester
+
+- **What it is:** our own free plugin on WordPress.org.
+- **How you use it:** enter a destination and a sample package in WooCommerce admin.
+- **What it shows:** the matched zone, calculated flat rate, free shipping and local pickup results, and why a method was skipped.
+- **Limits:** it's read-only and saves nothing. It doesn't simulate coupons, customer roles, subscriptions, live-cart state, or carrier rates.
+
+We make Shipping Rules Tester, so weigh that. The Shipping Doctor details come from its [WordPress.org listing](https://wordpress.org/plugins/shipping-doctor-for-woocommerce/); we haven't compared the plugins in a test store, and this list says nothing about which is better. If the built-in notice answers your question, use it and skip the plugins.
 
 A tester earns its place when you want to compare several addresses or packages quickly, when the block checkout hides the notice, or when you need to know why one method returned no rate. Whichever you use, finish with a real checkout test.
 
@@ -174,7 +187,7 @@ Keep the final test notes with the change you made. Include the zone order, dest
 
 ### Is there a WooCommerce plugin that shows which shipping zone a package matches?
 
-Yes, a few. WooCommerce itself has a debug mode that names the matched zone on the classic Cart page, with no plugin. Shipping Doctor for WooCommerce and our Shipping Rules Tester are free plugins on WordPress.org that check an address or sample package from the admin. The table above compares them, including their limits.
+Yes, a few. WooCommerce itself has a debug mode that names the matched zone on the classic Cart page, with no plugin. Shipping Doctor for WooCommerce and our Shipping Rules Tester are free plugins on WordPress.org that check an address or sample package from the admin. The section above compares them, including their limits.
 
 ### Do I need a plugin to see which shipping zone matched?
 
