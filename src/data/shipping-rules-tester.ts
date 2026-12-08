@@ -5,7 +5,7 @@ export const shippingTester = {
   source: 'https://github.com/AmazingPlugins/shipping-rules-tester-for-woocommerce',
   directory: 'https://wordpress.org/plugins/ap-shipping-rules-tester-for-woocommerce/',
   status: 'On WordPress.org',
-  version: '1.2.9',
+  version: '1.2.10',
   description: 'Check WooCommerce shipping zones and local rates with sample destinations and packages. Compare scenarios without changing your store settings.',
 };
 
