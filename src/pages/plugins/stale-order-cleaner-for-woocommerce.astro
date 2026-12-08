@@ -4,7 +4,7 @@ import BreadcrumbSchema from '../../components/BreadcrumbSchema.astro';
 import FAQSection from '../../components/FAQSection.astro';
 import { staleOrderCleaner as plugin, staleOrderFAQs } from '../../data/stale-order-cleaner';
 
-// Version 1.1.0 was tested as an installed ZIP on WordPress 7.1.5 and WooCommerce 11.3.1, with HPOS on and off,
+// Versions 1.1.0 and 1.1.1 were tested as installed ZIPs on WordPress 7.1.5 and WooCommerce 11.3.1, with HPOS on and off,
 // on test stores: list, count, export, trash, restore and permanent delete. A 20,000-order run covered the scan,
 // list and export. Not tested on a real store, with subscriptions, refunds, or custom order statuses.
 const facts = [
