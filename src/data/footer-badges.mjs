@@ -1651,6 +1651,12 @@ export const footerBadges = [
     host: 'saaslyra.com',
     html: `<a href="https://saaslyra.com/products/amazingplugins" target="_blank" data-saaslyra-badge="6ad8b787372bc1ac4acf91c7"><img src="https://saaslyra.com/assets/images/badge.svg" alt="Live on SaaSLyra: AmazingPlugins" width="202" height="auto" style="background-color: white; border-radius: 16px;" /></a>`,
   },
+  {
+    id: 'launchdog',
+    kind: 'raw',
+    host: 'launchdog.dev',
+    html: `<a href="https://launchdog.dev/" target="_blank" rel="noopener">Launched on Launchdog</a>`,
+  },
 ];
 
 // Raw directory snippets are pasted verbatim; lazy-load their images at render time so the footer doesn't fetch ~80 third-party origins on every page.
