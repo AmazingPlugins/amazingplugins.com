@@ -1265,12 +1265,6 @@ export const footerBadges = [
     html: `<a href="https://startupproject.org/" target="_blank" rel="noopener noreferrer">Startup Project</a>`,
   },
   {
-    id: 'superlaunchapp',
-    kind: 'raw',
-    host: 'super-launch.app',
-    html: `<a href="https://super-launch.app" target="_blank" rel="noopener noreferrer"><img alt="Featured on Super Launch" width="200" height="54" src="https://super-launch.app/badge/badge_dark.svg"></a>`,
-  },
-  {
     id: 'toolsroller',
     kind: 'raw',
     host: 'toolsroller.com',
