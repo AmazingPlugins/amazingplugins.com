@@ -975,12 +975,6 @@ export const footerBadges = [
     html: `<a href="https://www.outdr.lol/card/amazingplugins.com" target="_blank" rel="noopener"><img src="https://www.outdr.lol/badge/amazingplugins.com.svg?theme=light" alt="Domain Rating 21 on outdr.lol" width="168" height="40" /></a>`,
   },
   {
-    id: 'smartees',
-    kind: 'raw',
-    host: 'smartees.tech',
-    html: `<a href="https://smartees.tech/t/amazingplugins" target="_blank" rel="noopener"><img src="https://smartees.tech/badge/smartees-listed-dark.svg" alt="Featured on Smartees" width="184" height="44" loading="lazy" /></a>`,
-  },
-  {
     id: 'debutpin',
     kind: 'raw',
     host: 'debutpin.com',
@@ -1597,6 +1591,65 @@ export const footerBadges = [
     kind: 'raw',
     host: 'doitlaunch.com',
     html: `<a href="https://doitlaunch.com/products/amazingplugins" target="_blank" rel="noopener" style="width:200px;display:inline-block;"> <img src="https://doitlaunch.com/badge.png" alt="Launched on Do It Launch" style="width:200px;display:block;" /> </a>`,
+  },
+  {
+    id: 'shiporsleep',
+    kind: 'raw',
+    host: 'shiporsleep.com',
+    html: `<a href="https://shiporsleep.com/" target="_blank" rel="noopener"><img src="https://shiporsleep.com/badges/listed-on-shiporsleep.svg" alt="Listed on ShipOrSleep" width="190" height="56" /></a>`,
+  },
+  {
+    id: 'thedevtoolsindex',
+    kind: 'raw',
+    host: 'thedevtoolsindex.com',
+    html: `<a href="https://thedevtoolsindex.com/product/amazingplugins?ref=badge" rel="dofollow">
+  <img src="https://thedevtoolsindex.com/badge/amazingplugins.svg" alt="Featured on TheDevToolsIndex" width="182" height="46">
+</a>`,
+  },
+  {
+    id: 'nicklaunches',
+    kind: 'raw',
+    host: 'nicklaunches.com',
+    html: `<a href="https://nicklaunches.com/products/amazingplugins/" target="_blank" rel="noopener"><img src="https://nicklaunches.com/badges/featured.png" alt="AmazingPlugins on Nick Launches" width="244" height="56" /></a>`,
+  },
+  { id: 'indiehustles', kind: 'text', name: 'IndieHustles', href: 'https://indiehustles.com', label: 'Featured on indiehustles.com' },
+  {
+    id: 'foundbyvalley',
+    kind: 'raw',
+    host: 'found.joinvalley.co',
+    html: `<a href="https://found.joinvalley.co/p/amazingplugins" target="_blank" title="Found by Valley">
+  <img src="https://found.joinvalley.co/badge/amazingplugins.svg?style=featured&theme=light" alt="Featured on Found by Valley" width="220" height="54" />
+</a>`,
+  },
+  {
+    id: 'submitforbacklinks',
+    kind: 'raw',
+    host: 'submitforbacklinks.com',
+    html: `<a href="https://submitforbacklinks.com/badge/8Oy5waNs1Nj3cfzm_plrrTV8?ref=badge" target="_blank" rel="noopener" data-s4b-token="8Oy5waNs1Nj3cfzm_plrrTV8" data-s4b-theme="dark"><img src="https://submitforbacklinks.com/api/badge/8Oy5waNs1Nj3cfzm_plrrTV8.svg?variant=verified&theme=dark" alt="AmazingPlugins , Verified on SubmitForBacklinks" width="220" height="48" loading="lazy"></a>`,
+  },
+  {
+    id: 'wpbundle',
+    kind: 'raw',
+    host: 'wpbundle.net',
+    html: `<a href="https://wpbundle.net/" target="_blank" rel="noopener" title="Featured on WPBundle"><img src="https://wpbundle.net/badges/featured-on-wpbundle.svg" alt="Featured on WPBundle" width="250" height="60" loading="lazy" /></a>`,
+  },
+  {
+    id: 'huntstartup',
+    kind: 'raw',
+    host: 'huntstartup.com',
+    html: `<a target="_blank" href="https://huntstartup.com"><img src="https://huntstartup.com/badge-dark.svg" alt="Hunt Startup" height="54"></a>`,
+  },
+  {
+    id: 'indielaunch',
+    kind: 'raw',
+    host: 'indielaunch.dev',
+    html: `<a href="https://indielaunch.dev/?ref=badge" target="_blank" rel="noopener"><img src="https://indielaunch.dev/badges/indielaunch-light.svg" alt="Featured on IndieLaunch" width="200" height="54" /></a>`,
+  },
+  {
+    id: 'saaslyra',
+    kind: 'raw',
+    host: 'saaslyra.com',
+    html: `<a href="https://saaslyra.com/products/amazingplugins" target="_blank" data-saaslyra-badge="6ad8b787372bc1ac4acf91c7"><img src="https://saaslyra.com/assets/images/badge.svg" alt="Live on SaaSLyra: AmazingPlugins" width="202" height="auto" style="background-color: white; border-radius: 16px;" /></a>`,
   },
 ];
 
