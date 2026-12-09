@@ -137,14 +137,6 @@ export const footerBadges = [
     html: `<a href='https://submito.net' target='_blank' title='Listed on Submito'><img src='https://submito.net/badge/listed-light.svg' alt='Listed on Submito' /></a>`,
   },
   {
-    id: 'thesaasdir',
-    kind: 'raw',
-    host: 'thesaasdir.com',
-    html: `<a href="https://thesaasdir.com/product/amazingplugins?ref=badge" rel="dofollow">
-  <img src="https://thesaasdir.com/badge/amazingplugins.svg" alt="Featured on TheSaaSDir" width="160" height="44">
-</a>`,
-  },
-  {
     id: 'toolfame',
     kind: 'raw',
     host: 'toolfame.com',
@@ -280,14 +272,6 @@ export const footerBadges = [
     kind: 'raw',
     host: 'aihubs.ai',
     html: `<a href="https://aihubs.ai" title="AiHubs - Discover The Best AI Tools, You Don't Want to Miss">AiHubs - Discover The Best AI Tools, You Don't Want to Miss</a>`,
-  },
-  {
-    id: 'theaitoolsdir',
-    kind: 'raw',
-    host: 'theaitoolsdir.com',
-    html: `<a href="https://theaitoolsdir.com/product/amazingplugins?ref=badge" rel="dofollow">
-  <img src="https://theaitoolsdir.com/badge/amazingplugins.svg" alt="Featured on TheAIToolsDir" width="160" height="44">
-</a>`,
   },
   {
     id: 'hiaitools',
@@ -484,18 +468,6 @@ export const footerBadges = [
     kind: 'raw',
     host: 'startuptostartup.com',
     html: `<a href="https://startuptostartup.com" target="_blank" rel="noopener noreferrer"><img src="https://startuptostartup.com/badages-awards.svg" alt="Featured" style="height: 54px; width: auto;"/></a>`,
-  },
-  {
-    id: 'thedevtoolsdir',
-    kind: 'raw',
-    host: 'thedevtoolsdir.com',
-    html: `<a href="https://thedevtoolsdir.com/product/amazingplugins?ref=badge" rel="dofollow"><img src="https://thedevtoolsdir.com/badge/amazingplugins.svg" alt="Featured on TheDevToolsDir" width="182" height="46"></a>`,
-  },
-  {
-    id: 'themicrosaasdir',
-    kind: 'raw',
-    host: 'themicrosaasdir.com',
-    html: `<a href="https://themicrosaasdir.com/product/amazingplugins?ref=badge" rel="dofollow"><img src="https://themicrosaasdir.com/badge/amazingplugins.svg" alt="Featured on TheMicroSaaSDir" width="182" height="46"></a>`,
   },
   {
     id: 'toolsify',
@@ -909,12 +881,6 @@ export const footerBadges = [
     html: `<a href="https://smollist.com/projects/amazingplugins?utm_source=badge" target="_blank" rel="noopener noreferrer"><img src="https://smollist.com/smollist/images/badges/featured-on-light.svg" alt="Featured on Smol List" style="height:44px;width:auto"/></a>`,
   },
   {
-    id: 'saaslineup',
-    kind: 'raw',
-    host: 'saaslineup.com',
-    html: `<a href="https://saaslineup.com/product/amazingplugins?ref=badge" rel="dofollow"><img src="https://saaslineup.com/badge/amazingplugins.svg" alt="Featured on SaaSLineup" width="160" height="44"></a>`,
-  },
-  {
     id: 'indiestore',
     kind: 'raw',
     host: 'indiestore.co',
@@ -961,12 +927,6 @@ export const footerBadges = [
     kind: 'raw',
     host: 'megalaun.ch',
     html: `<a href="https://megalaun.ch/" target="_blank" rel="noopener"><img src="https://megalaun.ch/badges/featured/asset" alt="Featured on MegaLaunch" width="220" height="64" /></a>`,
-  },
-  {
-    id: 'indielineup',
-    kind: 'raw',
-    host: 'indielineup.com',
-    html: `<a href="https://indielineup.com/product/amazingplugins?ref=badge" rel="dofollow"><img src="https://indielineup.com/badge/amazingplugins.svg" alt="Featured on IndieLineup" width="182" height="46"></a>`,
   },
   {
     id: 'outdr',
@@ -1305,18 +1265,6 @@ export const footerBadges = [
     html: `<a href="https://startupproject.org/" target="_blank" rel="noopener noreferrer">Startup Project</a>`,
   },
   {
-    id: 'superlaunchapp',
-    kind: 'raw',
-    host: 'super-launch.app',
-    html: `<a href="https://super-launch.app" target="_blank" rel="noopener noreferrer"><img alt="Featured on Super Launch" width="200" height="54" src="https://super-launch.app/badge/badge_dark.svg"></a>`,
-  },
-  {
-    id: 'thedevtoolslist',
-    kind: 'raw',
-    host: 'thedevtoolslist.com',
-    html: `<a href="https://thedevtoolslist.com/product/amazingplugins?ref=badge" rel="dofollow"><img src="https://thedevtoolslist.com/badge/amazingplugins.svg" alt="Featured on TheDevToolsList" width="182" height="46"></a>`,
-  },
-  {
     id: 'toolsroller',
     kind: 'raw',
     host: 'toolsroller.com',
@@ -1575,12 +1523,6 @@ export const footerBadges = [
     html: `<a href="https://saasaur.com/project/amazingplugins" target="_blank" rel="noopener noreferrer"><img src="https://saasaur.com/assets/badges/featured-on-light.svg" alt="Featured on SaaSaur" width="200" height="60"></a>`,
   },
   {
-    id: 'saasdirectorylist',
-    kind: 'raw',
-    host: 'saasdirectorylist.com',
-    html: `<a href="https://saasdirectorylist.com/launch/amazingplugins" rel="nofollow" target="_blank"><img src="https://saasdirectorylist.com/badge/amazingplugins.svg?kind=listed&amp;shape=standard&amp;mode=auto&amp;size=m&amp;v=2" alt="Listed on SaaS Directory List" width="250" height="54" loading="lazy" decoding="async"></a><script async src="https://saasdirectorylist.com/badge/amazingplugins.js"></script>`,
-  },
-  {
     id: 'shipnlaunch',
     kind: 'raw',
     host: 'shipnlaunch.com',
@@ -1597,14 +1539,6 @@ export const footerBadges = [
     kind: 'raw',
     host: 'shiporsleep.com',
     html: `<a href="https://shiporsleep.com/" target="_blank" rel="noopener"><img src="https://shiporsleep.com/badges/listed-on-shiporsleep.svg" alt="Listed on ShipOrSleep" width="190" height="56" /></a>`,
-  },
-  {
-    id: 'thedevtoolsindex',
-    kind: 'raw',
-    host: 'thedevtoolsindex.com',
-    html: `<a href="https://thedevtoolsindex.com/product/amazingplugins?ref=badge" rel="dofollow">
-  <img src="https://thedevtoolsindex.com/badge/amazingplugins.svg" alt="Featured on TheDevToolsIndex" width="182" height="46">
-</a>`,
   },
   {
     id: 'nicklaunches',
