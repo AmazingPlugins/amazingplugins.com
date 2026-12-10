@@ -2,10 +2,25 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import BreadcrumbSchema from '../components/BreadcrumbSchema.astro';
 import '../styles/ironlatch-security-scanner.css';
+
+// The page says "Reviewed September 28, 2026", so the dates match that text.
+// Keep title and description literal in <BaseLayout>: the AI-file generator reads them from there.
+const articleSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: 'WordPress Security Checklist for Site Owners',
+  description: 'A practical WordPress security checklist: updates, logins, public backups and logs, file integrity, and how to confirm a fix after a scan.',
+  datePublished: '2026-09-28T00:00:00.000Z',
+  dateModified: '2026-09-28T00:00:00.000Z',
+  author: { '@type': 'Organization', name: 'AmazingPlugins', url: 'https://amazingplugins.com' },
+  publisher: { '@type': 'Organization', name: 'AmazingPlugins', url: 'https://amazingplugins.com' },
+  mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://amazingplugins.com/wordpress-security/' },
+};
 ---
 
 <BaseLayout title="WordPress Security Checklist for Site Owners" description="A practical WordPress security checklist: updates, logins, public backups and logs, file integrity, and how to confirm a fix after a scan.">
   <BreadcrumbSchema items={[{ name: 'Home', url: '/' }, { name: 'WordPress security checklist', url: '/wordpress-security/' }]} />
+  <script type="application/ld+json" set:html={JSON.stringify(articleSchema)} />
   <section class="as-shell"><div class="wrap">
     <nav class="as-crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><span aria-current="page">WordPress security checklist</span></nav>
     <p class="as-kicker">A checklist you can use today</p>
