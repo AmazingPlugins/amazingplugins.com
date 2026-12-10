@@ -2,10 +2,23 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import BreadcrumbSchema from '../components/BreadcrumbSchema.astro';
 import { products, productCategories } from '../data/products';
+
+const productsSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  name: 'Products from the team behind AmazingPlugins',
+  itemListElement: products.map((product, index) => ({
+    '@type': 'ListItem',
+    position: index + 1,
+    name: product.name,
+    url: `https://${product.domain}/`,
+  })),
+};
 ---
 
 <BaseLayout title="Our products" description="Explore the other products from the team behind AmazingPlugins: CloudPloy, SkaleAgents, Crontinel, Toolblip, Appnary, and harun.dev.">
   <BreadcrumbSchema items={[{ name: 'Home', url: '/' }, { name: 'Our products', url: '/products/' }]} />
+  <script type="application/ld+json" set:html={JSON.stringify(productsSchema)} />
   <section class="products-intro wrap">
     <a class="studio-link" href="https://binarylabssoft.com/products">From the Binary Labs team</a>
     <h1>Our products</h1>
