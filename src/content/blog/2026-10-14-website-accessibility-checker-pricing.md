@@ -5,6 +5,7 @@ description: >-
   scanners to $3,990 a year, and why the pricing basis matters more than the
   sticker price.
 pubDate: 2026-10-14T09:00:00.000Z
+updatedDate: 2026-11-27T00:00:00.000Z
 author: "Harun R. Rayhan"
 tags:
   - Accessibility
