@@ -3,6 +3,7 @@ title: "Quick E-commerce Accessibility Wins: Alt Text, Keyboard"
 description: >-
   Quick accessibility wins for e-commerce: alt text, skip links, focus indicators, and form labels that boost your score fast.
 pubDate: 2026-04-19T00:00:00.000Z
+updatedDate: 2026-11-27T00:00:00.000Z
 author: "Harun R. Rayhan"
 tags:
   - Accessibility

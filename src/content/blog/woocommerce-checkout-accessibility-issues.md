@@ -5,6 +5,7 @@ description: >-
   unclear errors, and WCAG compliance gaps.
 date: 2026-05-10T00:00:00.000Z
 pubDate: 2026-05-10T00:00:00.000Z
+updatedDate: 2026-11-27T00:00:00.000Z
 seoKeywords:
   - WooCommerce checkout accessibility issues
   - WooCommerce checkout accessibility
