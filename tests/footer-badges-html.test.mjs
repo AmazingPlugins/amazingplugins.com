@@ -149,6 +149,13 @@ test('preserves the two verification cards and two plain text links', () => {
   }
 });
 
+test('DailyPings badge keeps rel="noopener nofollow"', () => {
+  const anchor = anchors.find((item) => hrefOf(item).includes('dailypings.com')) ?? '';
+  assert.equal(hrefOf(anchor), 'https://dailypings.com/p/amazingplugins');
+  assert.equal(attributeOf(anchor, 'target'), '_blank');
+  assert.equal(attributeOf(anchor, 'rel'), 'noopener nofollow');
+});
+
 test('renders LetsLaunch light and dark theme images in one anchor', () => {
   const anchor = anchors.find((item) => hrefOf(item).includes('letslaunch.today')) ?? '';
   assert.equal(hrefOf(anchor), 'https://letslaunch.today/product/amazingplugins');
@@ -226,7 +233,7 @@ test('keeps one homepage badge for every directory already on the site', () => {
 });
 
 test('prints each supplied raw badge snippet once in the primary group', () => {
-  assert.equal(rawBadges.length, 251);
+  assert.equal(rawBadges.length, 252);
   for (const badge of rawBadges) {
     assert.equal(countOccurrences(footerHtml, lazyImages(badge.html)), 1, `${badge.host} snippet should appear once in the primary group`);
     assertUniqueHomepageBadge(footerHtml, badge.host);

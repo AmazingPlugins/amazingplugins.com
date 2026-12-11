@@ -1591,6 +1591,12 @@ export const footerBadges = [
     host: 'launchdog.dev',
     html: `<a href="https://launchdog.dev/" target="_blank" rel="noopener">Launched on Launchdog</a>`,
   },
+  {
+    id: 'dailypings',
+    kind: 'raw',
+    host: 'dailypings.com',
+    html: `<a href="https://dailypings.com/p/amazingplugins" target="_blank" rel="noopener nofollow" title="Featured on DailyPings"><img src="https://dailypings.com/badge-light.svg" alt="Featured on DailyPings" width="179" height="32" /></a>`,
+  },
 ];
 
 // Raw directory snippets are pasted verbatim; lazy-load their images at render time so the footer doesn't fetch ~80 third-party origins on every page.
