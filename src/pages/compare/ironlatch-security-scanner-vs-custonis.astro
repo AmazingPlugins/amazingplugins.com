@@ -12,10 +12,25 @@ const rows = [
   { area: 'Firewall, login, malware, vulnerabilities', custonis: 'Not claimed as product features in the reviewed listing', ours: 'Included: traffic controls, login protection, a local malware scan, file integrity reporting and optional vulnerability lookups' },
   { area: 'External services and MCP', custonis: 'Local scans; listing says no external API calls', ours: 'WordPress.org for checksums. WPVulnerability, Pwned Passwords and MCP only after you turn them on' },
 ];
+
+// The page says "Comparison updated December 8, 2026", so dateModified matches that text.
+// Keep title and description literal in <BaseLayout>: the AI-file generator reads them from there.
+const articleSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: 'Ironlatch Security Scanner vs Custonis: Public File Checks',
+  description: 'Custonis scans for exposed backup, log and config files. Ironlatch Security Scanner 0.1.12 lists suspect filenames locally and adds a broader security toolkit.',
+  datePublished: '2026-09-28T00:00:00.000Z',
+  dateModified: '2026-12-08T00:00:00.000Z',
+  author: { '@type': 'Organization', name: 'AmazingPlugins', url: 'https://amazingplugins.com' },
+  publisher: { '@type': 'Organization', name: 'AmazingPlugins', url: 'https://amazingplugins.com' },
+  mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://amazingplugins.com/compare/ironlatch-security-scanner-vs-custonis/' },
+};
 ---
 
-<BaseLayout title="Ironlatch Security Scanner vs Custonis: Public File Checks" description="Custonis scans for exposed backup, log and configuration files. Ironlatch Security Scanner 0.1.12 lists suspect filenames locally and adds a broader security toolkit.">
+<BaseLayout title="Ironlatch Security Scanner vs Custonis: Public File Checks" description="Custonis scans for exposed backup, log and config files. Ironlatch Security Scanner 0.1.12 lists suspect filenames locally and adds a broader security toolkit.">
   <BreadcrumbSchema items={[{ name: 'Home', url: '/' }, { name: 'Ironlatch Security Scanner', url: '/plugins/ironlatch-security-scanner/' }, { name: 'Compare with Custonis', url: '/compare/ironlatch-security-scanner-vs-custonis/' }]} />
+  <script type="application/ld+json" set:html={JSON.stringify(articleSchema)} />
   <section class="as-shell"><div class="wrap">
     <nav class="as-crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/plugins/ironlatch-security-scanner/">Ironlatch Security Scanner</a><span>/</span><span aria-current="page">Custonis comparison</span></nav>
     <p class="as-kicker">Written for Ironlatch Security Scanner 0.1.12 · Comparison updated December 8, 2026 · Ironlatch Security Scanner is on <a href="https://wordpress.org/plugins/ironlatch-security-scanner/" target="_blank" rel="noopener">WordPress.org</a></p>

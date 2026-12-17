@@ -2,7 +2,7 @@
 title: "WooCommerce Bulk Edit Plugins Compared (2026)"
 description: >-
   How four WooCommerce bulk edit options differ on free tier, variations and
-  price, taken from each vendor's public pages, plus what core WooCommerce
+  price, from each vendor's public pages, plus what core WooCommerce
   already does.
 pubDate: 2026-04-12T00:00:00.000Z
 updatedDate: 2026-11-26T00:00:00.000Z

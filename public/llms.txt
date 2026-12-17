@@ -12,9 +12,9 @@
 - [Shipping Rules Tester for WooCommerce](https://amazingplugins.com/plugins/shipping-rules-tester-for-woocommerce/): Check WooCommerce shipping zones and local rates with sample destinations and packages. Compare scenarios without changing your store settings.
 - [Shipping Rules Tester on WordPress.org](https://wordpress.org/plugins/ap-shipping-rules-tester-for-woocommerce/): Install version 1.2.10.
 - [Shipping Rules Tester source](https://github.com/AmazingPlugins/shipping-rules-tester-for-woocommerce): Source code.
-- [Tablewright Database Manager for WordPress](https://amazingplugins.com/plugins/tablewright-database-manager/): Tablewright Database Manager is a free WordPress plugin that shows what makes your database big, who owns it, and what is safe to clean, with a trash you can restore from.
+- [Tablewright Database Manager for WordPress](https://amazingplugins.com/plugins/tablewright-database-manager/): Tablewright Database Manager is a free WordPress plugin that shows what makes your database big, who owns it and what is safe to clean, with a restorable trash.
 - [Tablewright Database Manager on WordPress.org](https://wordpress.org/plugins/tablewright-database-manager/): Install version 0.16.5.
-- [Ironlatch Security Scanner for WordPress](https://amazingplugins.com/plugins/ironlatch-security-scanner/): Ironlatch Security Scanner is a free WordPress security plugin: hardening checks, a malware scan, file integrity, login protection and traffic controls. Every finding shows its evidence.
+- [Ironlatch Security Scanner for WordPress](https://amazingplugins.com/plugins/ironlatch-security-scanner/): Ironlatch Security Scanner is a free WordPress security plugin with hardening checks, a malware scan, file integrity, login protection and traffic controls.
 
 ## Guides and support
 

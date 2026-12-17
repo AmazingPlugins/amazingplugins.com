@@ -11,10 +11,25 @@ const rows = [
   { area: 'Multi-site management', wordfence: 'Wordfence Central is available for free', source: 'https://www.wordfence.com/products/wordfence-free/', ours: 'None' },
   { area: 'AI agent access via MCP', wordfence: 'No claim here about Wordfence MCP support', source: 'https://www.wordfence.com/help/wordfence-free/', ours: 'Off by default. Needs WordPress 6.9+ and the MCP Adapter. An agent can list findings, run the local hardening checks and propose a sign-in limit change; an administrator approves it in wp-admin' },
 ];
+
+// The page says "Comparison updated December 8, 2026", so dateModified matches that text.
+// Keep title and description literal in <BaseLayout>: the AI-file generator reads them from there.
+const articleSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: 'Ironlatch Security Scanner vs Wordfence Free: Feature Comparison',
+  description: "A dated comparison of Wordfence Free's firewall, scanner and login tools with Ironlatch Security Scanner 0.1.12. Based on documentation, not a detection test.",
+  datePublished: '2026-09-28T00:00:00.000Z',
+  dateModified: '2026-12-08T00:00:00.000Z',
+  author: { '@type': 'Organization', name: 'AmazingPlugins', url: 'https://amazingplugins.com' },
+  publisher: { '@type': 'Organization', name: 'AmazingPlugins', url: 'https://amazingplugins.com' },
+  mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://amazingplugins.com/compare/ironlatch-security-scanner-vs-wordfence/' },
+};
 ---
 
 <BaseLayout title="Ironlatch Security Scanner vs Wordfence Free: Feature Comparison" description="A dated comparison of Wordfence Free's firewall, scanner and login tools with Ironlatch Security Scanner 0.1.12. Based on documentation, not a detection test.">
   <BreadcrumbSchema items={[{ name: 'Home', url: '/' }, { name: 'Ironlatch Security Scanner', url: '/plugins/ironlatch-security-scanner/' }, { name: 'Compare with Wordfence Free', url: '/compare/ironlatch-security-scanner-vs-wordfence/' }]} />
+  <script type="application/ld+json" set:html={JSON.stringify(articleSchema)} />
   <section class="as-shell"><div class="wrap">
     <nav class="as-crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/plugins/ironlatch-security-scanner/">Ironlatch Security Scanner</a><span>/</span><span aria-current="page">Wordfence Free comparison</span></nav>
     <p class="as-kicker">Written for Ironlatch Security Scanner 0.1.12 · Comparison updated December 8, 2026</p>
