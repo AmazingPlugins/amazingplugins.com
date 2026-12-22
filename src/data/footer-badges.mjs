@@ -1,12 +1,4 @@
 export const footerBadges = [
-  {
-    id: 'launchigniter',
-    kind: 'raw',
-    host: 'launchigniter.com',
-    html: `<a href="https://launchigniter.com/product/amazingplugins?ref=badge-amazingplugins" target="_blank">
-  <img src="https://launchigniter.com/api/badge/amazingplugins?theme=light" alt="Featured on LaunchIgniter" width="212" height="55" />
-</a>`,
-  },
   { id: 'earlyhunt', name: 'EarlyHunt', href: 'https://earlyhunt.com/project/amazingplugins', source: 'https://earlyhunt.com/badges/earlyhunt-badge-light.svg' },
   { id: 'indiehunt', name: 'IndieHunt', href: 'https://indiehunt.io/project/amazingplugins', source: 'https://indiehunt.io/badges/indiehunt-badge-light.svg' },
   { id: 'fazier', name: 'Fazier', href: 'https://fazier.com/launches/amazingplugins.com', source: 'https://fazier.com/api/v1//public/badges/launch_badges.svg?badge_type=launched&theme=light' },
@@ -333,12 +325,6 @@ export const footerBadges = [
     html: `<a href="https://www.kdjingpai.com" target="_blank" title="AI生产力工具">AI生产力工具</a>`,
   },
   {
-    id: 'fridayhunt',
-    kind: 'raw',
-    host: 'fridayhunt.com',
-    html: `<a href="https://fridayhunt.com/projects/amazingplugins" target="_blank" rel="noopener">Featured on FridayHunt</a>`,
-  },
-  {
     id: 'aifinderplus',
     kind: 'raw',
     host: 'aifinderplus.com',
@@ -507,12 +493,6 @@ export const footerBadges = [
     html: `<a href="https://bigkr.com" target="_blank" rel="noopener noreferrer"><img src="https://bigkr.com/badge/badge_dark.svg" alt="Featured on BigKr" width="200" height="54" loading="lazy"></a>`,
   },
   {
-    id: 'boostdomainrating',
-    kind: 'raw',
-    host: 'boostdomainrating.com',
-    html: `<a href="https://boostdomainrating.com/item/amazingplugins.com?utm_source=badge" target="_blank" rel="noopener noreferrer"><img src="https://boostdomainrating.com/api/badge/amazingplugins.com" alt="AmazingPlugins - Domain Rating" style="height: 54px; width: auto;"/></a>`,
-  },
-  {
     id: 'daniellaunches',
     kind: 'raw',
     host: 'daniellaunches.com',
@@ -650,24 +630,6 @@ export const footerBadges = [
 </a>`,
   },
   {
-    id: 'shipthing',
-    kind: 'raw',
-    host: 'shipthing.com',
-    html: `<a href="https://shipthing.com/projects/amazingplugins?utm_source=badge" target="_blank" rel="noopener noreferrer"><img src="https://shipthing.com/shipthing/images/badges/featured-on-light.svg" alt="Featured on ShipThing" style="height:44px;width:auto"/></a>`,
-  },
-  {
-    id: 'smolhunt',
-    kind: 'raw',
-    host: 'smolhunt.com',
-    html: `<a href="https://smolhunt.com/projects/amazingplugins?utm_source=badge" target="_blank" rel="noopener noreferrer"><img src="https://smolhunt.com/smolhunt/images/badges/featured-on-light.svg" alt="Featured on Smol Hunt" style="height:44px;width:auto"/></a>`,
-  },
-  {
-    id: 'smolsaas',
-    kind: 'raw',
-    host: 'smolsaas.com',
-    html: `<a href="https://smolsaas.com/projects/amazingplugins?utm_source=badge" target="_blank" rel="noopener noreferrer"><img src="https://smolsaas.com/smolsaas/images/badges/featured-on-light.svg" alt="Featured on Smol Saas" style="height:44px;width:auto"/></a>`,
-  },
-  {
     id: 'starthub',
     kind: 'raw',
     host: 'starthub.zip',
@@ -742,12 +704,6 @@ export const footerBadges = [
     kind: 'raw',
     host: 'toolsclaw.com',
     html: `<a href="https://toolsclaw.com" target="_blank" rel="noopener noreferrer"><img src="https://toolsclaw.com/badge/toolsclaw.com-badge.svg" alt="Featured on ToolsClaw" width="200" height="54" loading="lazy"></a>`,
-  },
-  {
-    id: 'cloutstack',
-    kind: 'raw',
-    host: 'cloutstack.net',
-    html: `<a target="_blank" href="https://cloutstack.net/tool/your-tool"><img src="https://cloutstack.net/badge/badge.png" alt="Featured on CloutStack" height="54" loading="lazy"></a>`,
   },
   {
     id: 'startupdirectory',
@@ -1104,12 +1060,6 @@ export const footerBadges = [
     html: `<a href="https://www.findgreatsites.com/" target="_blank" rel="noopener">FindGreatSites</a>`,
   },
   {
-    id: 'freestation',
-    kind: 'raw',
-    host: 'freestation.de',
-    html: `<a href="https://freestation.de/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Featured%20on-Freestation-2563eb?style=for-the-badge" alt="Featured on Freestation" height="28" /></a>`,
-  },
-  {
     id: 'infrabase',
     kind: 'raw',
     host: 'infrabase.ai',
@@ -1144,12 +1094,6 @@ export const footerBadges = [
     kind: 'raw',
     host: 'listyourproject.com',
     html: `<a href="https://www.listyourproject.com" target="_blank" rel="noopener">ListYourProject</a>`,
-  },
-  {
-    id: 'microhunts',
-    kind: 'raw',
-    host: 'microhunts.com',
-    html: `<a href="https://microhunts.com/projects/amazingplugins?utm_source=badge" target="_blank" rel="noopener noreferrer"> <img src="https://microhunts.com/microhunts/images/badges/featured-on-light.svg" alt="Featured on Micro Hunts" style="height:44px;width:auto"/> </a>`,
   },
   {
     id: 'outclimbed',
