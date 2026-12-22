@@ -916,12 +916,6 @@ export const footerBadges = [
     html: `<a href="https://firmsrated.com" target="_blank" rel="dofollow"><img src="https://firmsrated.com/badge.png" alt="Rated on FirmsRated" /></a>`,
   },
   {
-    id: 'peerbear',
-    kind: 'raw',
-    host: 'peerbear.io',
-    html: `<a href="https://peerbear.io/p/amazingplugins" target="_blank" rel="noopener"><img src="https://peerbear.io/badge-light.svg" alt="Sniffed by PeerBear" width="198" height="62"></a>`,
-  },
-  {
     id: 'tooltrim',
     kind: 'raw',
     host: 'tooltrim.com',
