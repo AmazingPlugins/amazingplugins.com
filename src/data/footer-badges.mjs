@@ -155,12 +155,6 @@ export const footerBadges = [
     html: `<a href="https://sideprojects.net/projects/amazingplugins"><img src="https://sideprojects.net/projects/amazingplugins/badge.svg" alt="Launched on sideprojects.net" height="58"></a>`,
   },
   {
-    id: 'startup-sx',
-    kind: 'raw',
-    host: 'startup.sx',
-    html: `<a href="https://www.startup.sx/product/amazingplugins-c14a?verify=68b2aeff3aba3b427055b2f192e588c0" target="_blank" rel="noopener"><img src="https://www.startup.sx/badge.png" alt="Featured on Startup.sx" width="150" /></a>`,
-  },
-  {
     id: 'superlaunch',
     kind: 'raw',
     host: 'superlaun.ch',
