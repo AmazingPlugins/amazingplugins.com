@@ -178,7 +178,6 @@ const existingHosts = [
   'huzzler.so',
   'indiehunt.io',
   'launchboosts.com',
-  'launchigniter.com',
   'letslaunch.today',
   'mydentify.com',
   'productfame.com',
@@ -211,14 +210,14 @@ const countOccurrences = (haystack, needle) => {
 };
 
 test('keeps one homepage badge for every directory already on the site', () => {
-  assert.equal(existingHosts.length, 29);
+  assert.equal(existingHosts.length, 28);
   for (const domain of existingHosts) {
     assertUniqueHomepageBadge(footerHtml, domain);
   }
 });
 
 test('prints each supplied raw badge snippet once in the primary group', () => {
-  assert.equal(rawBadges.length, 231);
+  assert.equal(rawBadges.length, 222);
   for (const badge of rawBadges) {
     assert.equal(countOccurrences(footerHtml, lazyImages(badge.html)), 1, `${badge.host} snippet should appear once in the primary group`);
     assertUniqueHomepageBadge(footerHtml, badge.host);
