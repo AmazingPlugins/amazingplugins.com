@@ -864,12 +864,6 @@ export const footerBadges = [
     html: `<a href="https://nowfound.app/launch/amazingplugins"><img src="https://nowfound.app/badge/amazingplugins.svg" alt="AmazingPlugins on NowFound" height="32"></a>`,
   },
   {
-    id: 'launchstag',
-    kind: 'raw',
-    host: 'launchstag.com',
-    html: `<a href="https://launchstag.com/p/tool-1791996988417" target="_blank" rel="noopener"><img src="https://launchstag.com/badge-light.svg" alt="Featured on Launchstag" width="198" height="62" /></a>`,
-  },
-  {
     id: 'roozna',
     kind: 'raw',
     host: 'roozna.com',
