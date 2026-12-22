@@ -166,12 +166,6 @@ export const footerBadges = [
     html: `<a href="https://launchvault.dev/projects/amazingplugins" target="_blank" rel="noopener"><img src="https://www.launchvault.dev/images/badges/launch-valut-badge.svg" alt="Featured on LaunchVault" width="195"></a>`,
   },
   {
-    id: 'startupfame',
-    kind: 'raw',
-    host: 'startupfa.me',
-    html: `<a href="https://startupfa.me/s/amazingplugins?utm_source=amazingplugins.com" target="_blank"><img src="https://startupfa.me/badges/featured-badge-small.webp" alt="AmazingPlugins - Featured on Startup Fame" width="224" height="36" /></a>`,
-  },
-  {
     id: 'turbo0',
     kind: 'raw',
     host: 'turbo0.com',
@@ -263,12 +257,6 @@ export const footerBadges = [
     kind: 'raw',
     host: 'wtai.cc',
     html: `<a href="https://wtai.cc/" target="_blank" rel="noopener">Featured on WTAI Navigation</a>`,
-  },
-  {
-    id: 'topaitoolsreview',
-    kind: 'raw',
-    host: 'topaitoolsreview.com',
-    html: `<a href="https://topaitoolsreview.com" target="_blank" rel="noopener"><img src="/badges/topaitoolsreview.svg" style="width: 200px; height: 50px;" width="200" height="50" alt="Featured on TopAIToolsReview"></a>`,
   },
   {
     id: 'shipstry',
@@ -475,12 +463,6 @@ export const footerBadges = [
     kind: 'raw',
     host: 'aihunt.one',
     html: `<a href="https://aihunt.one">AIHunt</a>`,
-  },
-  {
-    id: 'aijustbetter',
-    kind: 'raw',
-    host: 'aijustbetter.com',
-    html: `<a href="https://aijustbetter.com/" target="_blank" rel="noopener">Featured on AI Just Better</a>`,
   },
   {
     id: 'aitooldiscovery',
