@@ -620,12 +620,6 @@ export const footerBadges = [
     html: `<a href="https://launchpadly.co/" target="_blank" rel="noopener">Featured on Launchpadly</a>`,
   },
   {
-    id: 'launchsoar',
-    kind: 'raw',
-    host: 'launchsoar.com',
-    html: `<a href="https://launchsoar.com" target="_blank" rel="noopener noreferrer" data-launch-badge="true" style="display:inline-flex;align-items:center;gap:10px;padding:10px 14px;border:1px solid #e5e7eb;border-radius:9999px;background:#ffffff;color:#111827;text-decoration:none;font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica Neue,Arial;line-height:1;"><img src="https://launchsoar.com/logo.png" alt="Launch" style="height:18px;width:auto;" /><span style="display:flex;flex-direction:column;gap:2px;line-height:1.1;"><span style="font-size:12px;opacity:0.8;">Listed on</span><span style="font-size:14px;font-weight:700;">Launch</span></span></a>`,
-  },
-  {
     id: 'launchstreak',
     kind: 'raw',
     host: 'launchstreak.dev',
@@ -1127,12 +1121,6 @@ export const footerBadges = [
     html: `<a href="https://indie.deals?ref=https%3A%2F%2Famazingplugins.com" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border:1px solid #d4d4d8;border-radius:10px;background:#fff;color:#111;font:600 13px/1 system-ui,sans-serif;text-decoration:none">Featured on indie.deals</a>`,
   },
   {
-    id: 'madewithstack',
-    kind: 'raw',
-    host: 'madewithstack.com',
-    html: `<a href="https://www.madewithstack.com" target="_blank" rel="noopener"><img src="https://www.madewithstack.com/listed-on-madewithstack.svg" alt="Listed on MadeWithStack" /></a>`,
-  },
-  {
     id: 'saatlas',
     kind: 'raw',
     host: 'saatlas.com',
@@ -1263,12 +1251,6 @@ export const footerBadges = [
     kind: 'raw',
     host: 'startupproject.org',
     html: `<a href="https://startupproject.org/" target="_blank" rel="noopener noreferrer">Startup Project</a>`,
-  },
-  {
-    id: 'toolsroller',
-    kind: 'raw',
-    host: 'toolsroller.com',
-    html: `<a href="https://toolsroller.com" target="_blank" style="display:inline-flex;align-items:center;gap:8px;padding:8px 20px;background:linear-gradient(to bottom right,#fff7ed,#fef2f2);border:2px solid #f97316;border-radius:12px;font-family:system-ui,-apple-system,sans-serif;text-decoration:none;transition:transform 0.2s;" onmouseover="this.style.transform='translateY(-2px)'" onmouseout="this.style.transform='translateY(0)'"><img src="https://toolsroller.com/images/favicon.svg" alt="Logo" style="width:32px;height:32px" /><div style="display:flex;flex-direction:column;gap:4px"><div style="font-size:11px;font-weight:600;color:#ea580c;text-transform:uppercase;letter-spacing:.5px">Featured on</div><div style="font-size:16px;font-weight:700;color:#1f2937">Tools Roller</div></div></a>`,
   },
   {
     id: 'truetier',
@@ -1484,7 +1466,7 @@ export const footerBadges = [
     id: 'hiproducty',
     kind: 'raw',
     host: 'hiproducty.com',
-    html: `<a href="https://hiproducty.com" target="_blank" rel="noopener noreferrer"><img src="https://hiproducty.com/badge.svg" alt="Featured on Hiproducty" /></a>`,
+    html: `<a href="https://hiproducty.com" target="_blank" rel="nofollow noopener"><img src="/badges/hiproducty.svg" alt="Featured on Hiproducty" width="180" height="48" /></a>`,
   },
   {
     id: 'productwill',
