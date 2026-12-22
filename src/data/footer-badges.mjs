@@ -1045,12 +1045,6 @@ export const footerBadges = [
     html: `<a href="https://amzdir.com"><img src="https://amzdir.com/logo.png" alt="AMZdir" width="150" /></a>`,
   },
   {
-    id: 'backlinkdirs',
-    kind: 'raw',
-    host: 'backlinkdirs.com',
-    html: `<a href="https://backlinkdirs.com/item/amazingplugins" target="_blank" rel="noopener noreferrer"><img src="https://backlinkdirs.com/badges/badge-listed-dark.svg" alt="Listed on Backlink Dirs" /></a>`,
-  },
-  {
     id: 'mydirs',
     kind: 'raw',
     host: 'mydirs.com',
