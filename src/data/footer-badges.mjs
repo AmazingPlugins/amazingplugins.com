@@ -8,12 +8,6 @@ export const footerBadges = [
 </a>`,
   },
   { id: 'earlyhunt', name: 'EarlyHunt', href: 'https://earlyhunt.com/project/amazingplugins', source: 'https://earlyhunt.com/badges/earlyhunt-badge-light.svg' },
-  {
-    id: 'saascity',
-    kind: 'raw',
-    host: 'saascity.io',
-    html: `<a href="https://saascity.io/live/amazingplugins" target="_blank" rel="noopener"><img src="https://saascity.io/badges/featured-dark.svg" alt="Featured on SaaSCity" width="150" height="54" /></a>`,
-  },
   { id: 'indiehunt', name: 'IndieHunt', href: 'https://indiehunt.io/project/amazingplugins', source: 'https://indiehunt.io/badges/indiehunt-badge-light.svg' },
   { id: 'fazier', name: 'Fazier', href: 'https://fazier.com/launches/amazingplugins.com', source: 'https://fazier.com/api/v1//public/badges/launch_badges.svg?badge_type=launched&theme=light' },
   {
@@ -33,12 +27,6 @@ export const footerBadges = [
     kind: 'raw',
     host: 'showmebest.ai',
     html: `<a href="https://showmebest.ai" target="_blank"><img src="https://showmebest.ai/badge/feature-badge-white.webp" alt="Featured on ShowMeBestAI" width="220" height="60"></a>`,
-  },
-  {
-    id: 'neeed',
-    kind: 'raw',
-    host: 'neeed.directory',
-    html: `<a href="https://neeed.directory/products/amazingplugins" target="_blank" rel="noopener"><img src="https://neeed.directory/badges/neeed-badge-light.svg" alt="Featured on neeed.directory" width="139" /></a>`,
   },
   {
     id: 'saasbison',
@@ -94,7 +82,6 @@ export const footerBadges = [
   { id: 'aitoolsmarketer', kind: 'image', name: 'AI Tools Marketer', href: 'https://aitoolsmarketer.com/', src: 'https://aitoolsmarketer.com/badges/badge-dark.svg', alt: 'Listed on AI Tools for Marketers', width: 153, height: 44 },
   { id: 'agenthunter', kind: 'agenthunter', name: 'AgentHunter', href: 'https://www.agenthunter.io' },
   { id: 'dofollow', kind: 'image', name: 'Dofollow.Tools', href: 'https://dofollow.tools/', src: 'https://dofollow.tools/badge/badge_transparent.svg', alt: 'Featured on Dofollow.Tools', width: 200, height: 54 },
-  { id: 'sumodir', kind: 'image', name: 'SumoDir', href: 'https://sumodir.com/item/amazingplugins', src: 'https://sumodir.com/badge.png', alt: 'Featured on SumoDir', width: 200, height: 54 },
   { id: 'mydentify', kind: 'image', name: 'Mydentify', href: 'https://mydentify.com/products/amazingplugins', src: 'https://mydentify.com/badges/listed-on-mydentify.svg', alt: 'Listed on Mydentify', width: 176, height: 32, ariaLabel: 'Listed on Mydentify' },
   { id: 'aitoolzdir', kind: 'text', name: 'AI Toolz Dir', href: 'https://www.aitoolzdir.com', label: 'AI Toolz Dir' },
   { id: 'aitop10', kind: 'text', name: 'AiTop10 Tools', href: 'https://aitop10.tools/', label: 'AiTop10 Tools' },
@@ -102,7 +89,6 @@ export const footerBadges = [
   { id: 'findly', kind: 'image', name: 'Findly.tools', href: 'https://findly.tools/amazingplugins?utm_source=amazingplugins', src: 'https://findly.tools/badges/findly-tools-badge-light.svg', alt: 'Featured on Findly.tools', width: 175, height: 55, loading: null, decoding: null },
   { id: 'codehype', kind: 'image', name: 'CodeHype', href: 'https://codehype.ai/product/amazingplugins?utm_source=codehype_badge', src: 'https://codehype.ai/badges/amazingplugins.svg?variant=find-us&v=20', alt: 'Featured on CodeHype', width: 180, height: 65, imgStyle: 'display:inline-block;border:0;width:100%;max-width:180px;height:auto;max-height:65px;' },
   { id: 'startuptrusted', kind: 'image', name: 'StartupTrusted', href: 'https://startuptrusted.com?ref=amazingplugins.com', src: 'https://startuptrusted.com/api/badge?type=featured&style=light', alt: 'AmazingPlugins on StartupTrusted', width: 240, height: 54, rel: 'noopener', loading: null, decoding: null },
-  { id: 'saasfame', kind: 'image', name: 'SaaSFame', href: 'https://saasfame.com/item/amazingplugins', src: 'https://saasfame.com/badge-light.svg', alt: 'Featured on saasfame.com', rel: 'noopener noreferrer', imgStyle: 'height: 54px; width: auto;', loading: null, decoding: null },
   { id: 'uno-directory', kind: 'image', name: 'Uno Directory', href: 'https://uno.directory', src: 'https://uno.directory/uno-directory.svg', alt: 'Listed on Uno Directory', width: 120, height: 30, rel: 'noopener', loading: null, decoding: null },
   {
     id: 'viberank',
@@ -135,14 +121,6 @@ export const footerBadges = [
     kind: 'raw',
     host: 'submito.net',
     html: `<a href='https://submito.net' target='_blank' title='Listed on Submito'><img src='https://submito.net/badge/listed-light.svg' alt='Listed on Submito' /></a>`,
-  },
-  {
-    id: 'toolfame',
-    kind: 'raw',
-    host: 'toolfame.com',
-    html: `<a href="https://toolfame.com/item/amazingplugins" target="_blank" rel="noopener noreferrer">
-  <img src="https://toolfame.com/badge-light.svg" alt="Featured on toolfame.com" height="54" />
-</a>`,
   },
   {
     id: 'webspot',
@@ -1235,12 +1213,6 @@ export const footerBadges = [
     html: `<a href="https://www.truetier.app/p/amazingplugins"><img src="https://www.truetier.app/badge.php?s=amazingplugins&style=bar&theme=dark" alt="Checked daily by TrueTier"></a>`,
   },
   {
-    id: 'unikt',
-    kind: 'raw',
-    host: 'unikt.fr',
-    html: `<a href="https://unikt.fr/startups/amazingplugins" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Featured%20on-unikt.fr-2563eb?style=for-the-badge" alt="Featured on unikt.fr" height="28" /></a>`,
-  },
-  {
     id: 'w3annuaire',
     kind: 'raw',
     host: 'w3-annuaire.com',
@@ -1492,21 +1464,7 @@ export const footerBadges = [
     host: 'shiporsleep.com',
     html: `<a href="https://shiporsleep.com/" target="_blank" rel="noopener"><img src="https://shiporsleep.com/badges/listed-on-shiporsleep.svg" alt="Listed on ShipOrSleep" width="190" height="56" /></a>`,
   },
-  {
-    id: 'nicklaunches',
-    kind: 'raw',
-    host: 'nicklaunches.com',
-    html: `<a href="https://nicklaunches.com/products/amazingplugins/" target="_blank" rel="noopener"><img src="https://nicklaunches.com/badges/featured.png" alt="AmazingPlugins on Nick Launches" width="244" height="56" /></a>`,
-  },
   { id: 'indiehustles', kind: 'text', name: 'IndieHustles', href: 'https://indiehustles.com', label: 'Featured on indiehustles.com' },
-  {
-    id: 'foundbyvalley',
-    kind: 'raw',
-    host: 'found.joinvalley.co',
-    html: `<a href="https://found.joinvalley.co/p/amazingplugins" target="_blank" title="Found by Valley">
-  <img src="https://found.joinvalley.co/badge/amazingplugins.svg?style=featured&theme=light" alt="Featured on Found by Valley" width="220" height="54" />
-</a>`,
-  },
   {
     id: 'submitforbacklinks',
     kind: 'raw',
