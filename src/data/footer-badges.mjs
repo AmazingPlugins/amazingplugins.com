@@ -1,4 +1,12 @@
 export const footerBadges = [
+  {
+    id: 'hypestar',
+    kind: 'raw',
+    host: 'hypestar.org',
+    html: `<a class="hypestar-badge hypestar-badge--auto" data-hypestar-theme="auto" href="https://hypestar.org/?utm_source=supporter_badge&utm_medium=referral&utm_campaign=hype_star_badge" target="_blank" rel="noopener nofollow">
+  <img class="hypestar-badge__image" src="https://hypestar.org/badges/support-hype-star-auto-v2.svg" alt="Verified" width="140" height="24" loading="lazy" decoding="async">
+</a>`,
+  },
   { id: 'earlyhunt', name: 'EarlyHunt', href: 'https://earlyhunt.com/project/amazingplugins', source: 'https://earlyhunt.com/badges/earlyhunt-badge-light.svg' },
   { id: 'indiehunt', name: 'IndieHunt', href: 'https://indiehunt.io/project/amazingplugins', source: 'https://indiehunt.io/badges/indiehunt-badge-light.svg' },
   { id: 'fazier', name: 'Fazier', href: 'https://fazier.com/launches/amazingplugins.com', source: 'https://fazier.com/api/v1//public/badges/launch_badges.svg?badge_type=launched&theme=light' },
